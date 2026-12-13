@@ -14,10 +14,10 @@ permissions:
   actions: read
 jobs:
   catalog:
-    if: github.repository == 'heatwaveqc/Tyr-Library' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'release' && github.event.workflow_run.conclusion == 'success'))
+    if: github.repository_id == '1479768009' && ((github.repository == 'heatwaveqc/Tyr-Library' && github.repository_owner_id == '22598785') || (github.repository == 'Tyr-Development/Tyr-Library' && github.repository_owner_id == '365746652')) && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'release' && github.event.workflow_run.conclusion == 'success'))
     permissions:
       contents: write
       actions: read
-    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/class-catalog.yml@9c3ed832d0e4e1dc6bbeeed6b81a24c718dbcf8b
+    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/class-catalog.yml@5bacd810bb5ed32bbe7ac2b813033cca9b099cdd
     with:
-      tooling_sha: 9c3ed832d0e4e1dc6bbeeed6b81a24c718dbcf8b
+      tooling_sha: 5bacd810bb5ed32bbe7ac2b813033cca9b099cdd
