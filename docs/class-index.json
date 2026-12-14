@@ -1136,7 +1136,7 @@
           "src/main/java/io/github/heatwaveqc/traders/vengeance/client/GolemRocketRenderer.java": "c3e00545498596a1f52b66e7dcd9c96b43561f5d",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/client/NpcPistolClientHooks.java": "4cb61b99ef29cd0e3b75fe762b2e418818051dad",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/client/NpcPistolLayer.java": "409a9d76a47cc93650162c006824d84d55cd374f",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/command/VendettaCommands.java": "c0e3d91888cbb08fcf1b726daef025209b568445",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/command/VendettaCommands.java": "b43bcf274bad6a11d309cdad092792c285660981",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/MobGoalsAccessor.java": "a81b5d197ec36a03e3ddde95bf8b9d06ec01d613",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/VillagerReputationMixin.java": "61eb3b780da986caf56a26ef2470ad2c7e97a6df",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/WanderingTraderSpawnerMixin.java": "342874511641a1b75084c7266c248e946f0bbbd2",
@@ -1156,15 +1156,15 @@
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/NpcPistolSounds.java": "99183d8111ac6c43f6bc8444ad2e4f7d67db3415",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/PistolCycle.java": "8c387fdc6286e3e1a09fb179bc8cf575d83631c3",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/TraderSpawnRules.java": "8f60d07d2a3c81b3e92543ab3ac42fe609dc1a47",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VendettaEvents.java": "3c6e77874bdfdd3063eeceda82d28562ea2d24bb",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VendettaEvents.java": "8863207ef9a7abdb687bbedda92ff7727763a26e",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VengeanceRules.java": "25f4c8d3e0c5ae1e75c0bee7c7465723e6ba78b1",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VillagerSelfDefenseGoal.java": "9e5184968e3f599b52d4ace86f8d443e24fc59a7",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedPlayerTargetGoal.java": "a9a46e984db94add9d038c469bf3b8476e70361f",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "4a02d713ee8746eee6803e0f1739b130c87865ee",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/state/TraderBlacklist.java": "659b2bb8e4d8c816aaaa799956f96a6d87009946"
         },
-        "sha": "9d0429fb168344a377939559e12387bb27e84c6e",
-        "tree": "4d86c68b40bdc4306b7499ba0632e373c2f0c4d7",
+        "sha": "58878ee0f7bcf15b1b017c481ce399ddf1c2a296",
+        "tree": "8a65cde776726d4deb125f057c1f39fb1a487f5a",
         "types": [
           {
             "blob": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -1299,11 +1299,11 @@
             "visibility": "public"
           },
           {
-            "blob": "c0e3d91888cbb08fcf1b726daef025209b568445",
+            "blob": "b43bcf274bad6a11d309cdad092792c285660981",
             "contract": "Operator-only test and recovery surface.",
             "kind": "class",
-            "line": 15,
-            "members": "<init>, apply, register",
+            "line": 16,
+            "members": "<init>, action, apply, register",
             "name": "VendettaCommands",
             "package": "io.github.heatwaveqc.traders.vengeance.command",
             "path": "src/main/java/io/github/heatwaveqc/traders/vengeance/command/VendettaCommands.java",
@@ -1541,7 +1541,7 @@
             "visibility": "public"
           },
           {
-            "blob": "3c6e77874bdfdd3063eeceda82d28562ea2d24bb",
+            "blob": "8863207ef9a7abdb687bbedda92ff7727763a26e",
             "contract": "Player-specific retaliation, including newly spawned or reloaded defenders.",
             "kind": "class",
             "line": 30,
@@ -10934,14 +10934,14 @@
           "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeCatalogHouse.java": "ed29d94a24f176d751a9dea1f4e9b8a6ce004cd7",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeMineShaft.java": "7dd40306508fe159e63c1b7942960e09bc31a54c",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/PlacementProtection.java": "9868d83c29bec57bd752e68772f34b121424a90e",
-          "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java": "a36902f5a4d0ee2dccb22ac4275fc4aea7ace227",
+          "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java": "3a72008cb27fc1a9412d9cb508f61dbbd07a6892",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/TyrPrefab.java": "335e049f6d0aecc1e75394ba237371a6bfb7f3e7",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/BuildingMethodsMixin.java": "61935964799329bace3f6b1e637f746c0e8dd690",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "668f53c4f3233a63a36da49a5dee059f59455607"
         },
-        "sha": "0e6d07330fc1eefa0d7a0cdc215fda4bb6dc4d30",
-        "tree": "90ddd6369ccb81fff1a322d173cb6db5a87be48c",
+        "sha": "9e0ddb6a866abc5d87cf04e9f5f3324af25956c4",
+        "tree": "f6f9dc132e9492aa43f8047bbc78225ce03effb6",
         "types": [
           {
             "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -11065,11 +11065,11 @@
             "visibility": "public"
           },
           {
-            "blob": "a36902f5a4d0ee2dccb22ac4275fc4aea7ace227",
+            "blob": "3a72008cb27fc1a9412d9cb508f61dbbd07a6892",
             "contract": "Native Structure hooks only: clearing sparse templates must not erase omitted terrain.",
             "kind": "class",
-            "line": 12,
-            "members": "BeforeBuilding, BlockShouldBeClearedDuringConstruction",
+            "line": 20,
+            "members": "BeforeBuilding, BlockShouldBeClearedDuringConstruction, CustomBlockProcessingHandled, alignFacing",
             "name": "SparseCatalogStructure",
             "package": "io.github.heatwaveqc.tyr.prefab",
             "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java",
@@ -31495,7 +31495,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/OtherworldSightClient.java": "67d5a40b84bf198977ea6fcb8aaeb24022d19512",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/PathResourceHud.java": "29b5cbebcf061d05ecc2b3a86c47bda99bb4b7c8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/PlayerAppearanceLayer.java": "a826def52278e6e03097dcae63b9738857b57551",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/client/ProgressionScreen.java": "e192ff0285f706ae1d81a7b8ab3da82afc84f474",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/client/ProgressionScreen.java": "49b40730a0ae6cc1682d66fc36f2d1580bc2dc8d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ProjecteWalletHudGate.java": "eb1eada6b0cade534066efa7ce7386205e5ecf46",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/SkillKeybindings.java": "3b45ae33938ab735bd01d27d0e50ad02bd924f31",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/SurfaceLeapInput.java": "373bc96c44b71c610a4004ca7b4990767c773fd2",
@@ -31759,7 +31759,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/ServantAreaPolicy.java": "9ebafaac7e2b5283a72c9905b136a5a5b342a215",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/ServantResurrectionPolicy.java": "71cd41b7c30c8069b783dcf34f9ce37196ef3ed9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/SkillGraph.java": "f283e67b531b8c86ad21c3c01ea402834b77d016",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/SkillPresentation.java": "316d5fb6a74196208a29541c8d67b52ca6005050",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/SkillPresentation.java": "796132010e512cf2c9d6b8ba832915f2a5de99b3",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/SoulHarvestPolicy.java": "465709b7b2508f5951fc127f271b584789c7961e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/SourceCooldownHistory.java": "6ba05c160085087a34081559955f1f1e7193d0a7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/SpellExecutionMagnitude.java": "3edc3c15e19f6e2021d1dffcbb4a9f943bd1ec4b",
@@ -32469,8 +32469,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "e4c129537eea055c7aa671908d62352b5973c74e",
-        "tree": "cab7262350489ea91a89ffb021f220410e942b99",
+        "sha": "ffa33b9c80e68496ee8fd5904cc843bf59480a24",
+        "tree": "8cd5e725a6fb234a1ae9f9590e97245b0557518b",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -33815,11 +33815,11 @@
             "visibility": "public"
           },
           {
-            "blob": "e192ff0285f706ae1d81a7b8ab3da82afc84f474",
+            "blob": "49b40730a0ae6cc1682d66fc36f2d1580bc2dc8d",
             "contract": "Epiphany-inspired connected module/tree browser, backed solely by server snapshots.",
             "kind": "class",
-            "line": 17,
-            "members": "<init>, accent, capstone, challengeLanes, challengeRewards, changeZoom",
+            "line": 18,
+            "members": "<init>, capstone, challengeLanes, challengeRewards, changeZoom, choiceSource",
             "name": "ProgressionScreen",
             "package": "io.github.heatwaveqc.tyr.progression.client",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/client/ProgressionScreen.java",
@@ -38941,7 +38941,7 @@
             "visibility": "public"
           },
           {
-            "blob": "316d5fb6a74196208a29541c8d67b52ca6005050",
+            "blob": "796132010e512cf2c9d6b8ba832915f2a5de99b3",
             "contract": "Presentation-only decisions.",
             "kind": "class",
             "line": 6,
@@ -38952,10 +38952,10 @@
             "visibility": "public"
           },
           {
-            "blob": "316d5fb6a74196208a29541c8d67b52ca6005050",
+            "blob": "796132010e512cf2c9d6b8ba832915f2a5de99b3",
             "contract": "",
             "kind": "record",
-            "line": 18,
+            "line": 30,
             "members": "",
             "name": "SkillPresentation.Choice",
             "package": "io.github.heatwaveqc.tyr.progression.foundation",
@@ -38963,11 +38963,11 @@
             "visibility": "public"
           },
           {
-            "blob": "316d5fb6a74196208a29541c8d67b52ca6005050",
+            "blob": "796132010e512cf2c9d6b8ba832915f2a5de99b3",
             "contract": "",
             "kind": "enum",
             "line": 8,
-            "members": "",
+            "members": "<init>",
             "name": "SkillPresentation.State",
             "package": "io.github.heatwaveqc.tyr.progression.foundation",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/SkillPresentation.java",
