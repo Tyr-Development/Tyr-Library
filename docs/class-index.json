@@ -319,6 +319,7 @@
         "version": "0.1.0-dev"
       },
       "release_status": "verified",
+      "repository": "Tyr-Development/Garden-of-Friendship",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipBlock.java": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -333,8 +334,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipRuntime.java": "72ef72d48cddbc4c26ad85b23993b7a454f82da5",
           "src/main/java/io/github/heatwaveqc/tmm/friendship/SplashTransmission.java": "ae51a23638e98b2c5ecb661e426dad3a5d58bf58"
         },
-        "sha": "d1f497bb68dab8d4103fbc090eeaa1f9c454b50a",
-        "tree": "0fac9fe5ad3b9523b6990a41c651805dad3c2e9c",
+        "sha": "7ee23c3fd06665b2c87bbe96d36894fe20f9c826",
+        "tree": "bcca87c588621efafb29ae71c21f7960a1019077",
         "types": [
           {
             "blob": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -1122,6 +1123,7 @@
         "version": "0.1.1-dev"
       },
       "release_status": "verified",
+      "repository": "Tyr-Development/Traders-Vengeance",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/traders/vengeance/TradersVengeance.java": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -1161,8 +1163,8 @@
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "4a02d713ee8746eee6803e0f1739b130c87865ee",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/state/TraderBlacklist.java": "659b2bb8e4d8c816aaaa799956f96a6d87009946"
         },
-        "sha": "cf856b72caee47e795723426ac827e7263742ce4",
-        "tree": "408864cba9558df2aebb6a7c58de13459485ef14",
+        "sha": "9d0429fb168344a377939559e12387bb27e84c6e",
+        "tree": "4d86c68b40bdc4306b7499ba0632e373c2f0c4d7",
         "types": [
           {
             "blob": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -5619,6 +5621,7 @@
         "version": "0.1.2-dev"
       },
       "release_status": "verified",
+      "repository": "Tyr-Development/Tyr-Economy",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/economy/ApotheosisCharmPotionBridge.java": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -5855,8 +5858,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationAmount.java": "b0adcff25497b5d3480d0eec47c03739634bb26b",
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationProfiles.java": "d45f72d2bf15ab7638c9393365e5c4d12474f874"
         },
-        "sha": "659f10fb64f800a9050efa8e465522d863231623",
-        "tree": "f25dbafa2c93e93dbd01485ba17ee17b0c3147b3",
+        "sha": "d7d1092ca38d2ba99a36144071ef3c3f5abf9dbb",
+        "tree": "0bcfbdb317f19298cc5415958561ae925304606b",
         "types": [
           {
             "blob": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -10028,6 +10031,7 @@
         "version": "0.2.1"
       },
       "release_status": "verified",
+      "repository": "Tyr-Development/Tyr-Library",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tyr/library/TyrLibrary.java": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -10071,8 +10075,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
         },
-        "sha": "2a40429c467fb42ea861a03c03c4a500a9268a79",
-        "tree": "153d66ed1cef1d7b7a5a36b3c236f8a8ef177502",
+        "sha": "4e7063f964467783165ba74dd568ddc6896fbdd8",
+        "tree": "502ec55401ca3e4e84ac294118d39da020079235",
         "types": [
           {
             "blob": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -10921,6 +10925,7 @@
         "version": "0.1.0-dev"
       },
       "release_status": "verified",
+      "repository": "Tyr-Development/Tyr-Prefab",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -10935,8 +10940,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "668f53c4f3233a63a36da49a5dee059f59455607"
         },
-        "sha": "026917b2d39e9dbfe96c99aa10e12c9023afa470",
-        "tree": "61085440d857676f29357e1df9d03606fcd00007",
+        "sha": "0e6d07330fc1eefa0d7a0cdc215fda4bb6dc4d30",
+        "tree": "90ddd6369ccb81fff1a322d173cb6db5a87be48c",
         "types": [
           {
             "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -31400,6 +31405,7 @@
         "version": "0.1.4-dev"
       },
       "release_status": "verified",
+      "repository": "Tyr-Development/Tyr-Progression",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/transformations/TransformationsMod.java": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -32463,8 +32469,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "92f41740c78201693a2285346b9e68987f23b841",
-        "tree": "f2bcf703f1706f55d17a10a484d43441218245c7",
+        "sha": "e4c129537eea055c7aa671908d62352b5973c74e",
+        "tree": "cab7262350489ea91a89ffb021f220410e942b99",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -50973,6 +50979,7 @@
         "version": "0.1.3-dev"
       },
       "release_status": "verified",
+      "repository": "Tyr-Development/Tyr-Utilities",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/MinecraftBiomeLocator.java": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -51027,8 +51034,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java": "5976832afed5b022f95c879caaa5dfb34e27371d",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "94b714b4fb4f6979f6da949e46adff725099b807"
         },
-        "sha": "3df275fd1b589933b7cf4ccd23372672563549e7",
-        "tree": "a59dedd827f8eda16094bd94903b614e3fc9d816",
+        "sha": "9981461eda2e76073fa43b9c260d3229bc710776",
+        "tree": "23cc581945d9faac9198121379e1792ba6775180",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
