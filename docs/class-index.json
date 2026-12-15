@@ -334,8 +334,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipRuntime.java": "72ef72d48cddbc4c26ad85b23993b7a454f82da5",
           "src/main/java/io/github/heatwaveqc/tmm/friendship/SplashTransmission.java": "ae51a23638e98b2c5ecb661e426dad3a5d58bf58"
         },
-        "sha": "7ee23c3fd06665b2c87bbe96d36894fe20f9c826",
-        "tree": "bcca87c588621efafb29ae71c21f7960a1019077",
+        "sha": "904a59e6090a91c7ef3b53c9aec12c9e0bd73468",
+        "tree": "b1740e65154e26f6ec88dce6104313e4a777d3e3",
         "types": [
           {
             "blob": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -1163,8 +1163,8 @@
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "4a02d713ee8746eee6803e0f1739b130c87865ee",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/state/TraderBlacklist.java": "659b2bb8e4d8c816aaaa799956f96a6d87009946"
         },
-        "sha": "58878ee0f7bcf15b1b017c481ce399ddf1c2a296",
-        "tree": "8a65cde776726d4deb125f057c1f39fb1a487f5a",
+        "sha": "decb33bbfbb10b31f4ae2757ceae91187f229a40",
+        "tree": "d8de8d384cbb9ba7f4732cce3bca05698bfc7eb1",
         "types": [
           {
             "blob": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -5858,8 +5858,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationAmount.java": "b0adcff25497b5d3480d0eec47c03739634bb26b",
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationProfiles.java": "d45f72d2bf15ab7638c9393365e5c4d12474f874"
         },
-        "sha": "d7d1092ca38d2ba99a36144071ef3c3f5abf9dbb",
-        "tree": "0bcfbdb317f19298cc5415958561ae925304606b",
+        "sha": "78a497011d694f86e7570aa829de13cf86f1be20",
+        "tree": "0c143ef50ecc8a2221cd4a1cb7263f7924f6f19c",
         "types": [
           {
             "blob": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -10075,8 +10075,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
         },
-        "sha": "4e7063f964467783165ba74dd568ddc6896fbdd8",
-        "tree": "502ec55401ca3e4e84ac294118d39da020079235",
+        "sha": "021b6b6fd9f093fad98f77c2df78003d4740f05d",
+        "tree": "f5bc4fda7c82de0f98c2bf401e6a03028fb5918d",
         "types": [
           {
             "blob": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -10940,8 +10940,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "668f53c4f3233a63a36da49a5dee059f59455607"
         },
-        "sha": "9e0ddb6a866abc5d87cf04e9f5f3324af25956c4",
-        "tree": "f6f9dc132e9492aa43f8047bbc78225ce03effb6",
+        "sha": "1ecf16aa3132a2843ad0ecc37ef74dbf55e8589f",
+        "tree": "0ba9dc94c97d08a103f156c154392db485253b49",
         "types": [
           {
             "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -31793,6 +31793,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/DragonDrinkPermissionMixin.java": "94c0d93cf3df9d0054f460f1abb17877e7a549b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/ElixirFoodDataMixin.java": "11dd535bcebff8d2fafe763f3dbf4a47e320839d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/EnhancedNightVisionMixin.java": "3d991af263eab8faca0b4a5463f5946066a9c1a0",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/FallResetMixin.java": "be3b9da411bb87f289eb59775c9a51bb63919ac5",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/FeignFoodRegenMixin.java": "2f610dcc56f80a1cf300ffc1ea0c8dcb72846ca8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/FeignTargetingMixin.java": "4d9b1a1dd7181a4b63cc9f7789b47c902e021565",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/FinalBlockDropRoutingMixin.java": "ee1eb043b848626e6655898b8aff165f114086e1",
@@ -31800,7 +31801,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/FlyingKickAttackMixin.java": "283f634201b228ea46662c0aeb3fa0831e4b88bb",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/GlowBerryHarvestMixin.java": "cdfe4190be855a67b5010092ca63a09404daa4f4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/GoldenPenetrationMixin.java": "5fc8628b8dfe0f317f0443310ebc6420d542356f",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/HeightFallTrialMixin.java": "c33513b805615ffd57d22271a864772a9ab88c70",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/HeightFallTrialMixin.java": "56f3a97f026a67bc3c8a5b294aedc56cc7ed18ea",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/HexereiOrdinaryBloodInputMixin.java": "f566fed0f7e186b7f86e8334afac67be22ad1913",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/HoverPressurePlateMixin.java": "58c95efe3f49b0149d58ec70ce7f24b6c86b1259",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/HungerConsumptionMixin.java": "94ef1a139eda57a0868542ad3ce2b4e49ff67026",
@@ -32277,7 +32278,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HarvestAbilities.java": "392a790914cecfd7488f516eb1a32df887275bc4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HarvestRuntime.java": "1898c3380d9fdec9f994f353868900d8923903bb",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HarvestWithEaseBridge.java": "d0593a0b36155cb1bf34c6685010470489de08eb",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HeightFallTrial.java": "e24d00e93ef986602a13c2cf5f4b7c919256307d",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HeightFallTrial.java": "3cdf0e3d94487d1a5be55457cdd0b3ad68d585ff",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HitStreakRuntime.java": "8a3a02d1d7ae2cc84c53813de7e127b08a11e0d5",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HoverRuntime.java": "8a690f9faf665f280a026e8d49cd0c0bd71c2601",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HungerRuntime.java": "38059a29bf85c706b83b1cdc29e683f1dc73a1ff",
@@ -32347,7 +32348,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedCombatXp.java": "f58b26f30bb89362e7df55bf44beb2654150c38f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedConsumptionXp.java": "eb97ea5663a424b381473fdbd5cd13f12f47c3b9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedMiningXp.java": "8badd63699be6310da3e07bcb983aea425d7eb94",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedSprintingXp.java": "531e728d57b85a00851494b335a03a9f50bb7e53",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedSprintingXp.java": "e2fa2299af5037ef9d08b695ad19e70964972b71",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VillagerAttraction.java": "5906ca1ec8b4d4c349a73eb8dc585a6e7ab3334a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VirtualElytra.java": "03f4d969a0e99ab97ee1b5345d199602c27648d3",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VisionRuntime.java": "9d5496b034ed5bb779b8045b18643443c2c48fe9",
@@ -32469,8 +32470,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "ffa33b9c80e68496ee8fd5904cc843bf59480a24",
-        "tree": "8cd5e725a6fb234a1ae9f9590e97245b0557518b",
+        "sha": "00b3eaf185752a901e7847ddc04b51f299737e8a",
+        "tree": "6ea92f11e22368c443adda8350fcad1fa8a6eb80",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -39458,6 +39459,17 @@
             "visibility": "public"
           },
           {
+            "blob": "be3b9da411bb87f289eb59775c9a51bb63919ac5",
+            "contract": "Observe only movement through a fall-resetting surface or native water contact.",
+            "kind": "class",
+            "line": 13,
+            "members": "tyr$surfaceLanding",
+            "name": "FallResetMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/FallResetMixin.java",
+            "visibility": "public"
+          },
+          {
             "blob": "2f610dcc56f80a1cf300ffc1ea0c8dcb72846ca8",
             "contract": "Stop hunger-driven regeneration before it spends food; starvation still runs.",
             "kind": "class",
@@ -39535,11 +39547,11 @@
             "visibility": "public"
           },
           {
-            "blob": "c33513b805615ffd57d22271a864772a9ab88c70",
-            "contract": "Use the same native start-position record as the vanilla fall advancement.",
+            "blob": "56f3a97f026a67bc3c8a5b294aedc56cc7ed18ea",
+            "contract": "Share vanilla's fall origin and guard the accepted server movement that resolves damage.",
             "kind": "class",
-            "line": 14,
-            "members": "tmm$heightFall",
+            "line": 12,
+            "members": "tyr$fallStart, tyr$solidLanding",
             "name": "HeightFallTrialMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/HeightFallTrialMixin.java",
@@ -46025,32 +46037,32 @@
             "visibility": "public"
           },
           {
-            "blob": "e24d00e93ef986602a13c2cf5f4b7c919256307d",
+            "blob": "3cdf0e3d94487d1a5be55457cdd0b3ad68d585ff",
             "contract": "Scoped native landing guard.",
             "kind": "class",
-            "line": 20,
-            "members": "<init>, actor, aroundLanding, protectLanding, qualify",
+            "line": 18,
+            "members": "<init>, actor, aroundLanding, protectLanding, qualify, supported",
             "name": "HeightFallTrial",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HeightFallTrial.java",
             "visibility": "public"
           },
           {
-            "blob": "e24d00e93ef986602a13c2cf5f4b7c919256307d",
-            "contract": "",
-            "kind": "record",
-            "line": 23,
-            "members": "",
-            "name": "HeightFallTrial.Landing",
+            "blob": "3cdf0e3d94487d1a5be55457cdd0b3ad68d585ff",
+            "contract": "The same transient start position used by vanilla's fall-from-height trigger.",
+            "kind": "interface",
+            "line": 22,
+            "members": "tyr$fallStart",
+            "name": "HeightFallTrial.FallStart",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HeightFallTrial.java",
-            "visibility": "private"
+            "visibility": "public"
           },
           {
-            "blob": "e24d00e93ef986602a13c2cf5f4b7c919256307d",
+            "blob": "3cdf0e3d94487d1a5be55457cdd0b3ad68d585ff",
             "contract": "",
             "kind": "record",
-            "line": 22,
+            "line": 20,
             "members": "",
             "name": "HeightFallTrial.Qualified",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
@@ -47103,10 +47115,10 @@
             "visibility": "private"
           },
           {
-            "blob": "531e728d57b85a00851494b335a03a9f50bb7e53",
-            "contract": "Server-observed genuine on-foot sprint distance, not client sprint packets.",
+            "blob": "e2fa2299af5037ef9d08b695ad19e70964972b71",
+            "contract": "Sprinting and native gliding share one horizontal distance and fractional XP carry.",
             "kind": "class",
-            "line": 11,
+            "line": 13,
             "members": "<init>, forget, tick",
             "name": "VerifiedSprintingXp",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
@@ -47114,10 +47126,10 @@
             "visibility": "public"
           },
           {
-            "blob": "531e728d57b85a00851494b335a03a9f50bb7e53",
+            "blob": "e2fa2299af5037ef9d08b695ad19e70964972b71",
             "contract": "",
             "kind": "record",
-            "line": 13,
+            "line": 15,
             "members": "",
             "name": "VerifiedSprintingXp.Sample",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
@@ -51034,8 +51046,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java": "5976832afed5b022f95c879caaa5dfb34e27371d",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "94b714b4fb4f6979f6da949e46adff725099b807"
         },
-        "sha": "9981461eda2e76073fa43b9c260d3229bc710776",
-        "tree": "23cc581945d9faac9198121379e1792ba6775180",
+        "sha": "a47a3b2fc3517b4db7fca2f7d69d1dec92ab49e8",
+        "tree": "9ab562ccb3dc4dbcb1c6acedb87541d7308c4af7",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
