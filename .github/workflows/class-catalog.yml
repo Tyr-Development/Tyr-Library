@@ -18,6 +18,6 @@ jobs:
     permissions:
       contents: write
       actions: read
-    uses: Tyr-Development/Tyr-Standards-Transition/.github/workflows/class-catalog.yml@e04de20c8ee56662d0f0ed0234cf488870e96705
+    uses: Tyr-Development/Tyr-Development-Standards/.github/workflows/class-catalog.yml@2ce66915368eacdab8ebecce854a71e1188350fd
     with:
-      tooling_sha: e04de20c8ee56662d0f0ed0234cf488870e96705
+      tooling_sha: 2ce66915368eacdab8ebecce854a71e1188350fd
