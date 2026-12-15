@@ -5858,8 +5858,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationAmount.java": "b0adcff25497b5d3480d0eec47c03739634bb26b",
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationProfiles.java": "d45f72d2bf15ab7638c9393365e5c4d12474f874"
         },
-        "sha": "78a497011d694f86e7570aa829de13cf86f1be20",
-        "tree": "0c143ef50ecc8a2221cd4a1cb7263f7924f6f19c",
+        "sha": "996244ec251c94f15a40ab3f0494c810aaf72509",
+        "tree": "34d20346d51c84de45c876dc13e05e0fcef398d0",
         "types": [
           {
             "blob": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -32470,8 +32470,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "00b3eaf185752a901e7847ddc04b51f299737e8a",
-        "tree": "6ea92f11e22368c443adda8350fcad1fa8a6eb80",
+        "sha": "1b8e8694ca703cdaae0ba3fa6bde25dbb8473905",
+        "tree": "0374810e937cae52c42e82e74bdeca913693b23d",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -51046,8 +51046,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java": "5976832afed5b022f95c879caaa5dfb34e27371d",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "94b714b4fb4f6979f6da949e46adff725099b807"
         },
-        "sha": "a47a3b2fc3517b4db7fca2f7d69d1dec92ab49e8",
-        "tree": "9ab562ccb3dc4dbcb1c6acedb87541d7308c4af7",
+        "sha": "b4cd9590ed083828edc356118e9c4c1d82244803",
+        "tree": "c04243938816ab93523239af73a3a7b3704a1a31",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
