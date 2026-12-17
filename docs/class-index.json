@@ -31836,7 +31836,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/TreeChopFellLootMixin.java": "652dbe6a8f86b64a57742cbc657f4dade583ed5e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/VirtualElytraItemExtensionMixin.java": "6ba66d8d41b573b91be8814e507dd4927da21a87",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/VirtualProtectionMixin.java": "5749ba185f04e6ea7c84c78013e7d62ec371b45b",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/VirtualToolLootMixin.java": "447959ae565b49f87e1863a404695268abbf2caf",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/VirtualToolLootMixin.java": "0c82ebd8d4aef567af74a9a2d54dc4e70ca29f67",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/WallClimbingMixin.java": "6d289b611adedc3618ce4c024a4e7b5a24b7daa4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/model/Definition.java": "8ae7a51f8d6e48113cf84e676700f48d6f49fe7e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/model/XpChannel.java": "00cd3bf8ce5930beb56664c0c503089807e3236a",
@@ -32275,7 +32275,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/GildedMechanics.java": "8c0596b25dc77148169946e25af8b1e91724cf55",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/GildedSovereigntyRuntime.java": "3a3954fc788cbb6dbf3f33e4b6867d644e1ae92f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/GrowthEffects.java": "74fd76e41e8ca9a373c2abebce4a015aa5fc9289",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HarvestAbilities.java": "392a790914cecfd7488f516eb1a32df887275bc4",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HarvestAbilities.java": "16b277776258121a3c97dc7901290eac0c6d67b4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HarvestRuntime.java": "1898c3380d9fdec9f994f353868900d8923903bb",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HarvestWithEaseBridge.java": "d0593a0b36155cb1bf34c6685010470489de08eb",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HeightFallTrial.java": "3cdf0e3d94487d1a5be55457cdd0b3ad68d585ff",
@@ -32304,7 +32304,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MutagenicBrewItem.java": "bd0ddc309d6b377e76480c1a0e778ac762b8daf8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MutationPowers.java": "200c703e65100d0d60c3cd0c381af81d95bc2a7f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MxpGainFeedback.java": "3149ba777b014a9c67460fbe3be0be023ac893ea",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/NativeHarvest.java": "3613bafcf86abab0961f8eb10dbdeefd741836f6",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/NativeHarvest.java": "106fe2b5ba19e9c5daeb7fd67be53455e6b8cc10",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/NativeLootBonuses.java": "44c71ca3da05796be45dd5c1b02afef250efceac",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/NewbieDimensionAccess.java": "5fc692bbb8403ce594e1d7899afd2d1958e5c659",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/NewbieMode.java": "193d36de8444abfdebf289022bed9f4b14b33fd2",
@@ -32338,7 +32338,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/StunningStrike.java": "d68641fa78eba8a79e9c9daac1fed3221b7e5bf7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/SurfaceLeap.java": "78323a64e2eaaa8bfa1154250ba42c367a135617",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TargetedAbilities.java": "70c9721d519eaf30f3f11459b5fa92a56311f444",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ToolForms.java": "f8c004346475a370f10b8daf3849cc970790540b",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ToolForms.java": "efbb45266bfa520db2360f1bc6adf7d0dcdeb8e9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TooltipMilestonesRuntime.java": "0d26302540004cb5f39e325884786a4b8b5f5abc",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TrainingRewards.java": "712ec1eeb1d26f7140af51b6cc39865facb5d166",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TreasureRuntime.java": "f6ad39063b64fe605f982fd1950a307b69ff64e5",
@@ -32470,8 +32470,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "e84eb641ad92df2c2589230e1d79d46816d28bac",
-        "tree": "b1b36d50bfa7194d335b9cc67db5264c1cdda4c6",
+        "sha": "6fa15b6a60fa24876dfe0661a9d02c14f315df4e",
+        "tree": "cf386ebc5c984ad0bfc415a757363e0a5ec0afeb",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -39932,7 +39932,7 @@
             "visibility": "public"
           },
           {
-            "blob": "447959ae565b49f87e1863a404695268abbf2caf",
+            "blob": "0c82ebd8d4aef567af74a9a2d54dc4e70ca29f67",
             "contract": "Original loot computation only; no second loot roll or inventory mutation.",
             "kind": "class",
             "line": 17,
@@ -46004,7 +46004,7 @@
             "visibility": "private"
           },
           {
-            "blob": "392a790914cecfd7488f516eb1a32df887275bc4",
+            "blob": "16b277776258121a3c97dc7901290eac0c6d67b4",
             "contract": "Post-break loot replacement for explicitly unlocked, barehand-only harvesting techniques.",
             "kind": "class",
             "line": 20,
@@ -46433,7 +46433,7 @@
             "visibility": "private"
           },
           {
-            "blob": "3613bafcf86abab0961f8eb10dbdeefd741836f6",
+            "blob": "106fe2b5ba19e9c5daeb7fd67be53455e6b8cc10",
             "contract": "Reusable native material predicates.",
             "kind": "class",
             "line": 22,
@@ -46444,7 +46444,7 @@
             "visibility": "public"
           },
           {
-            "blob": "3613bafcf86abab0961f8eb10dbdeefd741836f6",
+            "blob": "106fe2b5ba19e9c5daeb7fd67be53455e6b8cc10",
             "contract": "",
             "kind": "class",
             "line": 24,
@@ -46455,7 +46455,7 @@
             "visibility": "private"
           },
           {
-            "blob": "3613bafcf86abab0961f8eb10dbdeefd741836f6",
+            "blob": "106fe2b5ba19e9c5daeb7fd67be53455e6b8cc10",
             "contract": "",
             "kind": "record",
             "line": 37,
@@ -46906,10 +46906,10 @@
             "visibility": "public"
           },
           {
-            "blob": "f8c004346475a370f10b8daf3849cc970790540b",
+            "blob": "efbb45266bfa520db2360f1bc6adf7d0dcdeb8e9",
             "contract": "Virtual vanilla tools are context-only stacks: never equipped, granted or persisted.",
             "kind": "class",
-            "line": 17,
+            "line": 19,
             "members": "<init>, allowed, blockInteract, entityInteract, selected, shearTool",
             "name": "ToolForms",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
@@ -46917,10 +46917,10 @@
             "visibility": "public"
           },
           {
-            "blob": "f8c004346475a370f10b8daf3849cc970790540b",
+            "blob": "efbb45266bfa520db2360f1bc6adf7d0dcdeb8e9",
             "contract": "",
             "kind": "class",
-            "line": 68,
+            "line": 53,
             "members": "<init>",
             "name": "ToolForms.VirtualContext",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
