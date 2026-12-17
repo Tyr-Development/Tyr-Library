@@ -31591,7 +31591,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/CombatStatusSchemas.java": "f5bfe623f9f47dca3a4e7f2dac22a118af106511",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/FormSchemas.java": "9fe987a6d50e76cb86690745569520875b768ec4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/GrowthEconomySchemas.java": "261e3e54aa646f80e9f4598f94fd77f29082c99a",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/HarvestSchemas.java": "ae6a594c315d0db8c96730e21a26d318d9f0c2f0",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/HarvestSchemas.java": "30e5b9228dd52df5e6ada8e0af89447d06ab5f2a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/SpecializedSchemas.java": "4a16127c9ccf8be1e34dbdb6b6a2e680f3fea4f8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/UtilitySchemas.java": "2c7a12da57c76e37e58d970df2175f3d391dd3a8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/enchanting/EnchantingModule.java": "6cfc9bb7688fdd42133e45008968b6e31c44c999",
@@ -32297,8 +32297,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MasteryCompletionRuntime.java": "ecd173870a9c752be64d91cea184bf5d4196cc99",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MechanicalCombatRuntime.java": "144a1f63fcdc457e91e3c99826e1f61e2e8dcd38",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MechanicalEffects.java": "68fe8f31d1c1f8327fac085f0eaebebafc254544",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MiningPrediction.java": "d2e538cce4e6cba7167c0a43a14b5ce364ed3976",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MiningUtilities.java": "0f1c662482e147fa990cbca02cdc6dae2376158c",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MiningPrediction.java": "3b55a96c3968e5da8ee2a675af5d1570e0742cd6",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MiningUtilities.java": "f8c2f50f5f961fa9a0e1c71a2d50f2d57db2b61a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ModeRuntime.java": "8d692169322189ed28ef99ffe527b348563c5100",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MovementRuntime.java": "62ebae8b4fdcb739bc92894a8d43d0af265ea43b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MutagenicBrewItem.java": "bd0ddc309d6b377e76480c1a0e778ac762b8daf8",
@@ -32470,8 +32470,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "d5ad15cadfa14e3ffd48d4d43c40523b137c8237",
-        "tree": "4eed9be1df5414750392ad556c9c85c5ac04e372",
+        "sha": "e84eb641ad92df2c2589230e1d79d46816d28bac",
+        "tree": "b1b36d50bfa7194d335b9cc67db5264c1cdda4c6",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -35763,7 +35763,7 @@
             "visibility": "package"
           },
           {
-            "blob": "ae6a594c315d0db8c96730e21a26d318d9f0c2f0",
+            "blob": "30e5b9228dd52df5e6ada8e0af89447d06ab5f2a",
             "contract": "Schema contracts for existing native services; does not introduce new event handlers.",
             "kind": "class",
             "line": 12,
@@ -46290,10 +46290,10 @@
             "visibility": "public"
           },
           {
-            "blob": "d2e538cce4e6cba7167c0a43a14b5ce364ed3976",
+            "blob": "3b55a96c3968e5da8ee2a675af5d1570e0742cd6",
             "contract": "Client prediction only.",
             "kind": "class",
-            "line": 14,
+            "line": 13,
             "members": "<init>, applyFloor, breakSpeed, correctTool, encode, harvest",
             "name": "MiningPrediction",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
@@ -46301,7 +46301,7 @@
             "visibility": "public"
           },
           {
-            "blob": "0f1c662482e147fa990cbca02cdc6dae2376158c",
+            "blob": "f8c2f50f5f961fa9a0e1c71a2d50f2d57db2b61a",
             "contract": "Server-owned mining/scan.",
             "kind": "class",
             "line": 23,
@@ -46312,7 +46312,7 @@
             "visibility": "public"
           },
           {
-            "blob": "0f1c662482e147fa990cbca02cdc6dae2376158c",
+            "blob": "f8c2f50f5f961fa9a0e1c71a2d50f2d57db2b61a",
             "contract": "",
             "kind": "interface",
             "line": 25,
@@ -46323,7 +46323,7 @@
             "visibility": "public"
           },
           {
-            "blob": "0f1c662482e147fa990cbca02cdc6dae2376158c",
+            "blob": "f8c2f50f5f961fa9a0e1c71a2d50f2d57db2b61a",
             "contract": "",
             "kind": "class",
             "line": 33,
@@ -46334,7 +46334,7 @@
             "visibility": "private"
           },
           {
-            "blob": "0f1c662482e147fa990cbca02cdc6dae2376158c",
+            "blob": "f8c2f50f5f961fa9a0e1c71a2d50f2d57db2b61a",
             "contract": "",
             "kind": "record",
             "line": 28,
@@ -46345,10 +46345,10 @@
             "visibility": "private"
           },
           {
-            "blob": "0f1c662482e147fa990cbca02cdc6dae2376158c",
+            "blob": "f8c2f50f5f961fa9a0e1c71a2d50f2d57db2b61a",
             "contract": "",
             "kind": "record",
-            "line": 181,
+            "line": 183,
             "members": "",
             "name": "MiningUtilities.Seen",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
