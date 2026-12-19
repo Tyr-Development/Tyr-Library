@@ -31590,7 +31590,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/XpSourceRouting.java": "677a2c2409646792af60751c205665c0cce02848",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/CombatStatusSchemas.java": "f5bfe623f9f47dca3a4e7f2dac22a118af106511",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/FormSchemas.java": "9fe987a6d50e76cb86690745569520875b768ec4",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/GrowthEconomySchemas.java": "261e3e54aa646f80e9f4598f94fd77f29082c99a",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/GrowthEconomySchemas.java": "410a3d6a2813fd3b3f80b7af8318dd8882409e87",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/HarvestSchemas.java": "7fa302c6fa0f9abd952d28e758ab6fbe6ed41b0d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/SpecializedSchemas.java": "4a16127c9ccf8be1e34dbdb6b6a2e680f3fea4f8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/UtilitySchemas.java": "1e75b64445ada53bb4983af0b7667170c054169a",
@@ -31754,7 +31754,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/RetaliationHistory.java": "82199e8e962d724e44d7588f454c1589deb35281",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/RewardReceiptCondition.java": "ea87fbe7164656b00964125d8ff63b0ca8616a0a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/RewardSource.java": "c8bc9e3f060b885b52acf1a081575910d148b609",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/RootsResourceMath.java": "726462a97daf2be05a357eca68a81228d7fdf65f",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/RootsResourceMath.java": "a266cca6df149a6df90f79841b19e395deece60c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/ScopedFellActor.java": "53045562d99380ddf8a1c417d262e50207b63df0",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/ServantAreaPolicy.java": "9ebafaac7e2b5283a72c9905b136a5a5b342a215",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/ServantResurrectionPolicy.java": "71cd41b7c30c8069b783dcf34f9ce37196ef3ed9",
@@ -31911,7 +31911,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MxpPortableManaHook.java": "f001b50c81b8cd7222c007373d7c81332a622714",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MxpReflect.java": "bb5e5864c7f1519aad914bd5202a65a5e3ce8eb2",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativeMagicIdentity.java": "67fbcfb00596f53a2190f8046d78a1d41a2f36ce",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativePaidSources.java": "166c775dee0f01683a92547f97443570fa724e9d",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativePaidSources.java": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativeSpellTiming.java": "a45e2c1b625db04a2e549fbc79ede1f7d7c07c12",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NeoDirectActions.java": "646c7e6da59d1cff8f863283371434e2ba189b89",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NeoWellDamage.java": "2b16d793a5db430444cf6938dc46583791977e84",
@@ -31922,7 +31922,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PrimalSourceProbe.java": "092b7f343901cb4e52b6561b39896d9c11b47f18",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PsiCastHooks.java": "442ea798f7b2864fa1656931506eee41d51029e9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/RitualSettlement.java": "6079c584cfe95c8ffc6467d5f234ed2272aaf086",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/RootsResourceSkills.java": "0e0651aa066530198491209bc28816eb41afc452",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/RootsResourceSkills.java": "9ec1acb566797d0d082decf97175c5f285b58dbd",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/RootsRitualContext.java": "c0a979733182b15a6343af6c5a90ed0e19438da0",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/SpellCarrierMagnitude.java": "3e92873557fd6db7794d89c0e233e4dd3d03f797",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/AnsArsThriftMixin.java": "d96790f227366919dc1bec2c2c385b63e1ae0f41",
@@ -32200,7 +32200,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/RootsRitualFlareMixin.java": "50beac2c725aae694c45b77a4167743a509db5f7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/RootsRitualGrowMixin.java": "f03967ac2b206416d897e63e09a98f614bf1de53",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/RootsRitualSpawnMixin.java": "e94321e7d3a5a390de94784f4f1d210e4555fe42",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/RootsTerraPaymentMixin.java": "772f8d236fef3fc7b6d1cf73d53b87b12e408088",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/RootsTerraPaymentMixin.java": "4cd214be50dbf3a13cea0bf6cf3717faf76d5154",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/ScriptorArtifactTimingMixin.java": "6b29451e46aecbe729189cdf50dc3459ee73695d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/ScriptorBookTimingMixin.java": "a4de213789bab4fdd7b662c75e9efb8c9a3e555f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/ScriptorCastTimingMixin.java": "707dcb868e79d5eb272e5e2b22f13a3866b02655",
@@ -32470,8 +32470,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "21093ab4dd09e8829d625cebf9190b1cbd8b5da8",
-        "tree": "50ee45e96053b6cac26f5e6a15314559ee6802d5",
+        "sha": "6266d959e01af4982dfa633a3bd9916a25c9d63e",
+        "tree": "173fb4b6ef160b151cfe08d034c9727afd2853f3",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -35752,7 +35752,7 @@
             "visibility": "package"
           },
           {
-            "blob": "261e3e54aa646f80e9f4598f94fd77f29082c99a",
+            "blob": "410a3d6a2813fd3b3f80b7af8318dd8882409e87",
             "contract": "Schema contracts for existing native services; does not introduce new event handlers.",
             "kind": "class",
             "line": 12,
@@ -38821,21 +38821,21 @@
             "visibility": "public"
           },
           {
-            "blob": "726462a97daf2be05a357eca68a81228d7fdf65f",
+            "blob": "a266cca6df149a6df90f79841b19e395deece60c",
             "contract": "Only claim the pinned native 40-Terra maximum or our own last write.",
             "kind": "class",
             "line": 5,
-            "members": "<init>, regen, validSnapshot",
+            "members": "<init>, potency, quote, regen, validSnapshot",
             "name": "RootsResourceMath",
             "package": "io.github.heatwaveqc.tyr.progression.foundation",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/RootsResourceMath.java",
             "visibility": "public"
           },
           {
-            "blob": "726462a97daf2be05a357eca68a81228d7fdf65f",
+            "blob": "a266cca6df149a6df90f79841b19e395deece60c",
             "contract": "",
             "kind": "record",
-            "line": 15,
+            "line": 27,
             "members": "",
             "name": "RootsResourceMath.Plan",
             "package": "io.github.heatwaveqc.tyr.progression.foundation",
@@ -41351,10 +41351,10 @@
             "visibility": "public"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "Independent receipt scopes; native operations remain authoritative.",
             "kind": "class",
-            "line": 11,
+            "line": 13,
             "members": "<init>, credit, eligible",
             "name": "NativePaidSources",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -41362,10 +41362,10 @@
             "visibility": "public"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "",
             "kind": "class",
-            "line": 101,
+            "line": 114,
             "members": "before, personalCaller, price, removed, spend",
             "name": "NativePaidSources.Embers",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -41373,10 +41373,10 @@
             "visibility": "public"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "",
             "kind": "class",
-            "line": 103,
+            "line": 116,
             "members": "<init>",
             "name": "NativePaidSources.Embers.Scope",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -41384,10 +41384,10 @@
             "visibility": "private"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "",
             "kind": "class",
-            "line": 143,
+            "line": 156,
             "members": "before, cast, effect, nominalQuote, price, rebate",
             "name": "NativePaidSources.Goety",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -41395,10 +41395,10 @@
             "visibility": "public"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "",
             "kind": "class",
-            "line": 148,
+            "line": 161,
             "members": "<init>",
             "name": "NativePaidSources.Goety.Scope",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -41406,10 +41406,10 @@
             "visibility": "private"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "",
             "kind": "record",
-            "line": 152,
+            "line": 165,
             "members": "",
             "name": "NativePaidSources.Goety.Wallet",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -41417,10 +41417,10 @@
             "visibility": "private"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "",
             "kind": "class",
-            "line": 22,
+            "line": 24,
             "members": "before, cast, isPersonal, price, removed",
             "name": "NativePaidSources.Hex",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -41428,10 +41428,10 @@
             "visibility": "public"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "",
             "kind": "class",
-            "line": 24,
+            "line": 26,
             "members": "<init>",
             "name": "NativePaidSources.Hex.Scope",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -41439,21 +41439,21 @@
             "visibility": "private"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "",
             "kind": "class",
-            "line": 71,
-            "members": "before, effect, release, removed",
+            "line": 73,
+            "members": "before, effect, quote, release, removed",
             "name": "NativePaidSources.Roots",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativePaidSources.java",
             "visibility": "public"
           },
           {
-            "blob": "166c775dee0f01683a92547f97443570fa724e9d",
+            "blob": "a930d01b8b995855a0f7b96ffd53bf36cf75ce98",
             "contract": "",
             "kind": "class",
-            "line": 73,
+            "line": 75,
             "members": "<init>",
             "name": "NativePaidSources.Roots.Scope",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -41648,11 +41648,11 @@
             "visibility": "public"
           },
           {
-            "blob": "0e0651aa066530198491209bc28816eb41afc452",
+            "blob": "9ec1acb566797d0d082decf97175c5f285b58dbd",
             "contract": "Native attachment remains the single source of truth.",
             "kind": "class",
             "line": 16,
-            "members": "<init>, accept, regen, supported",
+            "members": "<init>, accept, potency, regen, supported",
             "name": "RootsResourceSkills",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/RootsResourceSkills.java",
@@ -44728,11 +44728,11 @@
             "visibility": "public"
           },
           {
-            "blob": "772f8d236fef3fc7b6d1cf73d53b87b12e408088",
+            "blob": "4cd214be50dbf3a13cea0bf6cf3717faf76d5154",
             "contract": "",
             "kind": "class",
-            "line": 15,
-            "members": "tmm$debit, tmm$effect, tmm$release",
+            "line": 17,
+            "members": "tmm$debit, tmm$effect, tmm$release, tyr$held, tyr$price",
             "name": "RootsTerraPaymentMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/RootsTerraPaymentMixin.java",
