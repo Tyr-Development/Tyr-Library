@@ -10944,19 +10944,19 @@
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
-          "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java": "a8e6650b19ef2cb696c09df05ba776f501286833",
-          "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseSelection.java": "f091999b570a9f0a71bfbd3a4750b04d43067274",
-          "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeCatalogHouse.java": "ed29d94a24f176d751a9dea1f4e9b8a6ce004cd7",
+          "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java": "16308393bc29ebfddfb67175caed570a068a31ef",
+          "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseSelection.java": "1abeb7ae3425e8419fe53f0f2410a8db6efeb57c",
+          "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeCatalogHouse.java": "881f8793a12b5dc915087e12259b83c63062a93e",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeMineShaft.java": "7dd40306508fe159e63c1b7942960e09bc31a54c",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/PlacementProtection.java": "9868d83c29bec57bd752e68772f34b121424a90e",
-          "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java": "3a72008cb27fc1a9412d9cb508f61dbbd07a6892",
+          "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java": "a801c3aa2c13d374be0e4a9589a569419a045a28",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/TyrPrefab.java": "335e049f6d0aecc1e75394ba237371a6bfb7f3e7",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/BuildingMethodsMixin.java": "61935964799329bace3f6b1e637f746c0e8dd690",
-          "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
-          "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "668f53c4f3233a63a36da49a5dee059f59455607"
+          "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "b6e996ea4c3abb0e669da09c81d68ba1c209068d",
+          "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "6726c6870484a39bd62bf1431f6cb3087684d540"
         },
-        "sha": "decedb6876a971f14263f7ae5b9d55c30c510a7e",
-        "tree": "7eb46588105279487db346577bd789caafedc65b",
+        "sha": "2f30ab7c338f23bd044764657fde5476f17e16a4",
+        "tree": "44b544ab3651fa98e730e8ca07e5d25cea8cff50",
         "types": [
           {
             "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -11003,21 +11003,21 @@
             "visibility": "public"
           },
           {
-            "blob": "a8e6650b19ef2cb696c09df05ba776f501286833",
+            "blob": "16308393bc29ebfddfb67175caed570a068a31ef",
             "contract": "Pack-owned, restart-loaded catalog; no client uploads or network-supplied paths.",
             "kind": "class",
-            "line": 15,
-            "members": "<init>, entries, find, inflate, load, read",
+            "line": 19,
+            "members": "<init>, colorBeds, entries, find, hasBed, inflate",
             "name": "HouseCatalog",
             "package": "io.github.heatwaveqc.tyr.prefab",
             "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java",
             "visibility": "public"
           },
           {
-            "blob": "a8e6650b19ef2cb696c09df05ba776f501286833",
+            "blob": "16308393bc29ebfddfb67175caed570a068a31ef",
             "contract": "",
             "kind": "record",
-            "line": 20,
+            "line": 24,
             "members": "freshStructure",
             "name": "HouseCatalog.Entry",
             "package": "io.github.heatwaveqc.tyr.prefab",
@@ -11025,10 +11025,10 @@
             "visibility": "public"
           },
           {
-            "blob": "a8e6650b19ef2cb696c09df05ba776f501286833",
+            "blob": "16308393bc29ebfddfb67175caed570a068a31ef",
             "contract": "",
             "kind": "class",
-            "line": 29,
+            "line": 52,
             "members": "",
             "name": "HouseCatalog.Snapshot",
             "package": "io.github.heatwaveqc.tyr.prefab",
@@ -11036,18 +11036,18 @@
             "visibility": "private"
           },
           {
-            "blob": "f091999b570a9f0a71bfbd3a4750b04d43067274",
+            "blob": "1abeb7ae3425e8419fe53f0f2410a8db6efeb57c",
             "contract": "Extra data on the native configuration, not an enum ordinal or a file path.",
             "kind": "interface",
             "line": 3,
-            "members": "tyrPrefab$digest, tyrPrefab$id, tyrPrefab$select",
+            "members": "tyrPrefab$digest, tyrPrefab$id, tyrPrefab$overrideBed, tyrPrefab$select",
             "name": "HouseSelection",
             "package": "io.github.heatwaveqc.tyr.prefab",
             "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseSelection.java",
             "visibility": "public"
           },
           {
-            "blob": "ed29d94a24f176d751a9dea1f4e9b8a6ce004cd7",
+            "blob": "881f8793a12b5dc915087e12259b83c63062a93e",
             "contract": "Adapts authored Prefab Structure data to the stock HouseConfiguration return contract.",
             "kind": "class",
             "line": 20,
@@ -11080,11 +11080,11 @@
             "visibility": "public"
           },
           {
-            "blob": "3a72008cb27fc1a9412d9cb508f61dbbd07a6892",
+            "blob": "a801c3aa2c13d374be0e4a9589a569419a045a28",
             "contract": "Native Structure hooks only: clearing sparse templates must not erase omitted terrain.",
             "kind": "class",
-            "line": 20,
-            "members": "BeforeBuilding, BlockShouldBeClearedDuringConstruction, CustomBlockProcessingHandled, alignFacing",
+            "line": 24,
+            "members": "AfterBuilding, BeforeBuilding, BlockShouldBeClearedDuringConstruction, CustomBlockProcessingHandled, prepareBlock",
             "name": "SparseCatalogStructure",
             "package": "io.github.heatwaveqc.tyr.prefab",
             "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java",
@@ -11113,10 +11113,10 @@
             "visibility": "public"
           },
           {
-            "blob": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
+            "blob": "b6e996ea4c3abb0e669da09c81d68ba1c209068d",
             "contract": "",
             "kind": "class",
-            "line": 20,
+            "line": 22,
             "members": "<init>, tyrPrefab$authoredControls, tyrPrefab$cycle, tyrPrefab$labelLayout, tyrPrefab$layout, tyrPrefab$picture",
             "name": "GuiHouseMixin",
             "package": "io.github.heatwaveqc.tyr.prefab.mixin",
@@ -11124,11 +11124,11 @@
             "visibility": "public"
           },
           {
-            "blob": "668f53c4f3233a63a36da49a5dee059f59455607",
+            "blob": "6726c6870484a39bd62bf1431f6cb3087684d540",
             "contract": "",
             "kind": "class",
             "line": 20,
-            "members": "tyrPrefab$digest, tyrPrefab$guard, tyrPrefab$id, tyrPrefab$read, tyrPrefab$resolve, tyrPrefab$select",
+            "members": "tyrPrefab$digest, tyrPrefab$guard, tyrPrefab$id, tyrPrefab$overrideBed, tyrPrefab$read, tyrPrefab$resolve",
             "name": "HouseConfigurationMixin",
             "package": "io.github.heatwaveqc.tyr.prefab.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java",
@@ -33875,7 +33875,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClassAbilities.java": "d6e0b1bf86fafe90fb476a963522cbef4a3fcdda",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClientNightVision.java": "70d9dca677abb901c9d1e2d002b5a40d4c01ce27",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClientPowerSnapshot.java": "851cd68f88e13ea391c04f52e5d75bf874f84352",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClothingApi.java": "536c9d9b69dc248bf0ba07b2f6fa0f5823b32b49",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClothingApi.java": "9d6026584e1539363a8ad7a95952bc3fe94f781e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CombatMatch.java": "6ae1dd9e1d1eadf91aa4866c80f504c10f45cc30",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CombatRuntime.java": "63960fd1bb26e925e01424469d02203c79aa5f14",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CoreDamageRuntime.java": "d6da562f36229b6c3ba2eb86deb263b280b472e1",
@@ -33891,7 +33891,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ElixirRuntime.java": "2355994ad3a57226dab85d3cd42081748eabfa66",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/Enrollment.java": "414429777c9f07841f454cb8ab158514a33e25b8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/EnvironmentalDefense.java": "9aa194356cee16d2d6dbb497e7b7f6eb8c972489",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/EquipmentExclusion.java": "1b3d9266c097d08192706c1a633f1aa9d82a1d47",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/EquipmentExclusion.java": "c106868ba907bf7b2553db856e2d1db13e3db3db",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ExperienceBonuses.java": "daab7ef7b5273f61b97256682442ba7576a1c03c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ExperienceGrowth.java": "bdb24bb244623607b7137727f884ed2868e93863",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ExperienceModifiers.java": "5d3a3a81fbc08b8fbbca965b48d4ccb14a4a57e6",
@@ -34005,7 +34005,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/capabilities/InteractionNative.java": "6e2dcd6257aa5fff2f5e1276cdd8661331e388b5",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/capabilities/IntrinsicDefenseRuntime.java": "9a711c9f7dfe5e5d7f2b19edf92fa470855ccba9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/capabilities/InventoryCapabilities.java": "2ef1ec92c98214961b21dafdb39e82040d771901",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/capabilities/InventoryNative.java": "b074240fab863703d2026f4a48091d783c2bdf42",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/capabilities/InventoryNative.java": "c4539410b573aa2d9c463aa78822563fa62e85b8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/capabilities/MovementCapabilities.java": "c94d38136b2097f91d597b17ba027f93f651ceda",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/capabilities/OffensiveCapabilities.java": "505e1d71e18c162e8eb1aa98daff6478e4e8a1d1",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/capabilities/OffensiveNative.java": "989df17ead60c1fa35c7b8cdc6004c37c315a722",
@@ -34103,8 +34103,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/grove/GroveRecords.java": "d266334e255c12c18792a341d57d294d111106d9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/grove/GroveSage.java": "6990f1370519068a026d80685672b8fdf2694fc1",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/grove/Hearth.java": "36cadf506fa2cf1678a732a6b8f8dc43f601289c",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/grove/Pixie.java": "9a52ed5f1acd9a592fbe947358bc4c5fb1939170",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/BareZerker.java": "f9044923ef777e930fcd2e20a4ebeda17ea1364a",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/grove/Pixie.java": "40846625af7e3d0121da05029b3fca4adae229ae",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/BareZerker.java": "be92f739eab7d3e94d29560fae61a2aa124f8e85",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/Beastfriend.java": "92095118b31f06914868355735d8204fecf97438",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/MartialPaths.java": "6808bc368a81c69e33676fb5d67601a6eea8123c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/MartialRules.java": "bed68ae48f61845d2132dfde0879a0d27277eb7a",
@@ -34143,8 +34143,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "69506c02e1908e31eab1a7408ff310036906db1e",
-        "tree": "ca3e56466efe8e8bb236f61da451a425daab54e4",
+        "sha": "7fe71883517e00c6c5880f99f7d946a0c2aa0308",
+        "tree": "6a1351b139d493f605ba047eed0fecf9948b479d",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -47798,11 +47798,11 @@
             "visibility": "public"
           },
           {
-            "blob": "536c9d9b69dc248bf0ba07b2f6fa0f5823b32b49",
+            "blob": "9d6026584e1539363a8ad7a95952bc3fe94f781e",
             "contract": "Shared clothing entitlement API.",
             "kind": "class",
-            "line": 21,
-            "members": "<init>, blocksUnarmored, isNonProtective, isUnarmored, powersSuspended, suspendsMonk",
+            "line": 24,
+            "members": "<init>, blocksUnarmored, isNonProtective, isUnarmored, mayRemoveArmor, powersSuspended",
             "name": "ClothingApi",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClothingApi.java",
@@ -48062,7 +48062,7 @@
             "visibility": "public"
           },
           {
-            "blob": "1b3d9266c097d08192706c1a633f1aa9d82a1d47",
+            "blob": "c106868ba907bf7b2553db856e2d1db13e3db3db",
             "contract": "Owned-skill equipment replacement.",
             "kind": "class",
             "line": 21,
@@ -50361,7 +50361,7 @@
             "visibility": "public"
           },
           {
-            "blob": "b074240fab863703d2026f4a48091d783c2bdf42",
+            "blob": "c4539410b573aa2d9c463aa78822563fa62e85b8",
             "contract": "",
             "kind": "class",
             "line": 16,
@@ -52330,10 +52330,10 @@
             "visibility": "private"
           },
           {
-            "blob": "9a52ed5f1acd9a592fbe947358bc4c5fb1939170",
+            "blob": "40846625af7e3d0121da05029b3fca4adae229ae",
             "contract": "Hand pollination, bonded mounts and paid server-resolved glowstone casts.",
             "kind": "class",
-            "line": 57,
+            "line": 56,
             "members": "<init>, action, attack, bonded, breakBlock, check",
             "name": "Pixie",
             "package": "io.github.heatwaveqc.tyr.progression.runtime.paths.grove",
@@ -52341,10 +52341,10 @@
             "visibility": "public"
           },
           {
-            "blob": "9a52ed5f1acd9a592fbe947358bc4c5fb1939170",
+            "blob": "40846625af7e3d0121da05029b3fca4adae229ae",
             "contract": "",
             "kind": "record",
-            "line": 61,
+            "line": 60,
             "members": "",
             "name": "Pixie.Harvest",
             "package": "io.github.heatwaveqc.tyr.progression.runtime.paths.grove",
@@ -52352,7 +52352,7 @@
             "visibility": "private"
           },
           {
-            "blob": "f9044923ef777e930fcd2e20a4ebeda17ea1364a",
+            "blob": "be92f739eab7d3e94d29560fae61a2aa124f8e85",
             "contract": "Night ordeal, bare equipment, post-mitigation Fury and personal combat benefits.",
             "kind": "class",
             "line": 43,
@@ -52363,7 +52363,7 @@
             "visibility": "public"
           },
           {
-            "blob": "f9044923ef777e930fcd2e20a4ebeda17ea1364a",
+            "blob": "be92f739eab7d3e94d29560fae61a2aa124f8e85",
             "contract": "",
             "kind": "record",
             "line": 46,
@@ -52374,7 +52374,7 @@
             "visibility": "private"
           },
           {
-            "blob": "f9044923ef777e930fcd2e20a4ebeda17ea1364a",
+            "blob": "be92f739eab7d3e94d29560fae61a2aa124f8e85",
             "contract": "",
             "kind": "record",
             "line": 350,
