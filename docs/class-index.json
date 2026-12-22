@@ -33060,7 +33060,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientKeys.java": "6b7dce2e60977b08a8eaa1999cd6fcdd56b60988",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientPassivePowers.java": "7c138aba8c271478875ab45c92d83fdbcec3b471",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientTooltipMilestones.java": "e4db11dfa295f8fb35c650f55e83e8bd5ed742b5",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientVision.java": "8b76c35250d132b78e64ad29c383c36a010db36b",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientVision.java": "17705b7546850253c831cce898cb22f1ed6d3965",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClothingColors.java": "24f117ed2202b0e372ae989c0c3a4bf0c54933f7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClothingGeometry.java": "22b7cd05adcd2f0dcc01e03002ed68f814ab60de",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ControlsDefaultsPolicy.java": "fe6957c3a2929407181461c11371c086a604e3dc",
@@ -33434,6 +33434,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/VirtualEnchantmentMixin.java": "5bb35cd0881d6eef78add026235bdf84bb72d302",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/VirtualToolLootMixin.java": "0c82ebd8d4aef567af74a9a2d54dc4e70ca29f67",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/WallClimbingMixin.java": "6d289b611adedc3618ce4c024a4e7b5a24b7daa4",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/WaterVisionMixin.java": "589c37e1765cb9c3b83ab3d92e7db9dbe148b3b8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/domestic/BrushWearMixin.java": "67e2af8c5f69dc47d9315d84b6e59264dfff834c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/domestic/CakeServingMixin.java": "3b6aae32b53ab570b43458cf6223b85a2ec2b97e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/domestic/CampfireMealMixin.java": "911a770050db98ef6360f3c13b1ac8d3b18042e2",
@@ -33942,7 +33943,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/NewbieMode.java": "b18cbb82700a00e107d31c544f157e15e8c5c18c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ObservedTrials.java": "bb602db09856ab8b502a44af9d16af488733a7a3",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OffensiveRuntime.java": "2353e02e7647bf3f08402444a188c5822337d5d7",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OrdealRuntime.java": "a23f3632e787a2719aba41371a8e1657f63bdae0",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OrdealRuntime.java": "94a16d8e9ded6d3e0bb308bd439c9fe121bf8924",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OtherworldHarvest.java": "86abbb4c1d18b3f4e0076d70eea0b97c70966a8a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OwnedMagicDamage.java": "9c78d87502867d1dc478c3a14503fee880bf56ba",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OwnedWear.java": "50e75ea2a5532704b15177343b5785bb464f6acb",
@@ -34143,8 +34144,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "b7b7f47f5062af25c34fb20d5d1c4fba9e8961e7",
-        "tree": "1c338b02d0841e2ed263de67e549df2cf7c34bfe",
+        "sha": "967d022b46a80e116dc515c78d756d3485e2949b",
+        "tree": "16ce2e61e9d6893927e0ccdeaeff351331d4fbea",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -35324,11 +35325,11 @@
             "visibility": "public"
           },
           {
-            "blob": "8b76c35250d132b78e64ad29c383c36a010db36b",
+            "blob": "17705b7546850253c831cce898cb22f1ed6d3965",
             "contract": "Persistent server-projected visual powers, scoped to player identity and dimension.",
             "kind": "class",
             "line": 20,
-            "members": "<init>, accept, astralStage, clear, clonePlayer, entitled",
+            "members": "<init>, accept, astralStage, clear, clearWater, clonePlayer",
             "name": "ClientVision",
             "package": "io.github.heatwaveqc.tyr.progression.client",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientVision.java",
@@ -41888,6 +41889,17 @@
             "name": "WallClimbingMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/WallClimbingMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "589c37e1765cb9c3b83ab3d92e7db9dbe148b3b8",
+            "contract": "Apply earned water sight after More Darkness sets murky water at the default TAIL order (1000).",
+            "kind": "class",
+            "line": 14,
+            "members": "tyr$waterVision",
+            "name": "WaterVisionMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/WaterVisionMixin.java",
             "visibility": "public"
           },
           {
@@ -48920,10 +48932,10 @@
             "visibility": "package"
           },
           {
-            "blob": "a23f3632e787a2719aba41371a8e1657f63bdae0",
+            "blob": "94a16d8e9ded6d3e0bb308bd439c9fe121bf8924",
             "contract": "Owns native ordeal lifecycle, including cleanup when the configured skill is lost.",
             "kind": "class",
-            "line": 16,
+            "line": 14,
             "members": "<init>, active, activeKill, activeTick, complete, forget",
             "name": "OrdealRuntime",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
@@ -54062,13 +54074,14 @@
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnPolicy.java": "180dc468135f75c42e3a20d811b1c8fefc271781",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnSearch.java": "ed3459cc54cda2152dab148566b1a01859dd1e40",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/TerrainSurfaceOracle.java": "aa6fe7f0547d01449d6c35138e2a10e50bf12e91",
+          "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/PreserveInfinityTemperatureSeedMixin.java": "d7af98ae44f51f69a6ead295d02940fa459c9103",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/RestoreInfinityFluidPickerMixin.java": "2ec2c1e8dc4ba0fe30f68798f1603ac26a7b991c",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/ApotheosisCharmPotionBridge.java": "0a9110d40bb8ecca5b51cd1a61dbac4e900abf5b",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CaptureInstancePolicy.java": "53f364e158bc375eaa8336f4886cdd8f20aa0573",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CapturingPolicy.java": "c6bc09d98ba69ef3a2e91afe0fd74b608a958493",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmPotionEligibility.java": "d458e4dd5b5d6139f514ab3f283e3c8c0cd92e3e",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmRepairEligibility.java": "adcdecf7121d5031f282aa75e23a17aeb040a6aa",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java": "e638ccfb95c752f1cf1a1e0f11c85d5305fc08a6",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java": "15167fa4ad5366721215bbcd7848fa0a4738b963",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/EvilCraftReplicationPolicy.java": "e82dc4fa176ced83daf281169e1f941b057da352",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/NeoFlaskDoseGuard.java": "028314eb811e5ba9226304ff5f443769da642404",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java": "5370744ffd9bd5ae7e7f916f8ff0050da8834a88",
@@ -54079,10 +54092,12 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/ExactProviderMixinPlugin.java": "6e7088fa9441bb3dad3da64c9c343ad299aa277a",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/InventoryBookMixinPlugin.java": "75e02cb0165a3601836855a23723da30728f96bc",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PearlMixinPlugin.java": "8a790edc021ff12a427132a84b0503f269a780dd",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/QshopMixinPlugin.java": "ec93f2da45f132c85b2b98fb43c2e495895e4c89",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/StorageMixinPlugin.java": "dd9a5511356e990f4829940fdc522cce6bb461aa",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmEligibilityMixin.java": "aaf5e4ada3e428e0467b1f9bcc9645270f5b030b",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmRecipeMixin.java": "4ebe0de7ed8ace9ac3b82bfd3e2e02f8757f8ed5",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/BackportPearlTicketMixin.java": "42374f0b765c36941f717d9dd21c7bb27f6b98df",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftRandomSpiritMixin.java": "1987d5ec4d2a46c8ac3c1ca6ab818c175a22f8d0",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritFurnaceMixin.java": "20c0d49536e0dc2c394b8c9f726744c165aa818f",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritReanimatorMixin.java": "729c909896de5b14ca09a834974e1e8b90f352f9",
@@ -54105,11 +54120,12 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/shop/ShopRegistryAccess.java": "08c277d48b717790517c18d310aeb7b3e5522d9d",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/PortableStorageSafety.java": "6843f9f53171e67040639c352343a9b73c601932",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java": "075c59bcd0d5ed76b5ee282eed8b88e2c6db5ba5",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java": "5976832afed5b022f95c879caaa5dfb34e27371d",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "94b714b4fb4f6979f6da949e46adff725099b807"
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java": "9c17994280daabd29647b96dc5ba8bc19869b470",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "1c733362562a5afcb14340063caa4a5510349000",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java": "92e81444e0d3eb02c4750d6b7aea632a66c1710f"
         },
-        "sha": "8cd3e934f8a5ee1651e2caad4f5ee5dff23dd210",
-        "tree": "532476fcb9ed6aa4763336431ca1539ce6b9180d",
+        "sha": "8b83556125a9b8b800851aad13a2d904254f5525",
+        "tree": "447ba292ceeed4ff7252b93d37c0b90d5d7f2a16",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -54365,6 +54381,17 @@
             "visibility": "package"
           },
           {
+            "blob": "d7af98ae44f51f69a6ead295d02940fa459c9103",
+            "contract": "The private deep-climate alias must keep vanilla temperature's original seed salt.",
+            "kind": "class",
+            "line": 15,
+            "members": "tyr$preserveTemperatureSeed",
+            "name": "PreserveInfinityTemperatureSeedMixin",
+            "package": "io.github.heatwaveqc.tmm.worldgen.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/PreserveInfinityTemperatureSeedMixin.java",
+            "visibility": "public"
+          },
+          {
             "blob": "2ec2c1e8dc4ba0fe30f68798f1603ac26a7b991c",
             "contract": "Tectonic 3.0.28's constructor-return hook matches path \"overworld\", even for infinity_cave:overworld, and overwrites its -123 global fluid picker.",
             "kind": "class",
@@ -54431,11 +54458,11 @@
             "visibility": "package"
           },
           {
-            "blob": "e638ccfb95c752f1cf1a1e0f11c85d5305fc08a6",
+            "blob": "15167fa4ad5366721215bbcd7848fa0a4738b963",
             "contract": "Opt-in compatibility features; keep client and server common config aligned.",
             "kind": "class",
             "line": 4,
-            "members": "<init>, charmRecipe, charmRepair, evilcraftCapture, flaskProtection, goetySoulAbsorber",
+            "members": "<init>, charmRecipe, charmRepair, disableBackportPearlTickets, evilcraftCapture, flaskProtection",
             "name": "CompatibilityConfig",
             "package": "io.github.heatwaveqc.tyr.utilities",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java",
@@ -54563,6 +54590,17 @@
             "visibility": "public"
           },
           {
+            "blob": "8a790edc021ff12a427132a84b0503f269a780dd",
+            "contract": "Restrict the ticket intervention to the reviewed implementation.",
+            "kind": "class",
+            "line": 6,
+            "members": "requirements",
+            "name": "PearlMixinPlugin",
+            "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PearlMixinPlugin.java",
+            "visibility": "public"
+          },
+          {
             "blob": "ec93f2da45f132c85b2b98fb43c2e495895e4c89",
             "contract": "",
             "kind": "class",
@@ -54604,6 +54642,17 @@
             "name": "ApotheosisPotionCharmRecipeMixin",
             "package": "io.github.heatwaveqc.tyr.utilities.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmRecipeMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "42374f0b765c36941f717d9dd21c7bb27f6b98df",
+            "contract": "Tick, dimension transfer and login all call this provider-local ticket helper.",
+            "kind": "class",
+            "line": 15,
+            "members": "tyr$skipPearlTicket",
+            "name": "BackportPearlTicketMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/BackportPearlTicketMixin.java",
             "visibility": "public"
           },
           {
@@ -54871,18 +54920,18 @@
             "visibility": "public"
           },
           {
-            "blob": "5976832afed5b022f95c879caaa5dfb34e27371d",
+            "blob": "9c17994280daabd29647b96dc5ba8bc19869b470",
             "contract": "Original C3 router transformation; inputs are local exact publisher archives, never bundled data.",
             "kind": "class",
             "line": 12,
-            "members": "<init>, canonical, choose, digest, generate, gradient",
+            "members": "<init>, canonical, checkedBytes, choose, digest, generate",
             "name": "InfinityRouter",
             "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java",
             "visibility": "public"
           },
           {
-            "blob": "94b714b4fb4f6979f6da949e46adff725099b807",
+            "blob": "1c733362562a5afcb14340063caa4a5510349000",
             "contract": "Registers a required in-memory server-data pack, before registry loading on either physical side.",
             "kind": "class",
             "line": 18,
@@ -54893,15 +54942,26 @@
             "visibility": "public"
           },
           {
-            "blob": "94b714b4fb4f6979f6da949e46adff725099b807",
+            "blob": "1c733362562a5afcb14340063caa4a5510349000",
             "contract": "No generated upstream data is written to disk, even on reload.",
             "kind": "class",
-            "line": 67,
+            "line": 73,
             "members": "<init>, close, getNamespaces, getResource, getRootResource, listResources",
             "name": "InfinityRouterPack.MemoryResources",
             "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java",
             "visibility": "private"
+          },
+          {
+            "blob": "92e81444e0d3eb02c4750d6b7aea632a66c1710f",
+            "contract": "Opt-in 1.21.1 tall terrain trial.",
+            "kind": "class",
+            "line": 17,
+            "members": "<init>, compose, generate, isolate, original, put",
+            "name": "LithosphereRouter",
+            "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java",
+            "visibility": "package"
           }
         ]
       },
