@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 — Machine recipe discovery
+
+- Add server-selected item and fluid displays for machine processes. JEI and EMI now show the workstation, retained catalysts, consumed inputs, output alternatives and per-slot notes.
+- Replace the connected player's pages at login and datapack reload. Missing workstations and invalid providers are isolated. An empty list removes prior pages.
+- Keep special crafting, other public APIs and the existing compile-only viewer versions. No new third-party code or assets are bundled.
+- The first planned consumer is [Tyr Full Stack](https://github.com/Tyr-Development/Tyr-Full-Stack/issues/3). Test client search, optional viewers, reload and multiplayer in an authorized build. Products requiring exactly 0.2.1 need a compatible release before the pack upgrades.
+
 ## 0.2.1 — native physiology compatibility patch
 
 - Restore native physiology observations for the exact reviewed TMM roster: Dragon Survival 2.0.76 and Witchery / Forbidden Magic 0.5.42+mc1.21.1; retain the reviewed historical versions and Goety 3.2.3.

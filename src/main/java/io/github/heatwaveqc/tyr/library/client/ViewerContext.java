@@ -6,6 +6,10 @@ import java.util.List;
 /** Client-only adapter lifecycle. Do not invoke from mod constructor/server. */
 final class ViewerContext {
     private ViewerContext() {}
+    static List<MachinePages> machines() {
+        var listener = Minecraft.getInstance().getConnection();
+        return listener == null ? List.of() : MachineDiscovery.pages(listener.getConnection().channel());
+    }
     static List<CraftingDisplay> collect(RecipeManager manager) {
         Minecraft mc = Minecraft.getInstance();
         var level = mc.level;
