@@ -139,7 +139,7 @@
         "tree": "f2ac99afd1e822cf23796c533aa84c0066e56730",
         "types": []
       },
-      "source_status": "no production declarations on main"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Garden-of-Friendship": {
       "release": {
@@ -437,7 +437,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Garden-of-Friendship",
       "source": {
         "blobs": {
@@ -678,7 +678,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Traders-Vengeance": {
       "release": {
@@ -1241,7 +1241,7 @@
         },
         "version": "0.1.1-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Traders-Vengeance",
       "source": {
         "blobs": {
@@ -1727,7 +1727,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Economy": {
       "release": {
@@ -5739,7 +5739,7 @@
         },
         "version": "0.1.2-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Tyr-Economy",
       "source": {
         "blobs": {
@@ -9570,18 +9570,18 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Horror": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "22ea5afa5634c94e2c5e4bb02713c281f70245eb",
         "tree": "b15566afff61fd57dfa4ae4e13eb5ca845be1446",
         "types": []
       },
-      "source_status": "no production declarations on main"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Library": {
       "release": {
@@ -9591,10 +9591,15 @@
           "io.github.heatwaveqc.tyr.library.area.BoundedAreaScheduler.Operation",
           "io.github.heatwaveqc.tyr.library.area.BoundedAreaScheduler.Settlement",
           "io.github.heatwaveqc.tyr.library.attribute.OwnedAttributeModifiers",
+          "io.github.heatwaveqc.tyr.library.client.MachineLayout",
+          "io.github.heatwaveqc.tyr.library.client.MachineLayout.Placement",
+          "io.github.heatwaveqc.tyr.library.client.MachineLayout.Role",
           "io.github.heatwaveqc.tyr.library.client.TyrEmiPlugin",
           "io.github.heatwaveqc.tyr.library.client.TyrEmiPlugin.Display",
+          "io.github.heatwaveqc.tyr.library.client.TyrEmiPlugin.Process",
           "io.github.heatwaveqc.tyr.library.client.TyrJeiPlugin",
           "io.github.heatwaveqc.tyr.library.client.TyrJeiPlugin.Category",
+          "io.github.heatwaveqc.tyr.library.client.TyrJeiPlugin.MachineCategory",
           "io.github.heatwaveqc.tyr.library.client.ViewerContext",
           "io.github.heatwaveqc.tyr.library.compat.NeoForgeProviderVersions",
           "io.github.heatwaveqc.tyr.library.compat.OptionalReflection",
@@ -9622,6 +9627,11 @@
           "io.github.heatwaveqc.tyr.library.discovery.DiscoverableCraftingRecipe",
           "io.github.heatwaveqc.tyr.library.discovery.DiscoveryContext",
           "io.github.heatwaveqc.tyr.library.discovery.DiscoveryLimits",
+          "io.github.heatwaveqc.tyr.library.discovery.MachineDiscovery",
+          "io.github.heatwaveqc.tyr.library.discovery.MachineDiscovery.Sync",
+          "io.github.heatwaveqc.tyr.library.discovery.MachineDisplay",
+          "io.github.heatwaveqc.tyr.library.discovery.MachineDisplay.Slot",
+          "io.github.heatwaveqc.tyr.library.discovery.MachinePages",
           "io.github.heatwaveqc.tyr.library.discovery.PublicItems",
           "io.github.heatwaveqc.tyr.library.discovery.RecipeDiscovery",
           "io.github.heatwaveqc.tyr.library.protection.ProtectionGuards",
@@ -9641,45 +9651,46 @@
           "io.github.heatwaveqc.tyr.library.transaction.MeasuredPayment",
           "io.github.heatwaveqc.tyr.library.transaction.ReceiptHistory"
         ],
-        "jar_sha256": "cbb13ba65e39b63d5821aaaed63cb52a7c24986e3103f5c9e8d67893f34554b1",
+        "jar_sha256": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              848959908,
+              924599892,
               176,
-              "sha256:8e3bb231273c46d5a6ac2475434b1ff232ee8439a44775c3ff429807deb34e29"
+              "sha256:6e7ae89009f8c86f533e7ac2bdb9720c0a16457a1cc3c84d332576c3650a7f95"
             ],
             [
               "release-manifest.json",
-              848959910,
-              1630,
-              "sha256:2198d36153e9305ec672ae8b6b97729a904040c4362848066cc755789892f9e6"
+              924599889,
+              1635,
+              "sha256:d4423527fdc5efbabebe5a55540a017463ea58839aad0ad693a6557ada0e7542"
             ],
             [
-              "tyr_library-0.2.1.jar",
-              848959911,
-              100326,
-              "sha256:cbb13ba65e39b63d5821aaaed63cb52a7c24986e3103f5c9e8d67893f34554b1"
+              "tyr_library-0.3.0.jar",
+              924599893,
+              125047,
+              "sha256:81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c"
             ]
           ],
-          "id": 473289394,
-          "tag": "v0.2.1"
+          "id": 493740486,
+          "tag": "v0.3.0"
         },
         "receipt": {
           "attempt": 1,
-          "job": 147243013463,
-          "run": 47997097078
+          "job": 158254142167,
+          "run": 51234041428
         },
-        "sha": "2a40429c467fb42ea861a03c03c4a500a9268a79",
+        "sha": "32e3de99f25df86e47b3691405c12531de19a68d",
         "snapshot": {
           "blobs": {
-            "src/main/java/io/github/heatwaveqc/tyr/library/TyrLibrary.java": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
+            "src/main/java/io/github/heatwaveqc/tyr/library/TyrLibrary.java": "c659b655b254781bec536749c85573f714e78008",
             "src/main/java/io/github/heatwaveqc/tyr/library/area/BoundedAreaScheduler.java": "1d8dd777a128a79a30996d800ceddf4f46687987",
             "src/main/java/io/github/heatwaveqc/tyr/library/attribute/OwnedAttributeModifiers.java": "dfa1ed9b47437ae9425c674531093c621704aaec",
-            "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrEmiPlugin.java": "771d0d818c86328826e2e8f0a39ed47a060b1caa",
-            "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrJeiPlugin.java": "205c221b73eee9ba93b8c3fec99b1e1e91f5c190",
-            "src/main/java/io/github/heatwaveqc/tyr/library/client/ViewerContext.java": "5eede98a19fd7fc7df59888da8118b340a02aaed",
+            "src/main/java/io/github/heatwaveqc/tyr/library/client/MachineLayout.java": "9f7d100a80b827eec82807537ccc2f94510a9809",
+            "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrEmiPlugin.java": "6f4f727050bb248f86895e8b7437b67bd2966418",
+            "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrJeiPlugin.java": "b7f54a21504f223b0bd62226b4ef76fbf6e02ebe",
+            "src/main/java/io/github/heatwaveqc/tyr/library/client/ViewerContext.java": "dffbac580024b2ed5243dc4e03ba41a312e7ca4a",
             "src/main/java/io/github/heatwaveqc/tyr/library/compat/NeoForgeProviderVersions.java": "b5499b89011b2f32f11919dcc2e7e0e0a888df19",
             "src/main/java/io/github/heatwaveqc/tyr/library/compat/OptionalReflection.java": "d0de637174c1b6207d2d7f805b0594fbe06623cb",
             "src/main/java/io/github/heatwaveqc/tyr/library/compat/ProviderVersions.java": "aaa7732d391418288ade46b41c790f9ac2bd0ca8",
@@ -9699,6 +9710,9 @@
             "src/main/java/io/github/heatwaveqc/tyr/library/discovery/DiscoverableCraftingRecipe.java": "e8aeeb0812e32a4b86f621b018c500ca97aa87d9",
             "src/main/java/io/github/heatwaveqc/tyr/library/discovery/DiscoveryContext.java": "4bd0fd4bf17810f7f36b8a2c4c36c5cec759e9f7",
             "src/main/java/io/github/heatwaveqc/tyr/library/discovery/DiscoveryLimits.java": "396e5ec001720a408aa5b6a62b5c793bb2a80934",
+            "src/main/java/io/github/heatwaveqc/tyr/library/discovery/MachineDiscovery.java": "1ad7a999370f391d2d9aba9311bfdcadce5dd2c6",
+            "src/main/java/io/github/heatwaveqc/tyr/library/discovery/MachineDisplay.java": "35dfa35a4ea7afbe1ffd346a8b13d16158a2d293",
+            "src/main/java/io/github/heatwaveqc/tyr/library/discovery/MachinePages.java": "3ae6f70b4f85652c394e495d8bec9e0250edc5de",
             "src/main/java/io/github/heatwaveqc/tyr/library/discovery/PublicItems.java": "17b13efc192e3ceb5c4e7b8552c96f54351037cf",
             "src/main/java/io/github/heatwaveqc/tyr/library/discovery/RecipeDiscovery.java": "81b18b596c3b208bbb5dfd58f8396943b8bf2128",
             "src/main/java/io/github/heatwaveqc/tyr/library/protection/ProtectionGuards.java": "1acd5532736cf727d9f55223dda8bc98052c8806",
@@ -9715,14 +9729,14 @@
             "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
             "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
           },
-          "sha": "2a40429c467fb42ea861a03c03c4a500a9268a79",
-          "tree": "153d66ed1cef1d7b7a5a36b3c236f8a8ef177502",
+          "sha": "32e3de99f25df86e47b3691405c12531de19a68d",
+          "tree": "0a22a2df61136fbed09bb526a84984a2d8183e60",
           "types": [
             {
-              "blob": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
+              "blob": "c659b655b254781bec536749c85573f714e78008",
               "contract": "",
               "kind": "class",
-              "line": 3,
+              "line": 5,
               "members": "<init>",
               "name": "TyrLibrary",
               "package": "io.github.heatwaveqc.tyr.library",
@@ -9774,10 +9788,43 @@
               "visibility": "public"
             },
             {
-              "blob": "771d0d818c86328826e2e8f0a39ed47a060b1caa",
+              "blob": "9f7d100a80b827eec82807537ccc2f94510a9809",
+              "contract": "Shared positions for two 3\u00d72 grids.",
+              "kind": "class",
+              "line": 6,
+              "members": "<init>, add, place",
+              "name": "MachineLayout",
+              "package": "io.github.heatwaveqc.tyr.library.client",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/client/MachineLayout.java",
+              "visibility": "package"
+            },
+            {
+              "blob": "9f7d100a80b827eec82807537ccc2f94510a9809",
+              "contract": "",
+              "kind": "interface",
+              "line": 9,
+              "members": "add",
+              "name": "MachineLayout.Placement",
+              "package": "io.github.heatwaveqc.tyr.library.client",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/client/MachineLayout.java",
+              "visibility": "package"
+            },
+            {
+              "blob": "9f7d100a80b827eec82807537ccc2f94510a9809",
+              "contract": "",
+              "kind": "enum",
+              "line": 8,
+              "members": "",
+              "name": "MachineLayout.Role",
+              "package": "io.github.heatwaveqc.tyr.library.client",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/client/MachineLayout.java",
+              "visibility": "package"
+            },
+            {
+              "blob": "6f4f727050bb248f86895e8b7437b67bd2966418",
               "contract": "",
               "kind": "class",
-              "line": 13,
+              "line": 15,
               "members": "register",
               "name": "TyrEmiPlugin",
               "package": "io.github.heatwaveqc.tyr.library.client",
@@ -9785,10 +9832,10 @@
               "visibility": "public"
             },
             {
-              "blob": "771d0d818c86328826e2e8f0a39ed47a060b1caa",
+              "blob": "6f4f727050bb248f86895e8b7437b67bd2966418",
               "contract": "",
               "kind": "record",
-              "line": 23,
+              "line": 65,
               "members": "addWidgets, getCategory, getDisplayHeight, getDisplayWidth, getId, getInputs",
               "name": "TyrEmiPlugin.Display",
               "package": "io.github.heatwaveqc.tyr.library.client",
@@ -9796,21 +9843,32 @@
               "visibility": "private"
             },
             {
-              "blob": "205c221b73eee9ba93b8c3fec99b1e1e91f5c190",
+              "blob": "6f4f727050bb248f86895e8b7437b67bd2966418",
+              "contract": "Searchable informational pages.",
+              "kind": "record",
+              "line": 37,
+              "members": "addWidgets, getCatalysts, getCategory, getDisplayHeight, getDisplayWidth, getId",
+              "name": "TyrEmiPlugin.Process",
+              "package": "io.github.heatwaveqc.tyr.library.client",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrEmiPlugin.java",
+              "visibility": "private"
+            },
+            {
+              "blob": "b7f54a21504f223b0bd62226b4ef76fbf6e02ebe",
               "contract": "",
               "kind": "class",
-              "line": 18,
-              "members": "enabled, getPluginUid, registerCategories, registerRecipes",
+              "line": 22,
+              "members": "enabled, getPluginUid, registerCategories, registerRecipeCatalysts, registerRecipes",
               "name": "TyrJeiPlugin",
               "package": "io.github.heatwaveqc.tyr.library.client",
               "path": "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrJeiPlugin.java",
               "visibility": "public"
             },
             {
-              "blob": "205c221b73eee9ba93b8c3fec99b1e1e91f5c190",
+              "blob": "b7f54a21504f223b0bd62226b4ef76fbf6e02ebe",
               "contract": "",
               "kind": "record",
-              "line": 33,
+              "line": 81,
               "members": "getHeight, getIcon, getRecipeType, getRegistryName, getTitle, getWidth",
               "name": "TyrJeiPlugin.Category",
               "package": "io.github.heatwaveqc.tyr.library.client",
@@ -9818,11 +9876,22 @@
               "visibility": "private"
             },
             {
-              "blob": "5eede98a19fd7fc7df59888da8118b340a02aaed",
+              "blob": "b7f54a21504f223b0bd62226b4ef76fbf6e02ebe",
+              "contract": "Each workstation owns one category.",
+              "kind": "record",
+              "line": 54,
+              "members": "draw, getHeight, getIcon, getRecipeType, getRegistryName, getSourceRecipeIds",
+              "name": "TyrJeiPlugin.MachineCategory",
+              "package": "io.github.heatwaveqc.tyr.library.client",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrJeiPlugin.java",
+              "visibility": "private"
+            },
+            {
+              "blob": "dffbac580024b2ed5243dc4e03ba41a312e7ca4a",
               "contract": "Client-only adapter lifecycle.",
               "kind": "class",
               "line": 7,
-              "members": "<init>, collect",
+              "members": "<init>, collect, machines",
               "name": "ViewerContext",
               "package": "io.github.heatwaveqc.tyr.library.client",
               "path": "src/main/java/io/github/heatwaveqc/tyr/library/client/ViewerContext.java",
@@ -10115,6 +10184,61 @@
               "visibility": "public"
             },
             {
+              "blob": "1ad7a999370f391d2d9aba9311bfdcadce5dd2c6",
+              "contract": "Publishes server-approved pages before vanilla recipe sync, scoped to the receiving connection.",
+              "kind": "class",
+              "line": 26,
+              "members": "<init>, collect, install, pages, register, replace",
+              "name": "MachineDiscovery",
+              "package": "io.github.heatwaveqc.tyr.library.discovery",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/discovery/MachineDiscovery.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "1ad7a999370f391d2d9aba9311bfdcadce5dd2c6",
+              "contract": "An empty snapshot clears the last visible category on reload.",
+              "kind": "record",
+              "line": 74,
+              "members": "<init>, type",
+              "name": "MachineDiscovery.Sync",
+              "package": "io.github.heatwaveqc.tyr.library.discovery",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/discovery/MachineDiscovery.java",
+              "visibility": "package"
+            },
+            {
+              "blob": "35dfa35a4ea7afbe1ffd346a8b13d16158a2d293",
+              "contract": "One read-only process.",
+              "kind": "record",
+              "line": 15,
+              "members": "<init>",
+              "name": "MachineDisplay",
+              "package": "io.github.heatwaveqc.tyr.library.discovery",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/discovery/MachineDisplay.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "35dfa35a4ea7afbe1ffd346a8b13d16158a2d293",
+              "contract": "A single native item or fluid.",
+              "kind": "record",
+              "line": 33,
+              "members": "<init>, copy, fluid, item, notes",
+              "name": "MachineDisplay.Slot",
+              "package": "io.github.heatwaveqc.tyr.library.discovery",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/discovery/MachineDisplay.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "3ae6f70b4f85652c394e495d8bec9e0250edc5de",
+              "contract": "Viewer category for a registered workstation item, with stable, category-local source identities.",
+              "kind": "record",
+              "line": 11,
+              "members": "<init>, category, displayId",
+              "name": "MachinePages",
+              "package": "io.github.heatwaveqc.tyr.library.discovery",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/library/discovery/MachinePages.java",
+              "visibility": "public"
+            },
+            {
               "blob": "17b13efc192e3ceb5c4e7b8552c96f54351037cf",
               "contract": "Populate a mod-owned normal creative tab, including search, using its own registry holders.",
               "kind": "class",
@@ -10314,7 +10438,7 @@
             }
           ]
         },
-        "version": "0.2.1"
+        "version": "0.3.0"
       },
       "release_status": "verified",
       "repository": "Tyr-Development/Tyr-Library",
@@ -11324,7 +11448,7 @@
         },
         "version": "0.1.1-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Tyr-Prefab",
       "source": {
         "blobs": {
@@ -11521,7 +11645,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Progression": {
       "release": {
@@ -33364,7 +33488,7 @@
         },
         "version": "0.1.5-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Tyr-Progression",
       "source": {
         "blobs": {
@@ -53510,7 +53634,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Utilities": {
       "release": {
@@ -54436,7 +54560,7 @@
         },
         "version": "0.1.3-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Tyr-Utilities",
       "source": {
         "blobs": {
@@ -55340,7 +55464,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     }
   },
   "schema": 1
