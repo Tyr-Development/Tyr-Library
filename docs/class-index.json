@@ -2,30 +2,121 @@
   "repositories": {
     "heatwaveqc/Creatures-of-the-Night": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "repository": "Tyr-Development/Creatures-of-the-Night",
       "source": {
         "blobs": {
-          "src/main/java/io/github/heatwaveqc/tyr/cotn/CreaturesOfTheNight.java": "3f3022c3128dfca8931e7b28eb054bbf516054ec",
+          "src/main/java/io/github/heatwaveqc/tyr/cotn/CreaturesOfTheNight.java": "c0e803bdfee0399979511df08d250b8ba4e60445",
+          "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossEncounter.java": "d842f569df8b7465012cec569c3f973e59a2509b",
+          "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossEvents.java": "2929d0365c471b4c802f41812d87f1e9f0f1699d",
+          "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossPlan.java": "f37ae737d626ac904800f004cd311bd8dcdcd7d7",
           "src/main/java/io/github/heatwaveqc/tyr/cotn/spell/Aim.java": "1999b9b3d0274516597ca16d19e6c6ffc9b3ab10",
           "src/main/java/io/github/heatwaveqc/tyr/cotn/spell/Research.java": "850ff6b4044b539b2c73cd21584bf8cf24d25a0c",
           "src/main/java/io/github/heatwaveqc/tyr/cotn/spell/Spell.java": "1e2ae35c2c3cafa2f52ff45bd67c0f7b0051913c",
           "src/main/java/io/github/heatwaveqc/tyr/cotn/spell/Spellbook.java": "59a04b804d21b83d67d44cf5ea1b86492f717677",
           "src/main/java/io/github/heatwaveqc/tyr/cotn/spell/Workshop.java": "cfb872325fd6df3544f5949819d46ba6d4ef3a0e"
         },
-        "sha": "667dd135b982c31a5f010d584ed196fcff2d921a",
-        "tree": "680b3075ee7045790cb373a4c78aacf50ed38a73",
+        "sha": "cc7d8db761c62da09c708c0d0748907a588b9029",
+        "tree": "79c74e863c750c0893087051ed99aafc600e7b74",
         "types": [
           {
-            "blob": "3f3022c3128dfca8931e7b28eb054bbf516054ec",
+            "blob": "c0e803bdfee0399979511df08d250b8ba4e60445",
             "contract": "Common NeoForge entry point for the standalone module.",
             "kind": "class",
-            "line": 8,
+            "line": 10,
             "members": "<init>",
             "name": "CreaturesOfTheNight",
             "package": "io.github.heatwaveqc.tyr.cotn",
             "path": "src/main/java/io/github/heatwaveqc/tyr/cotn/CreaturesOfTheNight.java",
             "visibility": "public"
+          },
+          {
+            "blob": "d842f569df8b7465012cec569c3f973e59a2509b",
+            "contract": "One server mob's rotation.",
+            "kind": "class",
+            "line": 7,
+            "members": "<init>, tick",
+            "name": "BossEncounter",
+            "package": "io.github.heatwaveqc.tyr.cotn.boss",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossEncounter.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "d842f569df8b7465012cec569c3f973e59a2509b",
+            "contract": "Frozen footprint.",
+            "kind": "record",
+            "line": 21,
+            "members": "hits",
+            "name": "BossEncounter.Cast",
+            "package": "io.github.heatwaveqc.tyr.cotn.boss",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossEncounter.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "d842f569df8b7465012cec569c3f973e59a2509b",
+            "contract": "A visible warning sample or the single impact of that same cast.",
+            "kind": "record",
+            "line": 32,
+            "members": "",
+            "name": "BossEncounter.Pulse",
+            "package": "io.github.heatwaveqc.tyr.cotn.boss",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossEncounter.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "2929d0365c471b4c802f41812d87f1e9f0f1699d",
+            "contract": "Operator-controlled encounter overlay.",
+            "kind": "class",
+            "line": 31,
+            "members": "<init>, commands, eligible, register, show, start",
+            "name": "BossEvents",
+            "package": "io.github.heatwaveqc.tyr.cotn.boss",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossEvents.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "f37ae737d626ac904800f004cd311bd8dcdcd7d7",
+            "contract": "Ordered health thresholds and attack rotations read from one encounter resource.",
+            "kind": "record",
+            "line": 9,
+            "members": "",
+            "name": "BossPlan",
+            "package": "io.github.heatwaveqc.tyr.cotn.boss",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossPlan.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "f37ae737d626ac904800f004cd311bd8dcdcd7d7",
+            "contract": "All circles in one attack warn and resolve together as a single damaging area.",
+            "kind": "record",
+            "line": 30,
+            "members": "",
+            "name": "BossPlan.Attack",
+            "package": "io.github.heatwaveqc.tyr.cotn.boss",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossPlan.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "f37ae737d626ac904800f004cd311bd8dcdcd7d7",
+            "contract": "World-axis offsets from the target's feet at the start of the warning.",
+            "kind": "record",
+            "line": 40,
+            "members": "contains",
+            "name": "BossPlan.Circle",
+            "package": "io.github.heatwaveqc.tyr.cotn.boss",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossPlan.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "f37ae737d626ac904800f004cd311bd8dcdcd7d7",
+            "contract": "Enter once when remaining health reaches this fraction or less.",
+            "kind": "record",
+            "line": 22,
+            "members": "",
+            "name": "BossPlan.Phase",
+            "package": "io.github.heatwaveqc.tyr.cotn.boss",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/cotn/boss/BossPlan.java",
+            "visibility": "package"
           },
           {
             "blob": "1999b9b3d0274516597ca16d19e6c6ffc9b3ab10",
@@ -128,18 +219,18 @@
           }
         ]
       },
-      "source_status": "stale or unavailable"
+      "source_status": "current"
     },
     "heatwaveqc/Dreadlands": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "source": {
         "blobs": {},
         "sha": "098cfcb0c1bc60b15fa16c8cc2216c9c5a5d8480",
         "tree": "f2ac99afd1e822cf23796c533aa84c0066e56730",
         "types": []
       },
-      "source_status": "stale or unavailable"
+      "source_status": "no production declarations on main"
     },
     "heatwaveqc/Garden-of-Friendship": {
       "release": {
@@ -437,7 +528,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "repository": "Tyr-Development/Garden-of-Friendship",
       "source": {
         "blobs": {
@@ -678,7 +769,7 @@
           }
         ]
       },
-      "source_status": "stale or unavailable"
+      "source_status": "current"
     },
     "heatwaveqc/Traders-Vengeance": {
       "release": {
@@ -724,37 +815,37 @@
           "io.github.heatwaveqc.traders.vengeance.runtime.WantedRangedAttackGoal",
           "io.github.heatwaveqc.traders.vengeance.state.TraderBlacklist"
         ],
-        "jar_sha256": "0cc4f741a63876c5d22ce6ba9632b7668ad4676b56479271143f24acfb224209",
+        "jar_sha256": "a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              835066838,
+              923730444,
               186,
-              "sha256:fd0ed1c9f131e3b19e6d72205dfb27e9fc784a6e99c967dd83c6e026fa89078e"
+              "sha256:b28dd7523d5da8cbd2fb487fced35859f8b6d449db0d20d8a9a0157323a5d458"
             ],
             [
               "release-manifest.json",
-              835066837,
-              1827,
-              "sha256:613dad5398eeb8422d2e000e6ff8dd96ec943285f817fd47e71ec53f3d594f33"
+              923730440,
+              1832,
+              "sha256:f20abe17369e166800fa12814c2604a01b260645f70711105cce8b0b79cee798"
             ],
             [
-              "traders_vengeance-0.1.1-dev.jar",
-              835066839,
-              305586,
-              "sha256:0cc4f741a63876c5d22ce6ba9632b7668ad4676b56479271143f24acfb224209"
+              "traders_vengeance-0.1.2-dev.jar",
+              923730441,
+              305921,
+              "sha256:a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2"
             ]
           ],
-          "id": 469984058,
-          "tag": "v0.1.1-dev"
+          "id": 493475400,
+          "tag": "v0.1.2-dev"
         },
         "receipt": {
           "attempt": 1,
-          "job": 145528143515,
-          "run": 47473730013
+          "job": 158773760527,
+          "run": 51387694138
         },
-        "sha": "69f2f2465947c48405bc974891d866f3ca46483f",
+        "sha": "4243dac40a326aa2315ef6c6e049456a83d76d6d",
         "snapshot": {
           "blobs": {
             "src/main/java/io/github/heatwaveqc/traders/vengeance/TradersVengeance.java": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -766,8 +857,8 @@
             "src/main/java/io/github/heatwaveqc/traders/vengeance/client/GolemRocketPodLayer.java": "4a2d98d88b8e6ededd9ed2ec6c40b59a4d43025e",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/client/GolemRocketRenderer.java": "c3e00545498596a1f52b66e7dcd9c96b43561f5d",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/client/NpcPistolClientHooks.java": "4cb61b99ef29cd0e3b75fe762b2e418818051dad",
-            "src/main/java/io/github/heatwaveqc/traders/vengeance/client/NpcPistolLayer.java": "409a9d76a47cc93650162c006824d84d55cd374f",
-            "src/main/java/io/github/heatwaveqc/traders/vengeance/command/VendettaCommands.java": "c0e3d91888cbb08fcf1b726daef025209b568445",
+            "src/main/java/io/github/heatwaveqc/traders/vengeance/client/NpcPistolLayer.java": "3d6f7e6909cefe22a90d7c3c962696f43d40d44e",
+            "src/main/java/io/github/heatwaveqc/traders/vengeance/command/VendettaCommands.java": "b43bcf274bad6a11d309cdad092792c285660981",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/MobGoalsAccessor.java": "a81b5d197ec36a03e3ddde95bf8b9d06ec01d613",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/VillagerReputationMixin.java": "61eb3b780da986caf56a26ef2470ad2c7e97a6df",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/WanderingTraderSpawnerMixin.java": "342874511641a1b75084c7266c248e946f0bbbd2",
@@ -783,19 +874,19 @@
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/HeroPardonEvents.java": "09eaca408d4ec7b8513cfca3314bcb3f5e83b460",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/MinigunBalance.java": "207b04613fc39a5ece0a187fb8266fe2fba105e5",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/MinigunSpin.java": "80ec61b627b656b746db36a0b1dc639fe4c0d36c",
-            "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/NpcPistolGoal.java": "206d9b99abae75a625a55e7c63a7a5225982ca1e",
+            "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/NpcPistolGoal.java": "0314b2a8181c8eb77ef4a4d8e8abbfc4ee57b422",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/NpcPistolSounds.java": "99183d8111ac6c43f6bc8444ad2e4f7d67db3415",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/PistolCycle.java": "8c387fdc6286e3e1a09fb179bc8cf575d83631c3",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/TraderSpawnRules.java": "8f60d07d2a3c81b3e92543ab3ac42fe609dc1a47",
-            "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VendettaEvents.java": "3c6e77874bdfdd3063eeceda82d28562ea2d24bb",
+            "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VendettaEvents.java": "8863207ef9a7abdb687bbedda92ff7727763a26e",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VengeanceRules.java": "25f4c8d3e0c5ae1e75c0bee7c7465723e6ba78b1",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VillagerSelfDefenseGoal.java": "9e5184968e3f599b52d4ace86f8d443e24fc59a7",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedPlayerTargetGoal.java": "a9a46e984db94add9d038c469bf3b8476e70361f",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "4a02d713ee8746eee6803e0f1739b130c87865ee",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/state/TraderBlacklist.java": "659b2bb8e4d8c816aaaa799956f96a6d87009946"
           },
-          "sha": "69f2f2465947c48405bc974891d866f3ca46483f",
-          "tree": "25a9c6ec487db66c7bdb39776475457a48f34087",
+          "sha": "4243dac40a326aa2315ef6c6e049456a83d76d6d",
+          "tree": "b8525e8aae219a5b443a18016b1e27012b1e645a",
           "types": [
             {
               "blob": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -919,10 +1010,10 @@
               "visibility": "public"
             },
             {
-              "blob": "409a9d76a47cc93650162c006824d84d55cd374f",
+              "blob": "3d6f7e6909cefe22a90d7c3c962696f43d40d44e",
               "contract": "Cosmetic-only standalone model.",
               "kind": "class",
-              "line": 19,
+              "line": 20,
               "members": "<init>, render",
               "name": "NpcPistolLayer",
               "package": "io.github.heatwaveqc.traders.vengeance.client",
@@ -930,11 +1021,11 @@
               "visibility": "public"
             },
             {
-              "blob": "c0e3d91888cbb08fcf1b726daef025209b568445",
+              "blob": "b43bcf274bad6a11d309cdad092792c285660981",
               "contract": "Operator-only test and recovery surface.",
               "kind": "class",
-              "line": 15,
-              "members": "<init>, apply, register",
+              "line": 16,
+              "members": "<init>, action, apply, register",
               "name": "VendettaCommands",
               "package": "io.github.heatwaveqc.traders.vengeance.command",
               "path": "src/main/java/io/github/heatwaveqc/traders/vengeance/command/VendettaCommands.java",
@@ -1117,10 +1208,10 @@
               "visibility": "public"
             },
             {
-              "blob": "206d9b99abae75a625a55e7c63a7a5225982ca1e",
+              "blob": "0314b2a8181c8eb77ef4a4d8e8abbfc4ee57b422",
               "contract": "Server-authoritative NPC combat.",
               "kind": "class",
-              "line": 18,
+              "line": 19,
               "members": "<init>, allowed, canContinueToUse, canUse, play, requiresUpdateEveryTick",
               "name": "NpcPistolGoal",
               "package": "io.github.heatwaveqc.traders.vengeance.runtime",
@@ -1172,7 +1263,7 @@
               "visibility": "public"
             },
             {
-              "blob": "3c6e77874bdfdd3063eeceda82d28562ea2d24bb",
+              "blob": "8863207ef9a7abdb687bbedda92ff7727763a26e",
               "contract": "Player-specific retaliation, including newly spawned or reloaded defenders.",
               "kind": "class",
               "line": 30,
@@ -1239,9 +1330,9 @@
             }
           ]
         },
-        "version": "0.1.1-dev"
+        "version": "0.1.2-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "repository": "Tyr-Development/Traders-Vengeance",
       "source": {
         "blobs": {
@@ -1727,7 +1818,7 @@
           }
         ]
       },
-      "source_status": "stale or unavailable"
+      "source_status": "current"
     },
     "heatwaveqc/Tyr-Economy": {
       "release": {
@@ -1834,6 +1925,10 @@
           "io.github.heatwaveqc.tmm.economy.converter.SourceConverters.EmcJarBlock",
           "io.github.heatwaveqc.tmm.economy.converter.SourceConverters.EmcJarTile",
           "io.github.heatwaveqc.tmm.economy.converter.TransferBudget",
+          "io.github.heatwaveqc.tmm.economy.encounters.ApotheosisEncounterBridge",
+          "io.github.heatwaveqc.tmm.economy.encounters.BornInChaosTierBridge",
+          "io.github.heatwaveqc.tmm.economy.encounters.EncounterEvents",
+          "io.github.heatwaveqc.tmm.economy.encounters.EncounterPolicy",
           "io.github.heatwaveqc.tmm.economy.foundation.CuriousScrollCatalogue",
           "io.github.heatwaveqc.tmm.economy.foundation.CuriousScrollCatalogue.Builtin",
           "io.github.heatwaveqc.tmm.economy.foundation.CuriousScrollCatalogue.Data",
@@ -1858,6 +1953,13 @@
           "io.github.heatwaveqc.tmm.economy.mixin.ApotheosisPotionCharmEligibilityMixin",
           "io.github.heatwaveqc.tmm.economy.mixin.ApotheosisPotionCharmRecipeMixin",
           "io.github.heatwaveqc.tmm.economy.mixin.ApothicPersonalFilterMixin",
+          "io.github.heatwaveqc.tmm.economy.mixin.BornChaosBadFeelingMixin",
+          "io.github.heatwaveqc.tmm.economy.mixin.BornChaosPinnacleSpawnMixin",
+          "io.github.heatwaveqc.tmm.economy.mixin.BornChaosStalkerDamageMixin",
+          "io.github.heatwaveqc.tmm.economy.mixin.BornChaosStalkerHurtMixin",
+          "io.github.heatwaveqc.tmm.economy.mixin.BornChaosStalkerTickMixin",
+          "io.github.heatwaveqc.tmm.economy.mixin.BornChaosTerrifyingPresenceMixin",
+          "io.github.heatwaveqc.tmm.economy.mixin.BornChaosWarningSoundMixin",
           "io.github.heatwaveqc.tmm.economy.mixin.DenominationAnchorMixin",
           "io.github.heatwaveqc.tmm.economy.mixin.DenominationBodyStoneMixin",
           "io.github.heatwaveqc.tmm.economy.mixin.DenominationBookPacketMixin",
@@ -1993,10 +2095,13 @@
           "io.github.heatwaveqc.tmm.economy.runtime.enchanting.VirtualShelfStats",
           "io.github.heatwaveqc.tmm.economy.runtime.enchanting.VirtualShelfStats.Position",
           "io.github.heatwaveqc.tmm.economy.shop.DiamondShopStock",
+          "io.github.heatwaveqc.tmm.economy.shop.DiamondShopStock.StockPolicy",
           "io.github.heatwaveqc.tmm.economy.shop.DiamondStockPricing",
+          "io.github.heatwaveqc.tmm.economy.shop.RecipeStock",
           "io.github.heatwaveqc.tmm.economy.shop.ShopDimensionUnlocks",
           "io.github.heatwaveqc.tmm.economy.shop.ShopDimensionUnlocks.Gate",
           "io.github.heatwaveqc.tmm.economy.shop.ShopRegistryAccess",
+          "io.github.heatwaveqc.tmm.economy.shop.StockRotation",
           "io.github.heatwaveqc.tmm.economy.spawn.LostSoulNaturalSpawns",
           "io.github.heatwaveqc.tmm.economy.spawn.LostSoulNaturalSpawns.Entry",
           "io.github.heatwaveqc.tmm.economy.spawn.LostSoulSpawnPolicy",
@@ -2044,37 +2149,37 @@
           "io.github.heatwaveqc.tmm.economy.valuation.ValuationProfiles.Status",
           "io.github.heatwaveqc.tmm.economy.valuation.ValuationProfiles.Value"
         ],
-        "jar_sha256": "2589f541bb02be2047a79b5f580106ee60138bb16d929fa5b10e7ddc2e401e69",
+        "jar_sha256": "e5c8d2dd9230485098dfeb7d4f1c7d52ed85a3e18e3c8950e691e1e18df7add4",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              849835016,
+              929320931,
               180,
-              "sha256:bb0efff8d24264d6403399173d7bf270403e532bbf648365082f1e47e02c9f03"
+              "sha256:e6d7621adb72e8c2a6889454c5188016d6d22fdd396324e6f93539990df6e99c"
             ],
             [
               "release-manifest.json",
-              849835023,
-              4979,
-              "sha256:bd31c88594f98d2a54d70e1bee7e22e957cf63e0f3119c0ede66cd2040f5f81e"
+              929320933,
+              4985,
+              "sha256:f8bd2a03996ee03e52e00ef596af236f9f5e5a3604005471aa879dfd0249a3f9"
             ],
             [
-              "tmm_economy-0.1.2-dev.jar",
-              849835015,
-              651529,
-              "sha256:2589f541bb02be2047a79b5f580106ee60138bb16d929fa5b10e7ddc2e401e69"
+              "tmm_economy-0.1.5-dev.jar",
+              929320946,
+              676637,
+              "sha256:e5c8d2dd9230485098dfeb7d4f1c7d52ed85a3e18e3c8950e691e1e18df7add4"
             ]
           ],
-          "id": 473530777,
-          "tag": "v0.1.2-dev"
+          "id": 494938845,
+          "tag": "v0.1.5-dev"
         },
         "receipt": {
           "attempt": 1,
-          "job": 147377436157,
-          "run": 48037356448
+          "job": 158788238329,
+          "run": 51391847254
         },
-        "sha": "659f10fb64f800a9050efa8e465522d863231623",
+        "sha": "731247f5e48684e01db45c11fc61194be81df90e",
         "snapshot": {
           "blobs": {
             "src/main/java/io/github/heatwaveqc/tmm/economy/ApotheosisCharmPotionBridge.java": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -2098,7 +2203,7 @@
             "src/main/java/io/github/heatwaveqc/tmm/economy/CharmPotionEligibility.java": "e217fa2e9e0f68007586c27c87803a0f2b80764f",
             "src/main/java/io/github/heatwaveqc/tmm/economy/CharmRepairEligibility.java": "40b87caccb8b3820a9f10b22074c41c8979e51e1",
             "src/main/java/io/github/heatwaveqc/tmm/economy/DraconicFusionMapper.java": "12554520b461019e1d455fd9113a0844acd88beb",
-            "src/main/java/io/github/heatwaveqc/tmm/economy/EconomyMod.java": "84046e8d4de91dbbd13acbd961b3ce9a646f3dd9",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/EconomyMod.java": "2839e5e563ec54a7b1593fdb62ef5de11f1ccd6e",
             "src/main/java/io/github/heatwaveqc/tmm/economy/EidolonRecipeMapper.java": "e92113c410b4c773152e00b5d2a9607f9f16c9ab",
             "src/main/java/io/github/heatwaveqc/tmm/economy/EmbersMachineMapper.java": "6e0d7b6719d2a3a9f3aa1d9bb1133c502e49f404",
             "src/main/java/io/github/heatwaveqc/tmm/economy/EnchantedCircleRiteMapper.java": "a221bc19a1de85628cd6a870ddac689d6a49b3b0",
@@ -2136,7 +2241,7 @@
             "src/main/java/io/github/heatwaveqc/tmm/economy/RitualChoiceGraph.java": "6a4df80c0591fbcd8caf445eebb528c215fe157a",
             "src/main/java/io/github/heatwaveqc/tmm/economy/RootsRitualMapper.java": "bdd79121d7e058d602a29956b90620112340cf95",
             "src/main/java/io/github/heatwaveqc/tmm/economy/ScrollKnowledgePolicy.java": "c2fd868d572d96f9b7e3e5efec0af5386b51f296",
-            "src/main/java/io/github/heatwaveqc/tmm/economy/StoredResourcePolicy.java": "31dfa37b0cede96fbd59e029a4ed2260589f5d71",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/StoredResourcePolicy.java": "6e3b38a8f3ae1c991841da9d0dd721003c8fcd67",
             "src/main/java/io/github/heatwaveqc/tmm/economy/TheurgyMaterialMapper.java": "a85f03e8f6359cdb4e172861108b25394c02e9b2",
             "src/main/java/io/github/heatwaveqc/tmm/economy/TomeTemplatePolicy.java": "d7a3c1267d31ff86081d039cdf4459b9d5b0a2b3",
             "src/main/java/io/github/heatwaveqc/tmm/economy/TotemicCeremonyMapper.java": "1129f00bfe2481c8893d98e0375a8ae8e804877c",
@@ -2152,8 +2257,8 @@
             "src/main/java/io/github/heatwaveqc/tmm/economy/client/PortableAnvilSetupScreen.java": "61ec946c987a436e34adbbaab7d76774aabf5974",
             "src/main/java/io/github/heatwaveqc/tmm/economy/client/PortableApothicScreen.java": "b7f9833f1d2400e26bc7785864ca0701fb5ff991",
             "src/main/java/io/github/heatwaveqc/tmm/economy/client/VirtualShelfScreen.java": "68c5ca318ea6a7de533162387d16a901c6af07bf",
-            "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyMixinRequirements.java": "088f0527f578a36e3b7c2de080d3226cd6ca4c0b",
-            "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyProviderPolicy.java": "938fc365b788e169eba10fcf7220bd4e7d1c35b3",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyMixinRequirements.java": "b5f67c503eb661ace87ac3647fe1329173d6aaff",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyProviderPolicy.java": "7979e8fa384cbda3536629d13c9a2c3abe6708a5",
             "src/main/java/io/github/heatwaveqc/tmm/economy/compat/GoetySoulAbsorberCapability.java": "63bd15e4fba17d600ea66c3a32fa2a817582570a",
             "src/main/java/io/github/heatwaveqc/tmm/economy/compat/SingleItemInsertion.java": "ee2ee253ffa04ef99fea44e8b2e4cdbd32bf2894",
             "src/main/java/io/github/heatwaveqc/tmm/economy/converter/AccountRefill.java": "94325bf0d031e915410fab6b9e138e4253210df4",
@@ -2161,6 +2266,10 @@
             "src/main/java/io/github/heatwaveqc/tmm/economy/converter/OpExchange.java": "2097fddffdd549a6d752ecbeba767f7c6aa27c12",
             "src/main/java/io/github/heatwaveqc/tmm/economy/converter/SourceConverters.java": "3a86daca06f4ecd798aa2d0f35ab132bb19d219d",
             "src/main/java/io/github/heatwaveqc/tmm/economy/converter/TransferBudget.java": "3df661e7c532d1fb5d4ed349450481ed8f3fe184",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/ApotheosisEncounterBridge.java": "7ccc170b96d13cfc11f53b34b9b55a209cec9d2f",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/BornInChaosTierBridge.java": "073bc3f25dc49141e7b912c471e29ad1811add72",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterEvents.java": "ee749209f61c8b0ba64f2de363c383ff1cddb23a",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterPolicy.java": "55c1173f8ee18e7e821cac793a33697716904611",
             "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollCatalogue.java": "4b72fc2497acf76aaf5233bd5657773d7ca16d20",
             "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollInk.java": "6197fc7e44e8fd2926515d563f12c300b12e3d6e",
             "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollPolicy.java": "4568d20a7364730fef37ed6ca2eb5ed18fbcf536",
@@ -2171,6 +2280,13 @@
             "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/ApotheosisPotionCharmEligibilityMixin.java": "a0584600b0d0f7e6f94869023fd77a740950953b",
             "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/ApotheosisPotionCharmRecipeMixin.java": "12d85ffc95ffb9795e066e68a5eb151bf08bc0e9",
             "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/ApothicPersonalFilterMixin.java": "b30147e585829c00fa3449f12124fabb9a7c6ade",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosBadFeelingMixin.java": "1dea1b124404d74f8d0486273ad64b3bef1662ce",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosPinnacleSpawnMixin.java": "704d34eb1060d2abbec0b68bcdc8b8a49991eb83",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerDamageMixin.java": "899b6a11ddf31430a04ee6ca5689427938a3f8b8",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerHurtMixin.java": "6404d4e4210ff13a9bc60e6bce17176e52a85a69",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerTickMixin.java": "5bbfc6759e996c8b70fd273bde0193097045919b",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosTerrifyingPresenceMixin.java": "22ca86ea1345411c9a3063ecb3c93cc163187e0d",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosWarningSoundMixin.java": "8e13bbe54b9f003228a9b6b3eda21aa46c41a866",
             "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/DenominationAnchorMixin.java": "e3cb33aaba48e0c2d8d03da9d3a6b777b2e0d46a",
             "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/DenominationBodyStoneMixin.java": "5ec8081c0c3bef8eda21f1e9e94f65e58eb8c5d9",
             "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/DenominationBookPacketMixin.java": "2b3d0a513af8b5c53dfe9e96a996caaeb5266452",
@@ -2285,15 +2401,17 @@
             "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfProvider.java": "eb4cb775dcd81f6faefac8b22cecf0e30c501846",
             "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfService.java": "9dd8ecb0e6144ec17d4d6b9e3e79dd53d28b69f7",
             "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfStats.java": "3e15a2289303f67165816710f0e22ca92d2e2c2c",
-            "src/main/java/io/github/heatwaveqc/tmm/economy/shop/DiamondShopStock.java": "2290537e36f6bb7b55eebdd660d480279ad9a18d",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/shop/DiamondShopStock.java": "8c40a2774317abcbc5369537c3a3b27a8d63c343",
             "src/main/java/io/github/heatwaveqc/tmm/economy/shop/DiamondStockPricing.java": "85bf8a6442dbb1d680084e709d06ef461cf35d78",
-            "src/main/java/io/github/heatwaveqc/tmm/economy/shop/ShopDimensionUnlocks.java": "880cc1eb7651840a379d203cdee162d9f7c7d9f6",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/shop/RecipeStock.java": "122c8fd8a7b44f91a421ad5ead591b980fe0f7b6",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/shop/ShopDimensionUnlocks.java": "241418267c0e55735d352688da9e1fafe24d84f3",
             "src/main/java/io/github/heatwaveqc/tmm/economy/shop/ShopRegistryAccess.java": "b020ea502b664edf9d3f78c43e90b43ad5608d00",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/shop/StockRotation.java": "24d3a1db9ad1b33b08c9dfd278d50038910c847c",
             "src/main/java/io/github/heatwaveqc/tmm/economy/spawn/LostSoulNaturalSpawns.java": "d59a78c69854397d13750f2dd02b51ebb5cfa137",
             "src/main/java/io/github/heatwaveqc/tmm/economy/spawn/LostSoulSpawnPolicy.java": "78847910bff089da482f991cfb79578bbb4aaa68",
             "src/main/java/io/github/heatwaveqc/tmm/economy/state/PersonalEnchantFilterState.java": "d12ac4162905dfca78af6e940427ff68a35503e2",
             "src/main/java/io/github/heatwaveqc/tmm/economy/state/VirtualShelfState.java": "016493a0a165bf63cd12fb9ab77ad75eed616ecc",
-            "src/main/java/io/github/heatwaveqc/tmm/economy/storage/PortableStorageSafety.java": "e57a20acb5ba420e73f67a8e1af30089b574e7d6",
+            "src/main/java/io/github/heatwaveqc/tmm/economy/storage/PortableStorageSafety.java": "614b8fe5d0e167fbf9ffa56d271cc8550be97a47",
             "src/main/java/io/github/heatwaveqc/tmm/economy/storage/StorageNestingPolicy.java": "582244abe0409269a095f2c86c68fd63cd756798",
             "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/AnvilEnchantmentEmc.java": "063b467f3d5b9708ba635c7c05f264b47d6640f4",
             "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ApotheosisReferenceState.java": "7dacb7bc6738073c0e19d0f72613b433c71c7263",
@@ -2311,8 +2429,8 @@
             "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationAmount.java": "b0adcff25497b5d3480d0eec47c03739634bb26b",
             "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationProfiles.java": "d45f72d2bf15ab7638c9393365e5c4d12474f874"
           },
-          "sha": "659f10fb64f800a9050efa8e465522d863231623",
-          "tree": "f25dbafa2c93e93dbd01485ba17ee17b0c3147b3",
+          "sha": "731247f5e48684e01db45c11fc61194be81df90e",
+          "tree": "899631cf0ec2bae320683fd17b54c3264dd4452e",
           "types": [
             {
               "blob": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -2579,7 +2697,7 @@
               "visibility": "public"
             },
             {
-              "blob": "84046e8d4de91dbbd13acbd961b3ce9a646f3dd9",
+              "blob": "2839e5e563ec54a7b1593fdb62ef5de11f1ccd6e",
               "contract": "",
               "kind": "class",
               "line": 11,
@@ -3085,7 +3203,7 @@
               "visibility": "public"
             },
             {
-              "blob": "31dfa37b0cede96fbd59e029a4ed2260589f5d71",
+              "blob": "6e3b38a8f3ae1c991841da9d0dd721003c8fcd67",
               "contract": "A dynamic filled/charged variant is not the ordinary empty item.",
               "kind": "class",
               "line": 21,
@@ -3272,7 +3390,7 @@
               "visibility": "public"
             },
             {
-              "blob": "088f0527f578a36e3b7c2de080d3226cd6ca4c0b",
+              "blob": "b5f67c503eb661ace87ac3647fe1329173d6aaff",
               "contract": "Early metadata-only activation.",
               "kind": "class",
               "line": 15,
@@ -3283,7 +3401,7 @@
               "visibility": "public"
             },
             {
-              "blob": "938fc365b788e169eba10fcf7220bd4e7d1c35b3",
+              "blob": "7979e8fa384cbda3536629d13c9a2c3abe6708a5",
               "contract": "Economy owns these feature requirements; Library supplies metadata only.",
               "kind": "class",
               "line": 9,
@@ -3434,6 +3552,50 @@
               "name": "TransferBudget",
               "package": "io.github.heatwaveqc.tmm.economy.converter",
               "path": "src/main/java/io/github/heatwaveqc/tmm/economy/converter/TransferBudget.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "7ccc170b96d13cfc11f53b34b9b55a209cec9d2f",
+              "contract": "Read-only access to authoritative Progression lifecycle, no second graduation state.",
+              "kind": "class",
+              "line": 10,
+              "members": "<init>, done, effectiveTier, graduated, mayActivate, resolve",
+              "name": "ApotheosisEncounterBridge",
+              "package": "io.github.heatwaveqc.tmm.economy.encounters",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/ApotheosisEncounterBridge.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "073bc3f25dc49141e7b912c471e29ad1811add72",
+              "contract": "Virtual age applies only at the pinned BIC age-comparison callsites.",
+              "kind": "class",
+              "line": 12,
+              "members": "<init>, combatAge, spawnGate, stalker",
+              "name": "BornInChaosTierBridge",
+              "package": "io.github.heatwaveqc.tmm.economy.encounters",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/BornInChaosTierBridge.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "ee749209f61c8b0ba64f2de363c383ff1cddb23a",
+              "contract": "Natural spawn policy only.",
+              "kind": "class",
+              "line": 15,
+              "members": "<init>, mayTarget, nearbyTier, onEntityTick, onFinalize, onTarget",
+              "name": "EncounterEvents",
+              "package": "io.github.heatwaveqc.tmm.economy.encounters",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterEvents.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "55c1173f8ee18e7e821cac793a33697716904611",
+              "contract": "Pure policy: ordinal 0 Haven through 4 Pinnacle.",
+              "kind": "class",
+              "line": 4,
+              "members": "<init>, allowSpawn, allowTarget, canActivate, combatAge",
+              "name": "EncounterPolicy",
+              "package": "io.github.heatwaveqc.tmm.economy.encounters",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterPolicy.java",
               "visibility": "public"
             },
             {
@@ -3698,6 +3860,83 @@
               "name": "ApothicPersonalFilterMixin",
               "package": "io.github.heatwaveqc.tmm.economy.mixin",
               "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/ApothicPersonalFilterMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "1dea1b124404d74f8d0486273ad64b3bef1662ce",
+              "contract": "Exact pinned 1.7.6 age comparison sites; require the audited call count.",
+              "kind": "class",
+              "line": 10,
+              "members": "tmm$tierAge",
+              "name": "BornChaosBadFeelingMixin",
+              "package": "io.github.heatwaveqc.tmm.economy.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosBadFeelingMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "704d34eb1060d2abbec0b68bcdc8b8a49991eb83",
+              "contract": "Exact pinned 1.7.6 age comparison sites; require the audited call count.",
+              "kind": "class",
+              "line": 11,
+              "members": "tmm$tierAge",
+              "name": "BornChaosPinnacleSpawnMixin",
+              "package": "io.github.heatwaveqc.tmm.economy.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosPinnacleSpawnMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "899b6a11ddf31430a04ee6ca5689427938a3f8b8",
+              "contract": "Exact pinned 1.7.6 age comparison sites; require the audited call count.",
+              "kind": "class",
+              "line": 13,
+              "members": "tmm$tierAge",
+              "name": "BornChaosStalkerDamageMixin",
+              "package": "io.github.heatwaveqc.tmm.economy.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerDamageMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "6404d4e4210ff13a9bc60e6bce17176e52a85a69",
+              "contract": "Exact pinned 1.7.6 age comparison sites; require the audited call count.",
+              "kind": "class",
+              "line": 12,
+              "members": "tmm$tierAge",
+              "name": "BornChaosStalkerHurtMixin",
+              "package": "io.github.heatwaveqc.tmm.economy.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerHurtMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "5bbfc6759e996c8b70fd273bde0193097045919b",
+              "contract": "Exact pinned 1.7.6 age comparison sites; require the audited call count.",
+              "kind": "class",
+              "line": 12,
+              "members": "tmm$tierAge",
+              "name": "BornChaosStalkerTickMixin",
+              "package": "io.github.heatwaveqc.tmm.economy.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerTickMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "22ca86ea1345411c9a3063ecb3c93cc163187e0d",
+              "contract": "Exact pinned 1.7.6 age comparison sites; require the audited call count.",
+              "kind": "class",
+              "line": 12,
+              "members": "tmm$tierAge",
+              "name": "BornChaosTerrifyingPresenceMixin",
+              "package": "io.github.heatwaveqc.tmm.economy.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosTerrifyingPresenceMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "8e13bbe54b9f003228a9b6b3eda21aa46c41a866",
+              "contract": "Exact pinned 1.7.6 age comparison sites; require the audited call count.",
+              "kind": "class",
+              "line": 12,
+              "members": "tmm$tierAge",
+              "name": "BornChaosWarningSoundMixin",
+              "package": "io.github.heatwaveqc.tmm.economy.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosWarningSoundMixin.java",
               "visibility": "public"
             },
             {
@@ -5175,15 +5414,26 @@
               "visibility": "public"
             },
             {
-              "blob": "2290537e36f6bb7b55eebdd660d480279ad9a18d",
-              "contract": "Managed opt-in tab only.",
+              "blob": "8c40a2774317abcbc5369537c3a3b27a8d63c343",
+              "contract": "Server-thread stock for explicitly marked Q Shop tabs.",
               "kind": "class",
-              "line": 32,
-              "members": "<init>, onStarted, onTick, refresh, register",
+              "line": 39,
+              "members": "<init>, equipmentOffers, foodOffers, onStarted, onTick, refresh",
               "name": "DiamondShopStock",
               "package": "io.github.heatwaveqc.tmm.economy.shop",
               "path": "src/main/java/io/github/heatwaveqc/tmm/economy/shop/DiamondShopStock.java",
               "visibility": "public"
+            },
+            {
+              "blob": "8c40a2774317abcbc5369537c3a3b27a8d63c343",
+              "contract": "Pack supplies the menu size and multiplier.",
+              "kind": "record",
+              "line": 131,
+              "members": "load",
+              "name": "DiamondShopStock.StockPolicy",
+              "package": "io.github.heatwaveqc.tmm.economy.shop",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/shop/DiamondShopStock.java",
+              "visibility": "private"
             },
             {
               "blob": "85bf8a6442dbb1d680084e709d06ef461cf35d78",
@@ -5197,21 +5447,32 @@
               "visibility": "public"
             },
             {
-              "blob": "880cc1eb7651840a379d203cdee162d9f7c7d9f6",
+              "blob": "122c8fd8a7b44f91a421ad5ead591b980fe0f7b6",
+              "contract": "Populate opt-in component offers once at startup from native recipe results and mapped ingredient costs.",
+              "kind": "class",
+              "line": 24,
+              "members": "<init>, populate",
+              "name": "RecipeStock",
+              "package": "io.github.heatwaveqc.tmm.economy.shop",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/shop/RecipeStock.java",
+              "visibility": "package"
+            },
+            {
+              "blob": "241418267c0e55735d352688da9e1fafe24d84f3",
               "contract": "Shop-only personal exploration flags.",
               "kind": "class",
-              "line": 12,
-              "members": "<init>, grantVisit, onClone, onDimension, onLogin, register",
+              "line": 13,
+              "members": "<init>, grantVisit, onAdvancement, onClone, onDimension, onLogin",
               "name": "ShopDimensionUnlocks",
               "package": "io.github.heatwaveqc.tmm.economy.shop",
               "path": "src/main/java/io/github/heatwaveqc/tmm/economy/shop/ShopDimensionUnlocks.java",
               "visibility": "public"
             },
             {
-              "blob": "880cc1eb7651840a379d203cdee162d9f7c7d9f6",
+              "blob": "241418267c0e55735d352688da9e1fafe24d84f3",
               "contract": "",
               "kind": "record",
-              "line": 14,
+              "line": 15,
               "members": "",
               "name": "ShopDimensionUnlocks.Gate",
               "package": "io.github.heatwaveqc.tmm.economy.shop",
@@ -5228,6 +5489,17 @@
               "package": "io.github.heatwaveqc.tmm.economy.shop",
               "path": "src/main/java/io/github/heatwaveqc/tmm/economy/shop/ShopRegistryAccess.java",
               "visibility": "public"
+            },
+            {
+              "blob": "24d3a1db9ad1b33b08c9dfd278d50038910c847c",
+              "contract": "One managed tab.",
+              "kind": "class",
+              "line": 12,
+              "members": "price, reset, select, step",
+              "name": "StockRotation",
+              "package": "io.github.heatwaveqc.tmm.economy.shop",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/economy/shop/StockRotation.java",
+              "visibility": "package"
             },
             {
               "blob": "d59a78c69854397d13750f2dd02b51ebb5cfa137",
@@ -5285,7 +5557,7 @@
               "visibility": "public"
             },
             {
-              "blob": "e57a20acb5ba420e73f67a8e1af30089b574e7d6",
+              "blob": "614b8fe5d0e167fbf9ffa56d271cc8550be97a47",
               "contract": "Cheap, non-mutating classification on insertion.",
               "kind": "class",
               "line": 20,
@@ -5737,9 +6009,9 @@
             }
           ]
         },
-        "version": "0.1.2-dev"
+        "version": "0.1.5-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "repository": "Tyr-Development/Tyr-Economy",
       "source": {
         "blobs": {
@@ -5990,8 +6262,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationAmount.java": "b0adcff25497b5d3480d0eec47c03739634bb26b",
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationProfiles.java": "d45f72d2bf15ab7638c9393365e5c4d12474f874"
         },
-        "sha": "e1d234f5641acacffd0febd2027ede2b2ff034fb",
-        "tree": "b57a135568067892a308d88688abe9777a9840d6",
+        "sha": "731247f5e48684e01db45c11fc61194be81df90e",
+        "tree": "899631cf0ec2bae320683fd17b54c3264dd4452e",
         "types": [
           {
             "blob": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -9570,18 +9842,18 @@
           }
         ]
       },
-      "source_status": "stale or unavailable"
+      "source_status": "current"
     },
     "heatwaveqc/Tyr-Horror": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "source": {
         "blobs": {},
         "sha": "22ea5afa5634c94e2c5e4bb02713c281f70245eb",
         "tree": "b15566afff61fd57dfa4ae4e13eb5ca845be1446",
         "types": []
       },
-      "source_status": "stale or unavailable"
+      "source_status": "no production declarations on main"
     },
     "heatwaveqc/Tyr-Library": {
       "release": {
@@ -11220,53 +11492,53 @@
           "io.github.heatwaveqc.tyr.prefab.mixin.GuiHouseMixin",
           "io.github.heatwaveqc.tyr.prefab.mixin.HouseConfigurationMixin"
         ],
-        "jar_sha256": "fb636cb6edcf08ce19b6ec1e603afcd7dac3a86b45f071b232cce58765ad01e3",
+        "jar_sha256": "fb280f2b88ee2c2eaaaa1f6dc8ac8ccb85f83d2b2b5c904bb9816dc849a2715f",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              911059341,
+              929374313,
               179,
-              "sha256:d2f5752e86646358a2bfda437f39ab8d307b1f32aede60283db7efc9b1d29411"
+              "sha256:8f4c719bab39471c7c444fa4ed7361c359a1e8db4065bc64590573d6d0e86715"
             ],
             [
               "release-manifest.json",
-              911059338,
+              929374297,
               1782,
-              "sha256:deca16e62abaf6a419d49d940543df90e5f6d6cabb0bbc894a5bc5eac9ecbc9a"
+              "sha256:eba975dec159a5acd47ed6f0045ed9f1ea18cfee308c3b9627d86cd96e630f7d"
             ],
             [
-              "tyr_prefab-0.1.1-dev.jar",
-              911059337,
-              37055,
-              "sha256:fb636cb6edcf08ce19b6ec1e603afcd7dac3a86b45f071b232cce58765ad01e3"
+              "tyr_prefab-0.1.2-dev.jar",
+              929374301,
+              39564,
+              "sha256:fb280f2b88ee2c2eaaaa1f6dc8ac8ccb85f83d2b2b5c904bb9816dc849a2715f"
             ]
           ],
-          "id": 490101291,
-          "tag": "v0.1.1-dev"
+          "id": 494952822,
+          "tag": "v0.1.2-dev"
         },
         "receipt": {
           "attempt": 1,
-          "job": 156300645264,
-          "run": 50653657558
+          "job": 158793071894,
+          "run": 51393236872
         },
-        "sha": "decedb6876a971f14263f7ae5b9d55c30c510a7e",
+        "sha": "05e32470cfe23a0098966cefb26187ac64e8a677",
         "snapshot": {
           "blobs": {
             "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
-            "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java": "a8e6650b19ef2cb696c09df05ba776f501286833",
-            "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseSelection.java": "f091999b570a9f0a71bfbd3a4750b04d43067274",
-            "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeCatalogHouse.java": "ed29d94a24f176d751a9dea1f4e9b8a6ce004cd7",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java": "16308393bc29ebfddfb67175caed570a068a31ef",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseSelection.java": "1abeb7ae3425e8419fe53f0f2410a8db6efeb57c",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeCatalogHouse.java": "881f8793a12b5dc915087e12259b83c63062a93e",
             "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeMineShaft.java": "7dd40306508fe159e63c1b7942960e09bc31a54c",
             "src/main/java/io/github/heatwaveqc/tyr/prefab/PlacementProtection.java": "9868d83c29bec57bd752e68772f34b121424a90e",
-            "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java": "3a72008cb27fc1a9412d9cb508f61dbbd07a6892",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java": "a801c3aa2c13d374be0e4a9589a569419a045a28",
             "src/main/java/io/github/heatwaveqc/tyr/prefab/TyrPrefab.java": "335e049f6d0aecc1e75394ba237371a6bfb7f3e7",
             "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/BuildingMethodsMixin.java": "61935964799329bace3f6b1e637f746c0e8dd690",
-            "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
-            "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "668f53c4f3233a63a36da49a5dee059f59455607"
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "b6e996ea4c3abb0e669da09c81d68ba1c209068d",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "6726c6870484a39bd62bf1431f6cb3087684d540"
           },
-          "sha": "decedb6876a971f14263f7ae5b9d55c30c510a7e",
-          "tree": "7eb46588105279487db346577bd789caafedc65b",
+          "sha": "05e32470cfe23a0098966cefb26187ac64e8a677",
+          "tree": "bf1bd42630c63b3b286dc1e056ed14088efdae54",
           "types": [
             {
               "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -11313,21 +11585,21 @@
               "visibility": "public"
             },
             {
-              "blob": "a8e6650b19ef2cb696c09df05ba776f501286833",
+              "blob": "16308393bc29ebfddfb67175caed570a068a31ef",
               "contract": "Pack-owned, restart-loaded catalog; no client uploads or network-supplied paths.",
               "kind": "class",
-              "line": 15,
-              "members": "<init>, entries, find, inflate, load, read",
+              "line": 19,
+              "members": "<init>, colorBeds, entries, find, hasBed, inflate",
               "name": "HouseCatalog",
               "package": "io.github.heatwaveqc.tyr.prefab",
               "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java",
               "visibility": "public"
             },
             {
-              "blob": "a8e6650b19ef2cb696c09df05ba776f501286833",
+              "blob": "16308393bc29ebfddfb67175caed570a068a31ef",
               "contract": "",
               "kind": "record",
-              "line": 20,
+              "line": 24,
               "members": "freshStructure",
               "name": "HouseCatalog.Entry",
               "package": "io.github.heatwaveqc.tyr.prefab",
@@ -11335,10 +11607,10 @@
               "visibility": "public"
             },
             {
-              "blob": "a8e6650b19ef2cb696c09df05ba776f501286833",
+              "blob": "16308393bc29ebfddfb67175caed570a068a31ef",
               "contract": "",
               "kind": "class",
-              "line": 29,
+              "line": 52,
               "members": "",
               "name": "HouseCatalog.Snapshot",
               "package": "io.github.heatwaveqc.tyr.prefab",
@@ -11346,18 +11618,18 @@
               "visibility": "private"
             },
             {
-              "blob": "f091999b570a9f0a71bfbd3a4750b04d43067274",
+              "blob": "1abeb7ae3425e8419fe53f0f2410a8db6efeb57c",
               "contract": "Extra data on the native configuration, not an enum ordinal or a file path.",
               "kind": "interface",
               "line": 3,
-              "members": "tyrPrefab$digest, tyrPrefab$id, tyrPrefab$select",
+              "members": "tyrPrefab$digest, tyrPrefab$id, tyrPrefab$overrideBed, tyrPrefab$select",
               "name": "HouseSelection",
               "package": "io.github.heatwaveqc.tyr.prefab",
               "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseSelection.java",
               "visibility": "public"
             },
             {
-              "blob": "ed29d94a24f176d751a9dea1f4e9b8a6ce004cd7",
+              "blob": "881f8793a12b5dc915087e12259b83c63062a93e",
               "contract": "Adapts authored Prefab Structure data to the stock HouseConfiguration return contract.",
               "kind": "class",
               "line": 20,
@@ -11390,11 +11662,11 @@
               "visibility": "public"
             },
             {
-              "blob": "3a72008cb27fc1a9412d9cb508f61dbbd07a6892",
+              "blob": "a801c3aa2c13d374be0e4a9589a569419a045a28",
               "contract": "Native Structure hooks only: clearing sparse templates must not erase omitted terrain.",
               "kind": "class",
-              "line": 20,
-              "members": "BeforeBuilding, BlockShouldBeClearedDuringConstruction, CustomBlockProcessingHandled, alignFacing",
+              "line": 24,
+              "members": "AfterBuilding, BeforeBuilding, BlockShouldBeClearedDuringConstruction, CustomBlockProcessingHandled, prepareBlock",
               "name": "SparseCatalogStructure",
               "package": "io.github.heatwaveqc.tyr.prefab",
               "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java",
@@ -11423,10 +11695,10 @@
               "visibility": "public"
             },
             {
-              "blob": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
+              "blob": "b6e996ea4c3abb0e669da09c81d68ba1c209068d",
               "contract": "",
               "kind": "class",
-              "line": 20,
+              "line": 22,
               "members": "<init>, tyrPrefab$authoredControls, tyrPrefab$cycle, tyrPrefab$labelLayout, tyrPrefab$layout, tyrPrefab$picture",
               "name": "GuiHouseMixin",
               "package": "io.github.heatwaveqc.tyr.prefab.mixin",
@@ -11434,11 +11706,11 @@
               "visibility": "public"
             },
             {
-              "blob": "668f53c4f3233a63a36da49a5dee059f59455607",
+              "blob": "6726c6870484a39bd62bf1431f6cb3087684d540",
               "contract": "",
               "kind": "class",
               "line": 20,
-              "members": "tyrPrefab$digest, tyrPrefab$guard, tyrPrefab$id, tyrPrefab$read, tyrPrefab$resolve, tyrPrefab$select",
+              "members": "tyrPrefab$digest, tyrPrefab$guard, tyrPrefab$id, tyrPrefab$overrideBed, tyrPrefab$read, tyrPrefab$resolve",
               "name": "HouseConfigurationMixin",
               "package": "io.github.heatwaveqc.tyr.prefab.mixin",
               "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java",
@@ -11446,9 +11718,9 @@
             }
           ]
         },
-        "version": "0.1.1-dev"
+        "version": "0.1.2-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "repository": "Tyr-Development/Tyr-Prefab",
       "source": {
         "blobs": {
@@ -11464,8 +11736,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "b6e996ea4c3abb0e669da09c81d68ba1c209068d",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "6726c6870484a39bd62bf1431f6cb3087684d540"
         },
-        "sha": "2f30ab7c338f23bd044764657fde5476f17e16a4",
-        "tree": "44b544ab3651fa98e730e8ca07e5d25cea8cff50",
+        "sha": "05e32470cfe23a0098966cefb26187ac64e8a677",
+        "tree": "bf1bd42630c63b3b286dc1e056ed14088efdae54",
         "types": [
           {
             "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -11645,7 +11917,7 @@
           }
         ]
       },
-      "source_status": "stale or unavailable"
+      "source_status": "current"
     },
     "heatwaveqc/Tyr-Progression": {
       "release": {
@@ -33767,7 +34039,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/BoundedVein.java": "e9058c50aafd24f1070af5e8273bb0df20fa768c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/CapabilityContext.java": "872de6223ebb59f619b17021a592beffc563c035",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/CapabilityRegistry.java": "a04382bcddf76f3cb5d3153acd2c4a0accc2783e",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/ClothingPolicy.java": "5b460d765eafa434356c04cfdc205895e7d82bff",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/ClothingPolicy.java": "1cb37e3bd90973347249704f42184e9eecd91aa8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/CompanionBonusPolicy.java": "1cec11bcc4e7fc0bd4cb835070dfc04929f3f8ec",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/Comparison.java": "b90a3d504d05334c00a3debd1d9212e9b86259bc",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/Condition.java": "9a1ea34974a4405dc7450c2175c2694f01b56f9e",
@@ -33915,6 +34187,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/LavaTreasurePoolMixin.java": "7c7bac6f1b03e50424fba63da3deaab89e0828b5",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/LavaTreasureTableMixin.java": "bdd04acb9c07af6f222ba7d0761e0ae1a73dfedc",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/LichPotionInversionMixin.java": "b491c2f77a14f8e4b72b651accbb29cc161cc07b",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/MalumLoneDruidMixin.java": "d1a8dd5632b63739d206b88e68d7c32ffeb83a51",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/MobEffectDurationAccess.java": "0ce7c64218d8504e5bf78ee19c9e98ffd5becf15",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/MonkFortuneMixin.java": "9445ca766d1968d6a457580b6ca12afb6613d1f4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/MoreDarknessLightmapMixin.java": "0619fa8f76e2018852ea91852d6d50c92db1b3e0",
@@ -33934,6 +34207,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/OwnedPiglinMixin.java": "e5dfa6e41f74453f8dacfd8f3468e004a721b9ed",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/OwnedWearMixin.java": "c59a1b2a28e5647b2c45f6550aeb37d486e005ed",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/ProjectileOwnerAccess.java": "46dec5d497636089562d40bdf14fcf4394e2d752",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/SoulFireContactMixin.java": "58ef995b618ff5c7c5433d33ab3e334a911ada12",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/StunnedMobAiMixin.java": "f5ef440ec39297c8abd568a15fd928b3ff1a551c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/SweetBerryHarvestMixin.java": "11a234ddd474ecf9d9308b233a904cc9136cc98b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/ThreatColorMixin.java": "740a60c0bc2049c13f7872feb4c72f4dec5ffdfe",
@@ -34387,7 +34661,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClientNightVision.java": "70d9dca677abb901c9d1e2d002b5a40d4c01ce27",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClientPowerSnapshot.java": "851cd68f88e13ea391c04f52e5d75bf874f84352",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClothingApi.java": "9d6026584e1539363a8ad7a95952bc3fe94f781e",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CombatMatch.java": "6ae1dd9e1d1eadf91aa4866c80f504c10f45cc30",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CombatMatch.java": "8e8300b7ff5f87af1bcdc15141938e827c952df2",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CombatRuntime.java": "63960fd1bb26e925e01424469d02203c79aa5f14",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CoreDamageRuntime.java": "d6da562f36229b6c3ba2eb86deb263b280b472e1",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CovalenceKnowledgeGrant.java": "41dd15a7fc3b49ede55694ec08d776723c8b8d95",
@@ -34409,10 +34683,10 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ExperienceSourceRouter.java": "5b620ff2bec1035f2d7d698cbbb3bd7558b55913",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/FeignDeath.java": "99c8d7e3e637a910a8983215b4960c5756df68c8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/FluidHarvestEffects.java": "bac03a3301c16a0e176f4389791ed5a583b45e03",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/FlyingKick.java": "2e3d51b303154bb13165c31664d1c92fe6e0517d",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/FlyingKick.java": "a3d5a419726df71766e8ea516fe922bfcfe98401",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/GildedBarterRuntime.java": "7d69a8561950c7ab63cfd647d99855d6ce8281e4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/GildedLavaFishing.java": "e5ad6d3c2a88c6d9fb74cb4f4fa79dc089a0924f",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/GildedMechanics.java": "3f10d2710ef48739bbdc0532ceae41d447f71fcb",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/GildedMechanics.java": "ff57d904648fd5507a351ebb5dd2e0681b1c56af",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/GildedSovereigntyRuntime.java": "71db6501db06a8d73e0aee81e5ce226df47f2e1c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/GrowthEffects.java": "5f7b255d5b30090b290a02746fe932ff2276a32a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/HarvestAbilities.java": "15df225eec53d0f2e71f0c9c724cc017df6c626a",
@@ -34435,14 +34709,14 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/LethalRescue.java": "ce179b3295d59074ddefed71e32d25df8e49bb16",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/LootBonusMath.java": "a1c48e21f18fe058b7dec4bb2363eaf6f88d84ad",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MagicAffinityRuntime.java": "2c4fab512df9fa2b1dbd479ba3fd730c56ee3ab3",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MagicSkillRuntime.java": "ed6b905ed0820d5caea1890fc0dbe7b225b33c52",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MagicSkillRuntime.java": "6904b6367ba6bf98e5f9c2f31441f874cc91969a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MasteryCompletionRuntime.java": "0c8a118c922ad9a20ca2c2690d53c6ef2effd2d8",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MechanicalCombatRuntime.java": "144a1f63fcdc457e91e3c99826e1f61e2e8dcd38",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MechanicalCombatRuntime.java": "6f1810acc7751c9d4fe2713c5f822ef55638f8d5",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MechanicalEffects.java": "68fe8f31d1c1f8327fac085f0eaebebafc254544",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MiningPrediction.java": "f30b6233913df6b770b9bb00ad9c174cd44e6ae8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MiningUtilities.java": "30e5b3790c299c3d3af60f43f18b1060e38a1ada",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ModeRuntime.java": "8d692169322189ed28ef99ffe527b348563c5100",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MonkTraining.java": "3a7ab9b29b4fe3c264cb65acd9dfeeedd836352d",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MonkTraining.java": "ff20a9b0d86b85bfce391216d3bcc9ba599a7f03",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MovementRuntime.java": "e5dea68862bdee8c232a64c3a99ab5b48d37a408",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MutagenicBrewItem.java": "bd0ddc309d6b377e76480c1a0e778ac762b8daf8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MutationPowers.java": "200c703e65100d0d60c3cd0c381af81d95bc2a7f",
@@ -34453,18 +34727,18 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/NewbieMode.java": "b18cbb82700a00e107d31c544f157e15e8c5c18c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ObservedTrials.java": "bb602db09856ab8b502a44af9d16af488733a7a3",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OffensiveRuntime.java": "2353e02e7647bf3f08402444a188c5822337d5d7",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OrdealRuntime.java": "94a16d8e9ded6d3e0bb308bd439c9fe121bf8924",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OrdealRuntime.java": "d6df095f31ecb0c394fdd7d621328f94e5b62fbc",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OtherworldHarvest.java": "86abbb4c1d18b3f4e0076d70eea0b97c70966a8a",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OwnedMagicDamage.java": "9c78d87502867d1dc478c3a14503fee880bf56ba",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OwnedMagicDamage.java": "faa530d12fd901076dfabfc647ad12bb4dc6ebcc",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OwnedWear.java": "50e75ea2a5532704b15177343b5785bb464f6acb",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PassivePowers.java": "2c7959df0b51b673503ad38eeb0ee0b957d8f307",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PeriodicVitals.java": "d0a6ad8ba8a9c4745af3337c39df226011df2c5b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PermanentBuffs.java": "d6212b277e438945af9a4534d9114d8e4020db6c",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PostDamageRuntime.java": "7bd6c07ab187fffe65368a4a05dc59145852907f",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PostDamageRuntime.java": "050e15d23e1bfc19b42968d2d67e1159ec12456c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PrefabHomeGrant.java": "d4a7369bd327802fdc3a26ada385723fbc78907f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ProcRuntime.java": "0b4e025fe5f7d56cb88d54a7d8620106917dbcbf",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ProgressionCreativeTab.java": "3ce087fd10d4ea6ee18cfe903215f156de61ebcc",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ProgressionEvents.java": "f392b03fbc37d41559edc430dbde7520dc72e338",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ProgressionEvents.java": "26ae98bec41ab4cdd0da533837f3d5c3bb1bb376",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ProjectileReturn.java": "2adb6022d02027d64a48b15e0c0c69ab0074a33c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/RecentBlockCredits.java": "74d7325e341334e1720273e19c6d309a7a7f8cd9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/RegenerationRuntime.java": "9e763d740034e3b88b8f1b4b2a7a97f93870f505",
@@ -34483,20 +34757,20 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/SurfaceLeap.java": "78323a64e2eaaa8bfa1154250ba42c367a135617",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TargetedAbilities.java": "70c9721d519eaf30f3f11459b5fa92a56311f444",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ToolForms.java": "e43a5d78cf3fdf64321b9a9ea5a55f0450ef0e10",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TooltipMilestonesRuntime.java": "0d26302540004cb5f39e325884786a4b8b5f5abc",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TooltipMilestonesRuntime.java": "adabb0201099431dcaa965161fdb541964f1205b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TrainingRewards.java": "712ec1eeb1d26f7140af51b6cc39865facb5d166",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TreasureRuntime.java": "f6ad39063b64fe605f982fd1950a307b69ff64e5",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TreeChopLootScope.java": "c8a53f56b72d6d28d0c796cf71575ceae7da2728",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TreeChopXpBridge.java": "9943c603cc2d8c97b4758adab8458ecc7e71bdba",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/UtilityEffects.java": "067cb7c7591b5c28d48a8d8da46aa03ef81423e8",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedCombatXp.java": "c67471772bb6bf3270f26eb2d14d6f29d125b991",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedCombatXp.java": "915bb228b9502ce37c0310366c033fce07a25516",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedConsumptionXp.java": "70b13b7e5c55c697d707e56577fb921be54e98ec",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedMiningXp.java": "cb430bfa3d02233613917bc1492f64f7914ae1f8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VerifiedSprintingXp.java": "e2fa2299af5037ef9d08b695ad19e70964972b71",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VillagerAttraction.java": "15b98d7a586f58bb6f68cda5a00853d857d85c79",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VirtualElytra.java": "41f23888bae1a0a4cfeac7519d898e8260833909",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/VisionRuntime.java": "ddd529ca9d0d29c94440743a607f5a91472aa856",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/WallClimbing.java": "3bf50df9bcbd27ad5570c3bfe3f5a9b83c2c408f",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/WallClimbing.java": "db62b49fcd58823fad3cd800c7f70e6192736539",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/WaterWalking.java": "83ac4a651d87feeedbadf01a3ad32e54da19d110",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/blood/BloodCauldronTransferPolicy.java": "861fe83245ca9db6bf1283a04584f89c4206e06b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/blood/HexereiBloodInputPolicy.java": "7237986f6966bd9a6b4decb932d7d3d20fe19910",
@@ -34654,8 +34928,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "184804429bc3053731e7118cd5dfbed78c84cd22",
-        "tree": "0a2c486dabb1727ff5e5cc4a8de994a71298cfcd",
+        "sha": "dfc8882567e9424ab13c2d91f806ebea4e4c09af",
+        "tree": "523c4bc8251c279d21fada206d3c82b4a0e4e34e",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -39465,11 +39739,11 @@
             "visibility": "public"
           },
           {
-            "blob": "5b460d765eafa434356c04cfdc205895e7d82bff",
+            "blob": "1cb37e3bd90973347249704f42184e9eecd91aa8",
             "contract": "Pure, deliberately fail-closed clothing policy.",
             "kind": "class",
-            "line": 5,
-            "members": "<init>, allows, augmentationComponent",
+            "line": 7,
+            "members": "<init>, allows, augmentationComponent, discountClothing",
             "name": "ClothingPolicy",
             "package": "io.github.heatwaveqc.tyr.progression.foundation",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/ClothingPolicy.java",
@@ -42094,6 +42368,17 @@
             "visibility": "public"
           },
           {
+            "blob": "d1a8dd5632b63739d206b88e68d7c32ffeb83a51",
+            "contract": "Discount clothing only when Lone Druid samples coverage.",
+            "kind": "class",
+            "line": 13,
+            "members": "tyr$discountClothing",
+            "name": "MalumLoneDruidMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/MalumLoneDruidMixin.java",
+            "visibility": "public"
+          },
+          {
             "blob": "0ce7c64218d8504e5bf78ee19c9e98ffd5becf15",
             "contract": "Read hidden chain and adjust a private copy, never mutate a shared incoming effect.",
             "kind": "interface",
@@ -42301,6 +42586,17 @@
             "package": "io.github.heatwaveqc.tyr.progression.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/ProjectileOwnerAccess.java",
             "visibility": "public"
+          },
+          {
+            "blob": "58ef995b618ff5c7c5433d33ab3e334a911ada12",
+            "contract": "Goety replaces soul fire contact with a status also used by spells.",
+            "kind": "class",
+            "line": 17,
+            "members": "tyr$soulFire",
+            "name": "SoulFireContactMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mixin/SoulFireContactMixin.java",
+            "visibility": "package"
           },
           {
             "blob": "f5ef440ec39297c8abd568a15fd928b3ff1a551c",
@@ -48342,7 +48638,7 @@
             "visibility": "public"
           },
           {
-            "blob": "6ae1dd9e1d1eadf91aa4866c80f504c10f45cc30",
+            "blob": "8e8300b7ff5f87af1bcdc15141938e827c952df2",
             "contract": "Shared existing offensive source/target/native-form/weapon boundary.",
             "kind": "class",
             "line": 14,
@@ -48694,10 +48990,10 @@
             "visibility": "private"
           },
           {
-            "blob": "2e3d51b303154bb13165c31664d1c92fe6e0517d",
+            "blob": "a3d5a419726df71766e8ea516fe922bfcfe98401",
             "contract": "Server-owned attack launch.",
             "kind": "class",
-            "line": 31,
+            "line": 29,
             "members": "<init>, actor, areaAttack, attack, clear, clearBelow",
             "name": "FlyingKick",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
@@ -48705,10 +49001,10 @@
             "visibility": "public"
           },
           {
-            "blob": "2e3d51b303154bb13165c31664d1c92fe6e0517d",
+            "blob": "a3d5a419726df71766e8ea516fe922bfcfe98401",
             "contract": "",
             "kind": "class",
-            "line": 34,
+            "line": 32,
             "members": "<init>",
             "name": "FlyingKick.Attempt",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
@@ -48716,10 +49012,10 @@
             "visibility": "private"
           },
           {
-            "blob": "2e3d51b303154bb13165c31664d1c92fe6e0517d",
+            "blob": "a3d5a419726df71766e8ea516fe922bfcfe98401",
             "contract": "",
             "kind": "record",
-            "line": 45,
+            "line": 43,
             "members": "",
             "name": "FlyingKick.Strike",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
@@ -48793,7 +49089,7 @@
             "visibility": "private"
           },
           {
-            "blob": "3f10d2710ef48739bbdc0532ceae41d447f71fcb",
+            "blob": "ff57d904648fd5507a351ebb5dd2e0681b1c56af",
             "contract": "First-party Gilded branch port, expressed as opt-in owned effects; no active path or Tyz bridge.",
             "kind": "class",
             "line": 33,
@@ -49123,7 +49419,7 @@
             "visibility": "public"
           },
           {
-            "blob": "ed6b905ed0820d5caea1890fc0dbe7b225b33c52",
+            "blob": "6904b6367ba6bf98e5f9c2f31441f874cc91969a",
             "contract": "Reusable server-owned modifier queries, not a second mana/XP system.",
             "kind": "class",
             "line": 13,
@@ -49145,7 +49441,7 @@
             "visibility": "public"
           },
           {
-            "blob": "144a1f63fcdc457e91e3c99826e1f61e2e8dcd38",
+            "blob": "6f1810acc7751c9d4fe2713c5f822ef55638f8d5",
             "contract": "Existing late mechanical combat preflight and cancellation boundaries.",
             "kind": "class",
             "line": 9,
@@ -49244,18 +49540,18 @@
             "visibility": "public"
           },
           {
-            "blob": "3a7ab9b29b4fe3c264cb65acd9dfeeedd836352d",
+            "blob": "ff20a9b0d86b85bfce391216d3bcc9ba599a7f03",
             "contract": "Turn confirmed server actions into Classic practice independently of XP settlement.",
             "kind": "class",
             "line": 24,
-            "members": "<init>, cast, event, forget, hostile, magic",
+            "members": "<init>, cast, event, forget, hostile, magicPractitioner",
             "name": "MonkTraining",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MonkTraining.java",
             "visibility": "public"
           },
           {
-            "blob": "3a7ab9b29b4fe3c264cb65acd9dfeeedd836352d",
+            "blob": "ff20a9b0d86b85bfce391216d3bcc9ba599a7f03",
             "contract": "",
             "kind": "class",
             "line": 27,
@@ -49453,15 +49749,26 @@
             "visibility": "package"
           },
           {
-            "blob": "94a16d8e9ded6d3e0bb308bd439c9fe121bf8924",
+            "blob": "d6df095f31ecb0c394fdd7d621328f94e5b62fbc",
             "contract": "Owns native ordeal lifecycle, including cleanup when the configured skill is lost.",
             "kind": "class",
-            "line": 14,
+            "line": 17,
             "members": "<init>, active, activeKill, activeTick, complete, forget",
             "name": "OrdealRuntime",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OrdealRuntime.java",
             "visibility": "public"
+          },
+          {
+            "blob": "d6df095f31ecb0c394fdd7d621328f94e5b62fbc",
+            "contract": "",
+            "kind": "record",
+            "line": 22,
+            "members": "unchanged",
+            "name": "OrdealRuntime.Trial",
+            "package": "io.github.heatwaveqc.tyr.progression.runtime",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OrdealRuntime.java",
+            "visibility": "private"
           },
           {
             "blob": "86abbb4c1d18b3f4e0076d70eea0b97c70966a8a",
@@ -49475,7 +49782,7 @@
             "visibility": "public"
           },
           {
-            "blob": "9c78d87502867d1dc478c3a14503fee880bf56ba",
+            "blob": "faa530d12fd901076dfabfc647ad12bb4dc6ebcc",
             "contract": "Server-only reward attribution across loaded dimensions, NOT a replacement for the native DamageSource.",
             "kind": "class",
             "line": 15,
@@ -49541,7 +49848,7 @@
             "visibility": "public"
           },
           {
-            "blob": "7bd6c07ab187fffe65368a4a05dc59145852907f",
+            "blob": "050e15d23e1bfc19b42968d2d67e1159ec12456c",
             "contract": "Native receipts are ordered by the original phase, then configured occurrence.",
             "kind": "class",
             "line": 12,
@@ -49585,7 +49892,7 @@
             "visibility": "public"
           },
           {
-            "blob": "f392b03fbc37d41559edc430dbde7520dc72e338",
+            "blob": "26ae98bec41ab4cdd0da533837f3d5c3bb1bb376",
             "contract": "Server-side game hooks.",
             "kind": "class",
             "line": 30,
@@ -49849,11 +50156,11 @@
             "visibility": "private"
           },
           {
-            "blob": "0d26302540004cb5f39e325884786a4b8b5f5abc",
+            "blob": "adabb0201099431dcaa965161fdb541964f1205b",
             "contract": "Server-only first-acquisition detection through real possessed inventory.",
             "kind": "class",
             "line": 25,
-            "members": "<init>, clonePlayer, contains, crafted, deliverCovalence, dimension",
+            "members": "<init>, clonePlayer, crafted, deliverCovalence, dimension, discover",
             "name": "TooltipMilestonesRuntime",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/TooltipMilestonesRuntime.java",
@@ -49959,7 +50266,7 @@
             "visibility": "private"
           },
           {
-            "blob": "c67471772bb6bf3270f26eb2d14d6f29d125b991",
+            "blob": "915bb228b9502ce37c0310366c033fce07a25516",
             "contract": "Strict fist evidence is tied to actual health loss on the logical server.",
             "kind": "class",
             "line": 28,
@@ -49970,7 +50277,7 @@
             "visibility": "public"
           },
           {
-            "blob": "c67471772bb6bf3270f26eb2d14d6f29d125b991",
+            "blob": "915bb228b9502ce37c0310366c033fce07a25516",
             "contract": "",
             "kind": "record",
             "line": 30,
@@ -49981,7 +50288,7 @@
             "visibility": "private"
           },
           {
-            "blob": "c67471772bb6bf3270f26eb2d14d6f29d125b991",
+            "blob": "915bb228b9502ce37c0310366c033fce07a25516",
             "contract": "",
             "kind": "record",
             "line": 33,
@@ -49992,7 +50299,7 @@
             "visibility": "private"
           },
           {
-            "blob": "c67471772bb6bf3270f26eb2d14d6f29d125b991",
+            "blob": "915bb228b9502ce37c0310366c033fce07a25516",
             "contract": "",
             "kind": "interface",
             "line": 49,
@@ -50102,7 +50409,7 @@
             "visibility": "private"
           },
           {
-            "blob": "3bf50df9bcbd27ad5570c3bfe3f5a9b83c2c408f",
+            "blob": "db62b49fcd58823fad3cd800c7f70e6192736539",
             "contract": "Uses native climbable movement on both sides, via an existing permission projection.",
             "kind": "class",
             "line": 9,
@@ -53634,7 +53941,7 @@
           }
         ]
       },
-      "source_status": "stale or unavailable"
+      "source_status": "current"
     },
     "heatwaveqc/Tyr-Utilities": {
       "release": {
@@ -53662,6 +53969,7 @@
           "io.github.heatwaveqc.tmm.worldgen.SafeSpawnSearch.Status",
           "io.github.heatwaveqc.tmm.worldgen.SafeSpawnSearch.TileOracle",
           "io.github.heatwaveqc.tmm.worldgen.TerrainSurfaceOracle",
+          "io.github.heatwaveqc.tmm.worldgen.mixin.PreserveInfinityTemperatureSeedMixin",
           "io.github.heatwaveqc.tmm.worldgen.mixin.RestoreInfinityFluidPickerMixin",
           "io.github.heatwaveqc.tyr.utilities.ApotheosisCharmPotionBridge",
           "io.github.heatwaveqc.tyr.utilities.CaptureInstancePolicy",
@@ -53679,14 +53987,19 @@
           "io.github.heatwaveqc.tyr.utilities.compatgate.CharmsMixinPlugin",
           "io.github.heatwaveqc.tyr.utilities.compatgate.ExactProviderMixinPlugin",
           "io.github.heatwaveqc.tyr.utilities.compatgate.FlasksMixinPlugin",
+          "io.github.heatwaveqc.tyr.utilities.compatgate.InventoryBookMixinPlugin",
+          "io.github.heatwaveqc.tyr.utilities.compatgate.PearlMixinPlugin",
           "io.github.heatwaveqc.tyr.utilities.compatgate.QshopMixinPlugin",
           "io.github.heatwaveqc.tyr.utilities.compatgate.StorageMixinPlugin",
           "io.github.heatwaveqc.tyr.utilities.mixin.ApotheosisPotionCharmEligibilityMixin",
           "io.github.heatwaveqc.tyr.utilities.mixin.ApotheosisPotionCharmRecipeMixin",
+          "io.github.heatwaveqc.tyr.utilities.mixin.BackportPearlTicketMixin",
           "io.github.heatwaveqc.tyr.utilities.mixin.EvilCraftRandomSpiritMixin",
           "io.github.heatwaveqc.tyr.utilities.mixin.EvilCraftSpiritFurnaceMixin",
           "io.github.heatwaveqc.tyr.utilities.mixin.EvilCraftSpiritReanimatorMixin",
           "io.github.heatwaveqc.tyr.utilities.mixin.EvilCraftVengeanceSpiritMixin",
+          "io.github.heatwaveqc.tyr.utilities.mixin.InventoryBookAccess",
+          "io.github.heatwaveqc.tyr.utilities.mixin.InventoryBookDrawMixin",
           "io.github.heatwaveqc.tyr.utilities.mixin.IronsAlchemistFlaskSafetyMixin",
           "io.github.heatwaveqc.tyr.utilities.mixin.OccultismPartnerFlaskSafetyMixin",
           "io.github.heatwaveqc.tyr.utilities.mixin.PortableStorageBotaniaBackedInventoryMixin",
@@ -53707,39 +54020,40 @@
           "io.github.heatwaveqc.tyr.utilities.storage.StorageNestingPolicy.Source",
           "io.github.heatwaveqc.tyr.utilities.worldgen.InfinityRouter",
           "io.github.heatwaveqc.tyr.utilities.worldgen.InfinityRouterPack",
-          "io.github.heatwaveqc.tyr.utilities.worldgen.InfinityRouterPack.MemoryResources"
+          "io.github.heatwaveqc.tyr.utilities.worldgen.InfinityRouterPack.MemoryResources",
+          "io.github.heatwaveqc.tyr.utilities.worldgen.LithosphereRouter"
         ],
-        "jar_sha256": "f9a7db595cc86cdfa35b8bd293115ab7633840ca4a0be8f12b0527711d8a7f65",
+        "jar_sha256": "fb73f8eb0a81d2b6a5f546847d90e50f9d34cbccb0c2e3d707ba8227248ed901",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              846871081,
+              923814145,
               183,
-              "sha256:3d4415fb3f26bc2143273a1859e663a526f46893e97fae7aa1403d9879c10805"
+              "sha256:02200e59fa1c5a55f380d1182062013fc56871d2984f2807950a330295246b2e"
             ],
             [
               "release-manifest.json",
-              846871080,
-              1653,
-              "sha256:333276ea0f9192fec66f790514933b641c6dfe7e075a4f5a4eebc7b9532efaad"
+              923814142,
+              1658,
+              "sha256:696758f8d6dd35ccf3b7b876a66bdc5def6f821c3252d4a9065ef75fea4de709"
             ],
             [
-              "tmm_safe_spawn-0.1.3-dev.jar",
-              846871079,
-              123596,
-              "sha256:f9a7db595cc86cdfa35b8bd293115ab7633840ca4a0be8f12b0527711d8a7f65"
+              "tmm_safe_spawn-0.1.4-dev.jar",
+              923814143,
+              136722,
+              "sha256:fb73f8eb0a81d2b6a5f546847d90e50f9d34cbccb0c2e3d707ba8227248ed901"
             ]
           ],
-          "id": 472732751,
-          "tag": "v0.1.3-dev"
+          "id": 493499727,
+          "tag": "v0.1.4-dev"
         },
         "receipt": {
           "attempt": 1,
-          "job": 146883085169,
-          "run": 47891617980
+          "job": 158728096109,
+          "run": 51374594955
         },
-        "sha": "efda2ed9b492c1434be417ecdc958a926c753dae",
+        "sha": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
         "snapshot": {
           "blobs": {
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/MinecraftBiomeLocator.java": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -53751,13 +54065,14 @@
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnPolicy.java": "180dc468135f75c42e3a20d811b1c8fefc271781",
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnSearch.java": "ed3459cc54cda2152dab148566b1a01859dd1e40",
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/TerrainSurfaceOracle.java": "aa6fe7f0547d01449d6c35138e2a10e50bf12e91",
+            "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/PreserveInfinityTemperatureSeedMixin.java": "d7af98ae44f51f69a6ead295d02940fa459c9103",
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/RestoreInfinityFluidPickerMixin.java": "2ec2c1e8dc4ba0fe30f68798f1603ac26a7b991c",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/ApotheosisCharmPotionBridge.java": "0a9110d40bb8ecca5b51cd1a61dbac4e900abf5b",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/CaptureInstancePolicy.java": "53f364e158bc375eaa8336f4886cdd8f20aa0573",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/CapturingPolicy.java": "c6bc09d98ba69ef3a2e91afe0fd74b608a958493",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmPotionEligibility.java": "d458e4dd5b5d6139f514ab3f283e3c8c0cd92e3e",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmRepairEligibility.java": "adcdecf7121d5031f282aa75e23a17aeb040a6aa",
-            "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java": "db91bca744936a07b6c7bb2fef7ae82339af3124",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java": "15167fa4ad5366721215bbcd7848fa0a4738b963",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/EvilCraftReplicationPolicy.java": "e82dc4fa176ced83daf281169e1f941b057da352",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/NeoFlaskDoseGuard.java": "028314eb811e5ba9226304ff5f443769da642404",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java": "5370744ffd9bd5ae7e7f916f8ff0050da8834a88",
@@ -53767,14 +54082,19 @@
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CharmsMixinPlugin.java": "4874b81ad8610603401c1020f3162b39e6697c29",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/ExactProviderMixinPlugin.java": "6e7088fa9441bb3dad3da64c9c343ad299aa277a",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/InventoryBookMixinPlugin.java": "75e02cb0165a3601836855a23723da30728f96bc",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PearlMixinPlugin.java": "8a790edc021ff12a427132a84b0503f269a780dd",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/QshopMixinPlugin.java": "ec93f2da45f132c85b2b98fb43c2e495895e4c89",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/StorageMixinPlugin.java": "dd9a5511356e990f4829940fdc522cce6bb461aa",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmEligibilityMixin.java": "aaf5e4ada3e428e0467b1f9bcc9645270f5b030b",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmRecipeMixin.java": "4ebe0de7ed8ace9ac3b82bfd3e2e02f8757f8ed5",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/BackportPearlTicketMixin.java": "42374f0b765c36941f717d9dd21c7bb27f6b98df",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftRandomSpiritMixin.java": "1987d5ec4d2a46c8ac3c1ca6ab818c175a22f8d0",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritFurnaceMixin.java": "20c0d49536e0dc2c394b8c9f726744c165aa818f",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritReanimatorMixin.java": "729c909896de5b14ca09a834974e1e8b90f352f9",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftVengeanceSpiritMixin.java": "64449a4725ae950ad81a740d10f3ef71d9831b6e",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookAccess.java": "82ff736e22d42238bd14da48db24e4ca91b17f76",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookDrawMixin.java": "cfde3f4f92c1c4cdba37c2ae97cb8c2a2c1efdb0",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/IronsAlchemistFlaskSafetyMixin.java": "938b11a0d018a36980d2833964eb31639af570b4",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/OccultismPartnerFlaskSafetyMixin.java": "9214d91069ca914f2b90e356e67ea130be070ca0",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageBotaniaBackedInventoryMixin.java": "32d1875d47acc34292367283435f1522c67bc8f3",
@@ -53789,13 +54109,14 @@
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ReliquaryFragmentEggMixin.java": "db3504b79b643cb3ad4f4da4b78d6decf358c169",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/RepairTalismanCharmMixin.java": "0cc336ebdd901e277b0e71341235779e6454d58e",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/shop/ShopRegistryAccess.java": "08c277d48b717790517c18d310aeb7b3e5522d9d",
-            "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/PortableStorageSafety.java": "6843f9f53171e67040639c352343a9b73c601932",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/PortableStorageSafety.java": "0a10400c594c04ecb0e21adb4b2616bab837afc6",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java": "075c59bcd0d5ed76b5ee282eed8b88e2c6db5ba5",
-            "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java": "5976832afed5b022f95c879caaa5dfb34e27371d",
-            "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "94b714b4fb4f6979f6da949e46adff725099b807"
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java": "9c17994280daabd29647b96dc5ba8bc19869b470",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "1c733362562a5afcb14340063caa4a5510349000",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java": "92e81444e0d3eb02c4750d6b7aea632a66c1710f"
           },
-          "sha": "efda2ed9b492c1434be417ecdc958a926c753dae",
-          "tree": "63b65db3f6ec43802bf3a49bd5b186bc9044ef5c",
+          "sha": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
+          "tree": "5923dbfb70adf7a4202d847ce4e02c58191ef2b4",
           "types": [
             {
               "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -54051,6 +54372,17 @@
               "visibility": "package"
             },
             {
+              "blob": "d7af98ae44f51f69a6ead295d02940fa459c9103",
+              "contract": "The private deep-climate alias must keep vanilla temperature's original seed salt.",
+              "kind": "class",
+              "line": 15,
+              "members": "tyr$preserveTemperatureSeed",
+              "name": "PreserveInfinityTemperatureSeedMixin",
+              "package": "io.github.heatwaveqc.tmm.worldgen.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/PreserveInfinityTemperatureSeedMixin.java",
+              "visibility": "public"
+            },
+            {
               "blob": "2ec2c1e8dc4ba0fe30f68798f1603ac26a7b991c",
               "contract": "Tectonic 3.0.28's constructor-return hook matches path \"overworld\", even for infinity_cave:overworld, and overwrites its -123 global fluid picker.",
               "kind": "class",
@@ -54117,11 +54449,11 @@
               "visibility": "package"
             },
             {
-              "blob": "db91bca744936a07b6c7bb2fef7ae82339af3124",
+              "blob": "15167fa4ad5366721215bbcd7848fa0a4738b963",
               "contract": "Opt-in compatibility features; keep client and server common config aligned.",
               "kind": "class",
               "line": 4,
-              "members": "<init>, charmRecipe, charmRepair, evilcraftCapture, flaskProtection, goetySoulAbsorber",
+              "members": "<init>, charmRecipe, charmRepair, disableBackportPearlTickets, evilcraftCapture, flaskProtection",
               "name": "CompatibilityConfig",
               "package": "io.github.heatwaveqc.tyr.utilities",
               "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java",
@@ -54238,6 +54570,28 @@
               "visibility": "public"
             },
             {
+              "blob": "75e02cb0165a3601836855a23723da30728f96bc",
+              "contract": "The book button and its owner must use the same reviewed client implementation.",
+              "kind": "class",
+              "line": 6,
+              "members": "requirements",
+              "name": "InventoryBookMixinPlugin",
+              "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/InventoryBookMixinPlugin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "8a790edc021ff12a427132a84b0503f269a780dd",
+              "contract": "Restrict the ticket intervention to the reviewed implementation.",
+              "kind": "class",
+              "line": 6,
+              "members": "requirements",
+              "name": "PearlMixinPlugin",
+              "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PearlMixinPlugin.java",
+              "visibility": "public"
+            },
+            {
               "blob": "ec93f2da45f132c85b2b98fb43c2e495895e4c89",
               "contract": "",
               "kind": "class",
@@ -54279,6 +54633,17 @@
               "name": "ApotheosisPotionCharmRecipeMixin",
               "package": "io.github.heatwaveqc.tyr.utilities.mixin",
               "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmRecipeMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "42374f0b765c36941f717d9dd21c7bb27f6b98df",
+              "contract": "Tick, dimension transfer and login all call this provider-local ticket helper.",
+              "kind": "class",
+              "line": 15,
+              "members": "tyr$skipPearlTicket",
+              "name": "BackportPearlTicketMixin",
+              "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/BackportPearlTicketMixin.java",
               "visibility": "public"
             },
             {
@@ -54324,6 +54689,28 @@
               "package": "io.github.heatwaveqc.tyr.utilities.mixin",
               "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftVengeanceSpiritMixin.java",
               "visibility": "public"
+            },
+            {
+              "blob": "82ff736e22d42238bd14da48db24e4ca91b17f76",
+              "contract": "Read the current inventory shortcut by identity, including after screen changes.",
+              "kind": "interface",
+              "line": 9,
+              "members": "tyr$getBookButton",
+              "name": "InventoryBookAccess",
+              "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookAccess.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "cfde3f4f92c1c4cdba37c2ae97cb8c2a2c1efdb0",
+              "contract": "Keep the click target live.",
+              "kind": "class",
+              "line": 12,
+              "members": "tyr$skipInvisibleBookDraw",
+              "name": "InventoryBookDrawMixin",
+              "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookDrawMixin.java",
+              "visibility": "package"
             },
             {
               "blob": "938b11a0d018a36980d2833964eb31639af570b4",
@@ -54480,7 +54867,7 @@
               "visibility": "public"
             },
             {
-              "blob": "6843f9f53171e67040639c352343a9b73c601932",
+              "blob": "0a10400c594c04ecb0e21adb4b2616bab837afc6",
               "contract": "Cheap, non-mutating classification on insertion.",
               "kind": "class",
               "line": 20,
@@ -54524,18 +54911,18 @@
               "visibility": "public"
             },
             {
-              "blob": "5976832afed5b022f95c879caaa5dfb34e27371d",
+              "blob": "9c17994280daabd29647b96dc5ba8bc19869b470",
               "contract": "Original C3 router transformation; inputs are local exact publisher archives, never bundled data.",
               "kind": "class",
               "line": 12,
-              "members": "<init>, canonical, choose, digest, generate, gradient",
+              "members": "<init>, canonical, checkedBytes, choose, digest, generate",
               "name": "InfinityRouter",
               "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
               "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java",
               "visibility": "public"
             },
             {
-              "blob": "94b714b4fb4f6979f6da949e46adff725099b807",
+              "blob": "1c733362562a5afcb14340063caa4a5510349000",
               "contract": "Registers a required in-memory server-data pack, before registry loading on either physical side.",
               "kind": "class",
               "line": 18,
@@ -54546,21 +54933,32 @@
               "visibility": "public"
             },
             {
-              "blob": "94b714b4fb4f6979f6da949e46adff725099b807",
+              "blob": "1c733362562a5afcb14340063caa4a5510349000",
               "contract": "No generated upstream data is written to disk, even on reload.",
               "kind": "class",
-              "line": 67,
+              "line": 73,
               "members": "<init>, close, getNamespaces, getResource, getRootResource, listResources",
               "name": "InfinityRouterPack.MemoryResources",
               "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
               "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java",
               "visibility": "private"
+            },
+            {
+              "blob": "92e81444e0d3eb02c4750d6b7aea632a66c1710f",
+              "contract": "Opt-in 1.21.1 tall terrain trial.",
+              "kind": "class",
+              "line": 17,
+              "members": "<init>, compose, generate, isolate, original, put",
+              "name": "LithosphereRouter",
+              "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java",
+              "visibility": "package"
             }
           ]
         },
-        "version": "0.1.3-dev"
+        "version": "0.1.4-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "repository": "Tyr-Development/Tyr-Utilities",
       "source": {
         "blobs": {
@@ -55464,7 +55862,7 @@
           }
         ]
       },
-      "source_status": "stale or unavailable"
+      "source_status": "current"
     }
   },
   "schema": 1
