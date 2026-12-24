@@ -33863,7 +33863,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/command/DebugCommands.java": "ee031a472b8929da3e22b7cd254e462ad7a132f8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/command/DiagnosisCommands.java": "05a880c977bd9ed2ffed9971d9e9affa0e1ad256",
           "src/main/java/io/github/heatwaveqc/tyr/progression/command/ProgressionCommands.java": "cc9a0a280de001f226f0615947a27155667d52d4",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/compat/jade/ProjecteEmcJadePlugin.java": "a8618a6be71ce02a61abfb354e85ef3e61f1c69d",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/compat/jade/ProjecteEmcJadePlugin.java": "82b2c8b99f58103b1b7ceee635c122b4eb89e672",
           "src/main/java/io/github/heatwaveqc/tyr/progression/compat/physiology/NativeCompatibilityDeclarations.java": "ea16867175042e32fe1ae00be98245e047555266",
           "src/main/java/io/github/heatwaveqc/tyr/progression/compat/physiology/NativePhysiologyGateway.java": "a9f79520529d17fa1b263177ebb3b0beb20c3c9c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/compat/physiology/NativePhysiologyObservations.java": "e2449fe2904657d4d7d606683ebc5bb53fa48127",
@@ -34928,8 +34928,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "2a8fab843bb1d989b68303a12bdbf25836a55940",
-        "tree": "a63a39e301e28e70c6c5f608524b29428d55af62",
+        "sha": "5f417ebf25b2412b1caaebabbed2a9c7a2a0751d",
+        "tree": "01964184ea0907115f61035c68ff1e4b881c96c7",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -36450,15 +36450,26 @@
             "visibility": "public"
           },
           {
-            "blob": "a8618a6be71ce02a61abfb354e85ef3e61f1c69d",
+            "blob": "82b2c8b99f58103b1b7ceee635c122b4eb89e672",
             "contract": "Client-only optional Jade adapter for ProjectE 1.21.1's JadeDataProvider.",
             "kind": "class",
             "line": 30,
-            "members": "filter, registerClient",
+            "members": "registerClient",
             "name": "ProjecteEmcJadePlugin",
             "package": "io.github.heatwaveqc.tyr.progression.compat.jade",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/compat/jade/ProjecteEmcJadePlugin.java",
             "visibility": "public"
+          },
+          {
+            "blob": "82b2c8b99f58103b1b7ceee635c122b4eb89e672",
+            "contract": "Jade discovers the plugin on both sides.",
+            "kind": "class",
+            "line": 39,
+            "members": "filter",
+            "name": "ProjecteEmcJadePlugin.Client",
+            "package": "io.github.heatwaveqc.tyr.progression.compat.jade",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/compat/jade/ProjecteEmcJadePlugin.java",
+            "visibility": "private"
           },
           {
             "blob": "ea16867175042e32fe1ae00be98245e047555266",
