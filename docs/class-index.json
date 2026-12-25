@@ -2,7 +2,7 @@
   "repositories": {
     "heatwaveqc/Creatures-of-the-Night": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Creatures-of-the-Night",
       "source": {
         "blobs": {
@@ -219,18 +219,18 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Dreadlands": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "098cfcb0c1bc60b15fa16c8cc2216c9c5a5d8480",
         "tree": "f2ac99afd1e822cf23796c533aa84c0066e56730",
         "types": []
       },
-      "source_status": "no production declarations on main"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Garden-of-Friendship": {
       "release": {
@@ -528,7 +528,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Garden-of-Friendship",
       "source": {
         "blobs": {
@@ -769,7 +769,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Traders-Vengeance": {
       "release": {
@@ -1332,7 +1332,7 @@
         },
         "version": "0.1.2-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Traders-Vengeance",
       "source": {
         "blobs": {
@@ -1818,7 +1818,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Economy": {
       "release": {
@@ -6011,7 +6011,7 @@
         },
         "version": "0.1.5-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Tyr-Economy",
       "source": {
         "blobs": {
@@ -9842,18 +9842,18 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Horror": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "22ea5afa5634c94e2c5e4bb02713c281f70245eb",
         "tree": "b15566afff61fd57dfa4ae4e13eb5ca845be1446",
         "types": []
       },
-      "source_status": "no production declarations on main"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Library": {
       "release": {
@@ -11720,7 +11720,7 @@
         },
         "version": "0.1.2-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Tyr-Prefab",
       "source": {
         "blobs": {
@@ -11917,7 +11917,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Progression": {
       "release": {
@@ -53941,7 +53941,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     },
     "heatwaveqc/Tyr-Utilities": {
       "release": {
@@ -54958,7 +54958,7 @@
         },
         "version": "0.1.4-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "repository": "Tyr-Development/Tyr-Utilities",
       "source": {
         "blobs": {
@@ -55862,7 +55862,7 @@
           }
         ]
       },
-      "source_status": "current"
+      "source_status": "stale or unavailable"
     }
   },
   "schema": 1
