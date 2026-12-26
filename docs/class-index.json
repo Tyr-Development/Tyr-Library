@@ -55004,16 +55004,19 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmRepairEligibility.java": "adcdecf7121d5031f282aa75e23a17aeb040a6aa",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java": "616fcb310d133f9190fb74af2c552305be41fa0e",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CultistLootPack.java": "da749a4eb7a7487f5d079d55aba78d895855d430",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/DropMerging.java": "059e9dc382f42390dcfa2ed58ce50d94f8e9bf40",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/EvilCraftReplicationPolicy.java": "e82dc4fa176ced83daf281169e1f941b057da352",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/FeysythiaPack.java": "abd28b2d0cb7241cf82e81be20fdcec78c7a7dc9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/NeoFlaskDoseGuard.java": "028314eb811e5ba9226304ff5f443769da642404",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/PastelBrushing.java": "34b17598ea75c3db6908f357d31a6d0d52ec4c39",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java": "5370744ffd9bd5ae7e7f916f8ff0050da8834a88",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/client/DurabilityTooltip.java": "a83d37eac6a8ca082278bc32c46b4d9549d9e913",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/GoetySoulAbsorberCapability.java": "1e800cd78abac63c87d32ef0b25668ceecd896e9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/SingleItemInsertion.java": "f08455e89a1f1927a8ce397ae3e3dc2f1fc918b9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/AkashicMixinPlugin.java": "3bfb8d28ca89e5b4f5296edfda5015bfa6e67913",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CaptureMixinPlugin.java": "56fe814b7fabc5d8cc77d27dc60ec26ac90a03aa",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CharmsMixinPlugin.java": "4874b81ad8610603401c1020f3162b39e6697c29",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/DropMergingMixinPlugin.java": "97ba0b4b64d3ff1a1b62ed49fa701a56431d4f95",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/ExactProviderMixinPlugin.java": "6e7088fa9441bb3dad3da64c9c343ad299aa277a",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FeysythiaMixinPlugin.java": "7f1214be44389de8095ced99be3f2e13c2491b41",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
@@ -55026,6 +55029,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmEligibilityMixin.java": "aaf5e4ada3e428e0467b1f9bcc9645270f5b030b",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmRecipeMixin.java": "4ebe0de7ed8ace9ac3b82bfd3e2e02f8757f8ed5",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/BackportPearlTicketMixin.java": "42374f0b765c36941f717d9dd21c7bb27f6b98df",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/DropMergingMixin.java": "29063d1c06af89831a015a6edd965a8e6d3f295b",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftRandomSpiritMixin.java": "1987d5ec4d2a46c8ac3c1ca6ab818c175a22f8d0",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritFurnaceMixin.java": "20c0d49536e0dc2c394b8c9f726744c165aa818f",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritReanimatorMixin.java": "729c909896de5b14ca09a834974e1e8b90f352f9",
@@ -55055,8 +55059,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "1c733362562a5afcb14340063caa4a5510349000",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java": "92e81444e0d3eb02c4750d6b7aea632a66c1710f"
         },
-        "sha": "3d8b0e14378d697a4e398f78343a4ffccea34794",
-        "tree": "57400e5a508260477baec986d09cc4c38edff5d7",
+        "sha": "45eae13de23c95f63dc103d5a46f9833b4d47e7b",
+        "tree": "adededb667b70fcdfc5b6f76f07a77313a51d4fa",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -55411,6 +55415,17 @@
             "visibility": "public"
           },
           {
+            "blob": "059e9dc382f42390dcfa2ed58ce50d94f8e9bf40",
+            "contract": "",
+            "kind": "class",
+            "line": 16,
+            "members": "<init>, searchBox",
+            "name": "DropMerging",
+            "package": "io.github.heatwaveqc.tyr.utilities",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/DropMerging.java",
+            "visibility": "public"
+          },
+          {
             "blob": "e82dc4fa176ced83daf281169e1f941b057da352",
             "contract": "Shared EvilCraft spirit generation and machine policy; fail closed until tags resolve.",
             "kind": "class",
@@ -55463,6 +55478,17 @@
             "name": "ProjectECharmRepairPolicy",
             "package": "io.github.heatwaveqc.tyr.utilities",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "a83d37eac6a8ca082278bc32c46b4d9549d9e913",
+            "contract": "",
+            "kind": "class",
+            "line": 16,
+            "members": "<init>, addDurability, hasDurability",
+            "name": "DurabilityTooltip",
+            "package": "io.github.heatwaveqc.tyr.utilities.client",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/client/DurabilityTooltip.java",
             "visibility": "public"
           },
           {
@@ -55529,6 +55555,17 @@
             "name": "CharmsMixinPlugin",
             "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CharmsMixinPlugin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "97ba0b4b64d3ff1a1b62ed49fa701a56431d4f95",
+            "contract": "",
+            "kind": "class",
+            "line": 5,
+            "members": "requirements",
+            "name": "DropMergingMixinPlugin",
+            "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/DropMergingMixinPlugin.java",
             "visibility": "public"
           },
           {
@@ -55662,6 +55699,17 @@
             "package": "io.github.heatwaveqc.tyr.utilities.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/BackportPearlTicketMixin.java",
             "visibility": "public"
+          },
+          {
+            "blob": "29063d1c06af89831a015a6edd965a8e6d3f295b",
+            "contract": "",
+            "kind": "class",
+            "line": 14,
+            "members": "tyr$findNeighbours",
+            "name": "DropMergingMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/DropMergingMixin.java",
+            "visibility": "package"
           },
           {
             "blob": "1987d5ec4d2a46c8ac3c1ca6ab818c175a22f8d0",
