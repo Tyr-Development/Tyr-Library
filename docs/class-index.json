@@ -55006,11 +55006,14 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CultistLootPack.java": "da749a4eb7a7487f5d079d55aba78d895855d430",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/DropMerging.java": "059e9dc382f42390dcfa2ed58ce50d94f8e9bf40",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/EvilCraftReplicationPolicy.java": "e82dc4fa176ced83daf281169e1f941b057da352",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/FastLeafDecay.java": "256b958083b3f6b9e97512cef1d6d13187092e4f",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/FeysythiaPack.java": "abd28b2d0cb7241cf82e81be20fdcec78c7a7dc9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/NeoFlaskDoseGuard.java": "028314eb811e5ba9226304ff5f443769da642404",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/PastelBrushing.java": "34b17598ea75c3db6908f357d31a6d0d52ec4c39",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java": "5370744ffd9bd5ae7e7f916f8ff0050da8834a88",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/client/DurabilityTooltip.java": "a83d37eac6a8ca082278bc32c46b4d9549d9e913",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/client/ClientUtilities.java": "b2d88a34568e9bef59fc062d35dded7f8ba3c5fc",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/client/DurabilityTooltip.java": "f991d8d927d17cf948500cefb24f7c4d16eb9eb1",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/client/Zoom.java": "6e55a6ee9ae9154e68d324a6d351c97842034332",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/GoetySoulAbsorberCapability.java": "1e800cd78abac63c87d32ef0b25668ceecd896e9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/SingleItemInsertion.java": "f08455e89a1f1927a8ce397ae3e3dc2f1fc918b9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/AkashicMixinPlugin.java": "3bfb8d28ca89e5b4f5296edfda5015bfa6e67913",
@@ -55018,6 +55021,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CharmsMixinPlugin.java": "4874b81ad8610603401c1020f3162b39e6697c29",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/DropMergingMixinPlugin.java": "97ba0b4b64d3ff1a1b62ed49fa701a56431d4f95",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/ExactProviderMixinPlugin.java": "6e7088fa9441bb3dad3da64c9c343ad299aa277a",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FastLeafDecayMixinPlugin.java": "0a04373e135172a67e41426af5dc9ef0ce4c5c4f",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FeysythiaMixinPlugin.java": "7f1214be44389de8095ced99be3f2e13c2491b41",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/InventoryBookMixinPlugin.java": "75e02cb0165a3601836855a23723da30728f96bc",
@@ -55034,6 +55038,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritFurnaceMixin.java": "20c0d49536e0dc2c394b8c9f726744c165aa818f",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritReanimatorMixin.java": "729c909896de5b14ca09a834974e1e8b90f352f9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftVengeanceSpiritMixin.java": "64449a4725ae950ad81a740d10f3ef71d9831b6e",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/FastLeafDecayMixin.java": "b6ae903a5ead6abccdb3a5301dc6cfe341421761",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/FeysythiaMixin.java": "b084987de38bc08dac66693e559b522ddc3f0ed1",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookAccess.java": "82ff736e22d42238bd14da48db24e4ca91b17f76",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookDrawMixin.java": "cfde3f4f92c1c4cdba37c2ae97cb8c2a2c1efdb0",
@@ -55059,8 +55064,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "1c733362562a5afcb14340063caa4a5510349000",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java": "92e81444e0d3eb02c4750d6b7aea632a66c1710f"
         },
-        "sha": "45eae13de23c95f63dc103d5a46f9833b4d47e7b",
-        "tree": "adededb667b70fcdfc5b6f76f07a77313a51d4fa",
+        "sha": "50cb038875cc47f696d2d1563952968f0cff9854",
+        "tree": "50549ff1b8743d5fe9df141b010958800ac5eb06",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -55437,6 +55442,17 @@
             "visibility": "public"
           },
           {
+            "blob": "256b958083b3f6b9e97512cef1d6d13187092e4f",
+            "contract": "",
+            "kind": "class",
+            "line": 11,
+            "members": "<init>, enabled, newlyUnsupported",
+            "name": "FastLeafDecay",
+            "package": "io.github.heatwaveqc.tyr.utilities",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/FastLeafDecay.java",
+            "visibility": "public"
+          },
+          {
             "blob": "abd28b2d0cb7241cf82e81be20fdcec78c7a7dc9",
             "contract": "",
             "kind": "class",
@@ -55481,15 +55497,37 @@
             "visibility": "public"
           },
           {
-            "blob": "a83d37eac6a8ca082278bc32c46b4d9549d9e913",
+            "blob": "b2d88a34568e9bef59fc062d35dded7f8ba3c5fc",
             "contract": "",
             "kind": "class",
-            "line": 16,
-            "members": "<init>, addDurability, hasDurability",
+            "line": 22,
+            "members": "<init>, active, registerZoom",
+            "name": "ClientUtilities",
+            "package": "io.github.heatwaveqc.tyr.utilities.client",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/client/ClientUtilities.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "f991d8d927d17cf948500cefb24f7c4d16eb9eb1",
+            "contract": "",
+            "kind": "class",
+            "line": 8,
+            "members": "addDurability, hasDurability",
             "name": "DurabilityTooltip",
             "package": "io.github.heatwaveqc.tyr.utilities.client",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/client/DurabilityTooltip.java",
-            "visibility": "public"
+            "visibility": "package"
+          },
+          {
+            "blob": "6e55a6ee9ae9154e68d324a6d351c97842034332",
+            "contract": "",
+            "kind": "class",
+            "line": 3,
+            "members": "modify, scroll",
+            "name": "Zoom",
+            "package": "io.github.heatwaveqc.tyr.utilities.client",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/client/Zoom.java",
+            "visibility": "package"
           },
           {
             "blob": "1e800cd78abac63c87d32ef0b25668ceecd896e9",
@@ -55577,6 +55615,17 @@
             "name": "ExactProviderMixinPlugin",
             "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/ExactProviderMixinPlugin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "0a04373e135172a67e41426af5dc9ef0ce4c5c4f",
+            "contract": "",
+            "kind": "class",
+            "line": 5,
+            "members": "requirements",
+            "name": "FastLeafDecayMixinPlugin",
+            "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FastLeafDecayMixinPlugin.java",
             "visibility": "public"
           },
           {
@@ -55754,6 +55803,17 @@
             "package": "io.github.heatwaveqc.tyr.utilities.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftVengeanceSpiritMixin.java",
             "visibility": "public"
+          },
+          {
+            "blob": "b6ae903a5ead6abccdb3a5301dc6cfe341421761",
+            "contract": "",
+            "kind": "class",
+            "line": 15,
+            "members": "tyr$decayAfterDistanceUpdate",
+            "name": "FastLeafDecayMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/FastLeafDecayMixin.java",
+            "visibility": "package"
           },
           {
             "blob": "b084987de38bc08dac66693e559b522ddc3f0ed1",
