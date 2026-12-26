@@ -54991,7 +54991,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/NoiseColumnOracle.java": "b68f8a0c351eb2046bdb6632b916f90dd9587ff3",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnConfig.java": "6d4047d7f935f86f8f4583ed0245bf5f4720d953",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnHandler.java": "5da457adbfed5fa177a6a520dcc229021fb45931",
-          "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnMod.java": "36ad9f0dae9a5e8ef049eb8352deb4568f4e6c2c",
+          "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnMod.java": "03563fc70c939f7b5903547150b43c82eab7ceb8",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnPolicy.java": "180dc468135f75c42e3a20d811b1c8fefc271781",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnSearch.java": "ed3459cc54cda2152dab148566b1a01859dd1e40",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/TerrainSurfaceOracle.java": "aa6fe7f0547d01449d6c35138e2a10e50bf12e91",
@@ -55002,9 +55002,12 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CapturingPolicy.java": "c6bc09d98ba69ef3a2e91afe0fd74b608a958493",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmPotionEligibility.java": "d458e4dd5b5d6139f514ab3f283e3c8c0cd92e3e",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmRepairEligibility.java": "adcdecf7121d5031f282aa75e23a17aeb040a6aa",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java": "d64280be4930d588a06ae1453ba72cea4279e4a5",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java": "616fcb310d133f9190fb74af2c552305be41fa0e",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/CultistLootPack.java": "da749a4eb7a7487f5d079d55aba78d895855d430",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/EvilCraftReplicationPolicy.java": "e82dc4fa176ced83daf281169e1f941b057da352",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/FeysythiaPack.java": "abd28b2d0cb7241cf82e81be20fdcec78c7a7dc9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/NeoFlaskDoseGuard.java": "028314eb811e5ba9226304ff5f443769da642404",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/PastelBrushing.java": "34b17598ea75c3db6908f357d31a6d0d52ec4c39",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java": "5370744ffd9bd5ae7e7f916f8ff0050da8834a88",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/GoetySoulAbsorberCapability.java": "1e800cd78abac63c87d32ef0b25668ceecd896e9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/SingleItemInsertion.java": "f08455e89a1f1927a8ce397ae3e3dc2f1fc918b9",
@@ -55012,8 +55015,10 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CaptureMixinPlugin.java": "56fe814b7fabc5d8cc77d27dc60ec26ac90a03aa",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CharmsMixinPlugin.java": "4874b81ad8610603401c1020f3162b39e6697c29",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/ExactProviderMixinPlugin.java": "6e7088fa9441bb3dad3da64c9c343ad299aa277a",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FeysythiaMixinPlugin.java": "7f1214be44389de8095ced99be3f2e13c2491b41",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/InventoryBookMixinPlugin.java": "75e02cb0165a3601836855a23723da30728f96bc",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PastelMixinPlugin.java": "baf066654e4758216af0d53a52437f3984f69e00",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PearlMixinPlugin.java": "8a790edc021ff12a427132a84b0503f269a780dd",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/QshopMixinPlugin.java": "ec93f2da45f132c85b2b98fb43c2e495895e4c89",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/StorageMixinPlugin.java": "dd9a5511356e990f4829940fdc522cce6bb461aa",
@@ -55025,10 +55030,13 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritFurnaceMixin.java": "20c0d49536e0dc2c394b8c9f726744c165aa818f",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftSpiritReanimatorMixin.java": "729c909896de5b14ca09a834974e1e8b90f352f9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftVengeanceSpiritMixin.java": "64449a4725ae950ad81a740d10f3ef71d9831b6e",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/FeysythiaMixin.java": "b084987de38bc08dac66693e559b522ddc3f0ed1",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookAccess.java": "82ff736e22d42238bd14da48db24e4ca91b17f76",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookDrawMixin.java": "cfde3f4f92c1c4cdba37c2ae97cb8c2a2c1efdb0",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/IronsAlchemistFlaskSafetyMixin.java": "938b11a0d018a36980d2833964eb31639af570b4",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/OccultismPartnerFlaskSafetyMixin.java": "9214d91069ca914f2b90e356e67ea130be070ca0",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PastelBrushMixin.java": "762c0fd07b005e45f9db3999127ccd77316f97e8",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PastelLootrBrushMixin.java": "412fc89f7db2520af30a97067fdaf3a044facd96",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageBotaniaBackedInventoryMixin.java": "32d1875d47acc34292367283435f1522c67bc8f3",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageBundleInsertionMixin.java": "2f30f9b913da28f2e3521f481e006454baaccfc4",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageMalumPouchMixin.java": "f64352617c41a52b90412b11c57665dda35b6b5e",
@@ -55047,8 +55055,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "1c733362562a5afcb14340063caa4a5510349000",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java": "92e81444e0d3eb02c4750d6b7aea632a66c1710f"
         },
-        "sha": "84641c1e5a16cbff3022f1d259384e1a1b3f1fc5",
-        "tree": "bd466e1a699fc891264ab1eed2b7b0b618eb7fca",
+        "sha": "3d8b0e14378d697a4e398f78343a4ffccea34794",
+        "tree": "57400e5a508260477baec986d09cc4c38edff5d7",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -55117,7 +55125,7 @@
             "visibility": "public"
           },
           {
-            "blob": "36ad9f0dae9a5e8ef049eb8352deb4568f4e6c2c",
+            "blob": "03563fc70c939f7b5903547150b43c82eab7ceb8",
             "contract": "Safe spawn module; same identity is used for isolated registry tests.",
             "kind": "class",
             "line": 10,
@@ -55381,14 +55389,25 @@
             "visibility": "package"
           },
           {
-            "blob": "d64280be4930d588a06ae1453ba72cea4279e4a5",
-            "contract": "Opt-in compatibility features; keep client and server common config aligned.",
+            "blob": "616fcb310d133f9190fb74af2c552305be41fa0e",
+            "contract": "Compatibility features; keep client and server common config aligned.",
             "kind": "class",
             "line": 4,
-            "members": "<init>, akashicBookIsolation, charmRecipe, charmRepair, disableBackportPearlTickets, evilcraftCapture",
+            "members": "<init>, akashicBookIsolation, charmRecipe, charmRepair, cultistOminousLoot, disableBackportPearlTickets",
             "name": "CompatibilityConfig",
             "package": "io.github.heatwaveqc.tyr.utilities",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "da749a4eb7a7487f5d079d55aba78d895855d430",
+            "contract": "",
+            "kind": "class",
+            "line": 11,
+            "members": "<init>, onAddPackFinders, supports, version",
+            "name": "CultistLootPack",
+            "package": "io.github.heatwaveqc.tyr.utilities",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/CultistLootPack.java",
             "visibility": "public"
           },
           {
@@ -55403,6 +55422,17 @@
             "visibility": "public"
           },
           {
+            "blob": "abd28b2d0cb7241cf82e81be20fdcec78c7a7dc9",
+            "contract": "",
+            "kind": "class",
+            "line": 11,
+            "members": "<init>, matches, onAddPackFinders",
+            "name": "FeysythiaPack",
+            "package": "io.github.heatwaveqc.tyr.utilities",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/FeysythiaPack.java",
+            "visibility": "public"
+          },
+          {
             "blob": "028314eb811e5ba9226304ff5f443769da642404",
             "contract": "Prevents one-bottle consumers from destroying an eight-charge Neo Vitae flask by treating its mirrored POTION_CONTENTS as a disposable potion.",
             "kind": "class",
@@ -55411,6 +55441,17 @@
             "name": "NeoFlaskDoseGuard",
             "package": "io.github.heatwaveqc.tyr.utilities",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/NeoFlaskDoseGuard.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "34b17598ea75c3db6908f357d31a6d0d52ec4c39",
+            "contract": "",
+            "kind": "class",
+            "line": 23,
+            "members": "<init>, eligible, onAddPackFinders, remember, reward, roll",
+            "name": "PastelBrushing",
+            "package": "io.github.heatwaveqc.tyr.utilities",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/PastelBrushing.java",
             "visibility": "public"
           },
           {
@@ -55502,6 +55543,17 @@
             "visibility": "public"
           },
           {
+            "blob": "7f1214be44389de8095ced99be3f2e13c2491b41",
+            "contract": "",
+            "kind": "class",
+            "line": 5,
+            "members": "requirements",
+            "name": "FeysythiaMixinPlugin",
+            "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FeysythiaMixinPlugin.java",
+            "visibility": "public"
+          },
+          {
             "blob": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
             "contract": "",
             "kind": "class",
@@ -55521,6 +55573,17 @@
             "name": "InventoryBookMixinPlugin",
             "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/InventoryBookMixinPlugin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "baf066654e4758216af0d53a52437f3984f69e00",
+            "contract": "",
+            "kind": "class",
+            "line": 5,
+            "members": "requirements",
+            "name": "PastelMixinPlugin",
+            "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PastelMixinPlugin.java",
             "visibility": "public"
           },
           {
@@ -55645,6 +55708,17 @@
             "visibility": "public"
           },
           {
+            "blob": "b084987de38bc08dac66693e559b522ddc3f0ed1",
+            "contract": "",
+            "kind": "class",
+            "line": 11,
+            "members": "tyr$stopAfterFill",
+            "name": "FeysythiaMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/FeysythiaMixin.java",
+            "visibility": "package"
+          },
+          {
             "blob": "82ff736e22d42238bd14da48db24e4ca91b17f76",
             "contract": "Read the current inventory shortcut by identity, including after screen changes.",
             "kind": "interface",
@@ -55687,6 +55761,28 @@
             "package": "io.github.heatwaveqc.tyr.utilities.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/OccultismPartnerFlaskSafetyMixin.java",
             "visibility": "public"
+          },
+          {
+            "blob": "762c0fd07b005e45f9db3999127ccd77316f97e8",
+            "contract": "",
+            "kind": "class",
+            "line": 19,
+            "members": "tyr$finishBrush, tyr$rememberTable",
+            "name": "PastelBrushMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PastelBrushMixin.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "412fc89f7db2520af30a97067fdaf3a044facd96",
+            "contract": "",
+            "kind": "class",
+            "line": 18,
+            "members": "getInfoLootTable, tyr$finishLootrBrush",
+            "name": "PastelLootrBrushMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PastelLootrBrushMixin.java",
+            "visibility": "package"
           },
           {
             "blob": "32d1875d47acc34292367283435f1522c67bc8f3",
