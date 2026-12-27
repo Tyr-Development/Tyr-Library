@@ -33815,7 +33815,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/GoetyDracolichAcquisitionMixin.java": "19c9b9a38b145f4d1a66d01269ef26ef2c0745bd",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/JawrVampireFoodPenaltyMixin.java": "5928fd227edb1e71e6572346d3e566999e30374e",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/MahouCatalystExchangeMixin.java": "527ec800aacf229f2333cc0a6ac63ed46720ae6f",
-          "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/NewbieDragonAcquisitionMixin.java": "3fdb008d768d534740fa9d1c6499a76205476405",
+          "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/NewbieDragonAcquisitionMixin.java": "f2b47195045d903d103d94097dd83500c87bb664",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/NewbieVampireAcquisitionMixin.java": "746c22ad4f3d107cb5fc7c87af65307d35ff9178",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/NewbieWerewolfAcquisitionMixin.java": "95567f801919a5302dd72fdfe5c8b99768592e4f",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mob/MobAllianceEvents.java": "3de42b4b91edc6dc2b8e2cb1c19b0ee5838dca9a",
@@ -33839,7 +33839,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientDiet.java": "a18ec40e62ee52c48b6b0837e7e2c473643dc5ee",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientKeyDefaults.java": "3a5c99631ff41e0d1cb99112267041dd972f2081",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientKeys.java": "d50011d59ba2e92ab45cdd7be4f704954a0205e1",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientPassivePowers.java": "2b8424ba2b17e9dc2623ae7e41e7574ad666f21a",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientPassivePowers.java": "ba84bc552ba21c40e006c092c60d9ce29bc1e89e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientTooltipMilestones.java": "e4db11dfa295f8fb35c650f55e83e8bd5ed742b5",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClientVision.java": "afaded978ca8279a12af942497e9ad0f268da8a4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/client/ClothingColors.java": "24f117ed2202b0e372ae989c0c3a4bf0c54933f7",
@@ -33881,7 +33881,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/ExperienceEconomy.java": "d6dd55d0f87d763794fce6daf72e6ef865d935bd",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/GrowthFactorMath.java": "87f9793ffddcddcea726f022d91d54b2fbf58c5a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/HunterXpMath.java": "3c5c8fc39c9a5579909b0839b10b3dfee2e50614",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/core/IdentityRules.java": "130a5e66be078a8421c03c6a6aa642f597716e4e",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/core/IdentityRules.java": "ea4d85e8ca47f6b6b0baa68c4c2e0776f5a0f706",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/MilestoneFeedback.java": "73e80bbe65bf8b968528567af6a33fd703c8e145",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/MiningPredictionRules.java": "98faeeb0b60044c2566910bf681eb0f82bf5b1bf",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/MutationPowerPolicy.java": "0bbebcbfe21d4b73d693d5be7af7710a5b358bc4",
@@ -33891,7 +33891,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/PassivePowerGrants.java": "8cff3e5003bd51f3e9d90740772a77c63eee6f8a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/PassivePowerLease.java": "8bea8f019e598f4398e1511ee74f5c994f265147",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/PlayerProfile.java": "fbf8e7e53c61a283d496055b95a866188bbc81d3",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/core/ProgressionApi.java": "531237b4671af7a8921b7663356299481e930d74",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/core/ProgressionApi.java": "04cfd016e018bb79225da1815cfdae6a252ccfe8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/ProgressionMath.java": "dea05623d1dade765262da9f750771ab1b90db6c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/RankFeedback.java": "573cdbb4b1a600391d753daf6861c8f828f91d60",
           "src/main/java/io/github/heatwaveqc/tyr/progression/core/Signal.java": "8f27f836a0c65f658e20231ed1f4815e2d336318",
@@ -33962,7 +33962,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/XpSourceRouting.java": "677a2c2409646792af60751c205665c0cce02848",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/CombatStatusSchemas.java": "d14dc309beb291f8fe2c468f18fd382af760f91c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/FormSchemas.java": "9fe987a6d50e76cb86690745569520875b768ec4",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/GrowthEconomySchemas.java": "ca29d7353fe575d97b6e92b9454ba627907a7f2e",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/GrowthEconomySchemas.java": "d7e541c4c68955c59c2029b37512aa5d5bea2c56",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/HarvestSchemas.java": "3992ce29a90bbb6275a851fe0669b38e5aa67e74",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/SpecializedSchemas.java": "ea109d7129d8926fc78e99cedb39d14cbed80b59",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/UtilitySchemas.java": "923f3626363e56cf754863e686bc33db957ca695",
@@ -34283,7 +34283,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/GoetyRitualProof.java": "3d8ff57632df96f897d6e35fee64a825771988d7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/InkPaymentReceipt.java": "ced31d6e5cdbea6c159b2f71c35c7c0647496a8b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/JawrBrazierCatalog.java": "b6a03ac56ff6bb4ecaa3af0647f5a408b8e47021",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/MahouPracticeReceipt.java": "34ef0d5518d848bcc0b085bd1840003603e5a800",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/MahouPracticeReceipt.java": "fb47b251c6e0165b6386ac60ccc6f9200e413a7f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/MalumRitualCatalog.java": "571ad4973425f98976d53d876977a1e267ec646b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/MalumRitualProof.java": "089138dbc06fe0566c4da937bd857cb46731d7d7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/MultiSourcePayment.java": "288d58519246eb12606e46b502686b6c889cb177",
@@ -34304,10 +34304,11 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/BotaniaDirectActions.java": "f2adbddb302ad9bb77c0632b06bd6806b785e05e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/BotaniaTerraMiningScope.java": "c81ee2a6653e21b1c6621066961898cbb6077ed7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/BrewingReceipts.java": "76246894b47a9c2659beaee8428bd0815285f6a5",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/ChantMagic.java": "dfadc45944429c08169970aca856a844967aac11",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/DirectMagicActions.java": "400489d09eb107cf11277c56b7396c18ff750a52",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/E6bSpawnScope.java": "21b0883e79bca6ebdaee88b263a7ec503a28a10d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/EnchantedCurseWitness.java": "6be311a4c5504e8abc70051082c512fecbc37b81",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/EvilCraftPaidBlood.java": "3548f2f58d8fe9a633456641a96de8e132245c8e",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/EvilCraftPaidBlood.java": "050ec06b0716f9e8e75f237f2ecc2fd4b412be5b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/ExtraBotanyArchiveIdentity.java": "839fddd32193fa705eb85cf0b3c57b3323ef23ad",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/ExtraBotanyRelicSkillScope.java": "3806e7c9a0a0c8d882abcf5fa0118f69e369f2b3",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/FeyWitchDirectActions.java": "0ffefe31b8450e20d88dbceef32597b54915de56",
@@ -34323,10 +34324,10 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MagicAffinityReceipts.java": "62159393e285d6f402522c585e3ec48c365e7625",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MagicCostPolicy.java": "26378a300de7f9d987c9ea3dce753b69d9e9c1cf",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouBoundaryDamage.java": "dd3e4599b777bcd775b3315f709a7121477a5950",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouDirectActions.java": "96cabbe3d6a1ab062aa360551628d9631215d70a",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouDirectActions.java": "20a0ee1cd9d1cb078e6dafdc75bc18fd40b4893e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouEnclosureArm.java": "acea1d05b09c7a87f16e442397e27a33e7db5b54",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouFallenDownChannel.java": "03389a4ec8a82f4c8b7609ebf4add8ec58521f10",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouPracticePayments.java": "229ca1bcad36f8fb89e7aaf179101528d07f0d0f",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouPracticePayments.java": "3daab4b36bb83d2662647743c959373be8e22615",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouResourceSkills.java": "652903119507c51107f60a14746d60132d0fe821",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouSpawnObservations.java": "937326d4046323d8055b79c66a40b150ab17c728",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouStaffBeamArm.java": "d70e38f551f4743412879bbfa07ba875bae9daff",
@@ -34339,14 +34340,14 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MxpPortableManaHook.java": "d430a99c67c59c7fb74a6b8e9159b1d8449d0c86",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MxpReflect.java": "bb5e5864c7f1519aad914bd5202a65a5e3ce8eb2",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativeMagicIdentity.java": "67fbcfb00596f53a2190f8046d78a1d41a2f36ce",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativePaidSources.java": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativePaidSources.java": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativeSpellTiming.java": "865dc256b06930e3068582cb06aa19b29f14bd26",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NeoDirectActions.java": "12772d39ca50d3ebb28a508cfb60ad5e160cd233",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NeoWellDamage.java": "2b16d793a5db430444cf6938dc46583791977e84",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/OccultRitualContext.java": "6cfde50ec9b7d0241eb8fcd9809f016b203176a1",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PastelInkPayments.java": "b41bd306f5dbf8123957d579354e4d930ca4a5d2",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PastelInkPayments.java": "c8e58a9b3a01b57e7efb42c587530eaa86893e93",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PrimalDirectCast.java": "e0567df5a114407a581c5e561613dda317714602",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PrimalPaidCast.java": "90605596ff7c38c07fa59bea6f672e85a6784b96",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PrimalPaidCast.java": "56308c0910480245910f7afdb77ad776287d8c8e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PrimalSourceProbe.java": "092b7f343901cb4e52b6561b39896d9c11b47f18",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PsiCastHooks.java": "588ee6d0d1615a5b2594ffa9f74b627155b248c6",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/RitualSettlement.java": "dbce7f8623a1364c0bcf1b1dabd0b854999e3048",
@@ -34457,10 +34458,14 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/DragonSecondaryStatusDamageMixin.java": "7206e41a7f8521a6e37b60a70c33686f06b40588",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonAbsorptionRitualMixin.java": "4ed84beb5a3c4332361799d47977fde1737d14b8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonBrazierRitualMixin.java": "f66fdf2ea42859dc3dd296fc7bfb154a8deb903f",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonChantCheckMixin.java": "98daba00615cbc0e8ea4e8f5e87a24e15292c318",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonChantDelayMixin.java": "57ef8a149e342929c6df09701e292c9700848437",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonChantPaymentMixin.java": "e2bd1d3bcf22ef9a862de382738a14263fefa33b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonCleavingMixin.java": "c7edbd696ddb5f9dadee2d8380fb04a18a9de02a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonContinuousRitualMixin.java": "87062eada617ae9d88dbce4ef29681f76abf4d42",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonDeceitRitualMixin.java": "b7cda35f40d1286ae8503ff2ab23cb5bb279de7c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonGravityMixin.java": "31d63d1fa0fda27e99f875c1135533a865456229",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonHealMixin.java": "7a68c526f75b1c411e1ea1b1f57d1ff552afdf0c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonLocationPurifyMixin.java": "a097949635291e872d2206a7be4c0c32c6e6de05",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonProtectionMixin.java": "172aa89645ca61f234b82dec83e619f06840f31e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonResoluteMixin.java": "c7e39aacb0c4323b96e20416b5881f86bd1718a5",
@@ -34472,8 +34477,11 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonSpecialSpawnMixin.java": "157e54b52f1b85d6c8c8ad083f2fa62a724e1279",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonTimeRitualMixin.java": "5c385a03cc08cb8a781fd00e8ff33163172a8768",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonVillagerPurifyMixin.java": "88b9a567050ad1ba19928f643ef901853ee47874",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EmberCastMixin.java": "519cf84fe0d30e1daf07a6fb6ca1aae2bb59b9df",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EmberCasterOrbMixin.java": "06a0d639a0be2eec7b0523e9adf2bce029092e1e",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EmberCinderUseMixin.java": "e8a8a4751d064117760675fc8d56b647c15c8d1b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EmberCuriosPaymentMixin.java": "d371758b293adbb0c6bb92df3a94ecfa1c28aae5",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EmberPersonalPaymentMixin.java": "3e5d85c38885dfad3c250df120abc56be274aa55",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EmberPersonalPaymentMixin.java": "3c64082ea6b4a2eee0bae76bead5d534ce22fe4f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EnchantedApplyCurseMixin.java": "eece5aa6c906c751c0bc71580728d80f046065e6",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EnchantedBlightEffectMixin.java": "be763d4f925a8f459a343983a72d23dc65d31d2e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EnchantedBroilingEffectMixin.java": "8a4c0ec968851f50a44374f7c993c88dbbcf474b",
@@ -34492,7 +34500,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EnchantedTeleportEffectMixin.java": "0b5ece3943bb6cc96d6876009149e7d0c39a1746",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EnchantedTransposeBlockEffectMixin.java": "1e564412f67bd9e45feaeee53fc8e24d8de1f691",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EvilBloodExtractorMixin.java": "f0f127d42cbb8f03e57a38e6ca5ab0102ebcbeac",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EvilCraftBloodConsumeMixin.java": "0b3468a5f1f2a356092f4ada9ccefdccef933b95",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EvilCraftBloodConsumeMixin.java": "031a9e402b7cd017232f9f43d05b3e615d943492",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EvilCraftFleshPaymentMixin.java": "456dab0cfafe55f27673dee2e90a5a570c1b3ff2",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EvilCraftMacePaymentMixin.java": "36a00f47661dda54544aa8143205bf1cbacf07d1",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/ExtraBotanyArchiveExcaliburObservationMixin.java": "dc2bf73c7d709fa786538b12c96f150cd1db9337",
@@ -34640,11 +34648,12 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouRhoAiasSpawnMixin.java": "47f324a0b1ee6107c806b75a8743a2143dd526eb",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouRipperObservationMixin.java": "50fcd5dd35963d7cce37a37f26ff27cb23fa0f41",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouRuleBreakerObservationMixin.java": "62084ce085625ab72cb82e1a73b32b5925563d5b",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouScrollObservationMixin.java": "5e30da167ceacf7a2eeae14c945c3fb1eb846d34",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouSpatialStaffObservationMixin.java": "82259029b9aff64d58102ce79d98a67545a006ba",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouScrollObservationMixin.java": "e335636a08248f00c2be5ccd9ea1169fe31168db",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouSpatialStaffObservationMixin.java": "57368a352a9053709c02e04f433eb2d08100a52b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouStaffBeamObservationMixin.java": "7637616d0cc12585ecf061ab32db635651362757",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouStaffExplosionObservationMixin.java": "f6a187c0608fb75e6e3f89178d211ab570b55bdc",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouStaffExplosionObservationMixin.java": "03fd2d845d377069661164e7177b1d2b63251e4d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouStaffModesObservationMixin.java": "1a8eb52858a9d16993da9ee2f2ba360d9c10e8d1",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouStaffPriceMixin.java": "80f411c64b5ba59e7e6c3c0b0aab1682c6422a99",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouSummonFamiliarScopeMixin.java": "d4ebe3ec30ca616097a0fa93734de69320eb773e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouSummonFamiliarSpawnMixin.java": "c92e04478519958d88051209ce5301479754537c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouTerminalDamageMixin.java": "6a0c701ff1e5da22ae0b99eb231f748d64c05b92",
@@ -34652,6 +34661,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouWeaponBowObservationMixin.java": "4a2a624c498cc6d101605582cd6ec8fa9b7379b3",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MalumGeasRitualMixin.java": "439bf9648a15c89b20be84edc0904fca2620e37c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MalumSoulHarvestMixin.java": "cc8457d72cadd59e9e198abaa9999c0b04de51a2",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MalumStaffBoltMixin.java": "caacc0cad95965c8362896ad5e3078f722ffda80",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MalumStaffChargeMixin.java": "9e1f9c6053352737509c01bd13713b8d15088cc4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MalumTotemRitualMixin.java": "e9efa4c94aeea9d8516400b4cdf9dbf1ce199f93",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MxpAnsArsCommitMixin.java": "3dca308a3f256d26e87b33323f33baf3317c6ae8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MxpAnsIronEffectMixin.java": "d032e3413764908c5e1d7ec8f2e7f1cd1cea62a3",
@@ -34675,10 +34686,10 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/OccultRitualSummonMixin.java": "ec6e6e690cedb60c33358dab735c60c39b1a767f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PaidMinerMixin.java": "b0d57c8615663a362fabe1e259f82309072a49d7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PaidPendantMixin.java": "16c8f8f29e2d609ff550659b65b82ae8880547bb",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PastelInkPaymentMixin.java": "825052d43ef104e33e54dd99f913de710714c48c",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PastelInkPaymentMixin.java": "cc918f6998855ea632a59d4a3fc37e5df4f3adfb",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PlayerIdeaStorageMixin.java": "801ebe1de1ad75b7469cee7aa37cd83c78e21bd7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalIntrinsicManaMixin.java": "09118b00a99836f2389bbba96746720e76b75d72",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalManaDebitMixin.java": "2ce0dbe448cac24f54ee5769a0ebe407b829d923",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalManaDebitMixin.java": "38932fdc0612f38fed2b943a1228a4278e6a2dd7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalRitualAltarMixin.java": "37954414ee66d02d2f7e0f2e702545c7d992f314",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalRuneLootMixin.java": "6bb4064e3de1042137141875c5e0b70ec652af32",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalScrollObservationMixin.java": "56d23c12392bd0a0da8365e658a6a48c2ad5dc7c",
@@ -34709,6 +34720,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/ScriptorBookTimingMixin.java": "a4de213789bab4fdd7b662c75e9efb8c9a3e555f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/ScriptorCastTimingMixin.java": "707dcb868e79d5eb272e5e2b22f13a3866b02655",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/ScriptorChatTimingMixin.java": "6a4cb3202c16f2ce6afad0ac2d0fc5a0adbc51c5",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/ScriptorLivingEffectMixin.java": "0cd1340c8a94a03551a7b037457ff85d5a1a160f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/SentientArmorMixin.java": "7172df90df000e11c3a7126e59839adb582db0d7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/SentientDamnedMixin.java": "72dc630a436fa1f42c99e0491e96a0f2744b728d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/SentientHarvestMixin.java": "666329df55de8ba3d913763d1e16831fbec9eaaf",
@@ -34727,7 +34739,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/network/DietNetwork.java": "cc6154170961a35f66cc3ef290ce8afc810411ae",
           "src/main/java/io/github/heatwaveqc/tyr/progression/network/FoodPreviewWire.java": "b7a2df128cec92e35252f9edd6517fc83add4c10",
           "src/main/java/io/github/heatwaveqc/tyr/progression/network/MxpGainNetwork.java": "97d85975112032b96e30e6def638fafab2ee0936",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/network/PassivePowerNetwork.java": "870d7c859bd619faaeebcec65660384e9fdd0845",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/network/PassivePowerNetwork.java": "b7b2b52c0cd7666a32adfe289f804b5678a255c1",
           "src/main/java/io/github/heatwaveqc/tyr/progression/network/PathResourceNetwork.java": "0a5656eb729a4932f2bd91cb9848dd8994e5114c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/network/ProgressionMenuNetwork.java": "b86cda2f1953ffceab7356cdea55484e13ca9c5e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/network/RootsResourceNetwork.java": "8a69844a0457dad916292990f791c073fb7451e6",
@@ -34758,10 +34770,11 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/BuiltinCapabilities.java": "de2a466ddc197730c3a14f51299e600d0138227d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/BuiltinModes.java": "8fee7b591a417bfea92d0aa5bfcb85963548c911",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CapabilityTickPipeline.java": "8245561ee1e55a937ae079cd99d1edd42d1edfb5",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CarriedMagic.java": "312d72067aa93c950d46bff6a95e0586fb7483dd",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ChallengeHudRuntime.java": "78f260f1ab2135dc7d20e371090573ef902afd4c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClassAbilities.java": "d6e0b1bf86fafe90fb476a963522cbef4a3fcdda",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClientNightVision.java": "70d9dca677abb901c9d1e2d002b5a40d4c01ce27",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClientPowerSnapshot.java": "29a1f46d5e82646bad23b0f7c26f2bc9bf0f50e2",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClientPowerSnapshot.java": "e5e63c9e1d37dfe629ddd8a568439df6fa467e72",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/ClothingApi.java": "9d6026584e1539363a8ad7a95952bc3fe94f781e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CombatMatch.java": "8e8300b7ff5f87af1bcdc15141938e827c952df2",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CombatRuntime.java": "63960fd1bb26e925e01424469d02203c79aa5f14",
@@ -34824,7 +34837,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/LootBonusMath.java": "a1c48e21f18fe058b7dec4bb2363eaf6f88d84ad",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MagicAffinityRuntime.java": "2c4fab512df9fa2b1dbd479ba3fd730c56ee3ab3",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MagicSkillRuntime.java": "6904b6367ba6bf98e5f9c2f31441f874cc91969a",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MahouFocus.java": "410e62888a9d0d2822b6a22c0b623a18f45f2445",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MahouFocus.java": "eac7cbe2241a32c5e773520e050203d5b8ecac0d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MalumAttunement.java": "2124ffcc46f9e3ac64d607e28911cd071d308e6e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MasteryCompletionRuntime.java": "0c8a118c922ad9a20ca2c2690d53c6ef2effd2d8",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MechanicalCombatRuntime.java": "6f1810acc7751c9d4fe2713c5f822ef55638f8d5",
@@ -34848,7 +34861,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OtherworldHarvest.java": "86abbb4c1d18b3f4e0076d70eea0b97c70966a8a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OwnedMagicDamage.java": "faa530d12fd901076dfabfc647ad12bb4dc6ebcc",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/OwnedWear.java": "50e75ea2a5532704b15177343b5785bb464f6acb",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PassivePowers.java": "380eed962a073b4a5c6eb83242f25ddbae752170",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PassivePowers.java": "9c089a37d9e48d95b8352099cb13372e31016bab",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PeriodicVitals.java": "d0a6ad8ba8a9c4745af3337c39df226011df2c5b",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PermanentBuffs.java": "9d327f4c7ea55a15e3f4e6cfb7ecc4c216a967d0",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/PostDamageRuntime.java": "6b02a9fc7a2395c2bfc4020e54331139d2fe950c",
@@ -34989,15 +35002,15 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/ServantAreaDamage.java": "013f14f19a619452f56fa2e10821880d4c452126",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/VampireEffects.java": "5cf40891eac9e4b28adc1f17476ac30f2fcad823",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/PathPowers.java": "ed1996172ca38f0a5ab477852380956bfa5ee11f",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/AberrationPaths.java": "5a9f48716df825357936850a655283ec37a759d5",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/AberrationPaths.java": "473ba3da4444ee9171d4271c86abc9ec0a7ec4c9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/Anatomy.java": "19bde7b13f264ad8ca33caaa81d5b3dcca0a28f4",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/OrganTrials.java": "7c531a66e57bc291089699e2927315fe6952b369",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/OrganTrials.java": "33fa5a52cef0a34ff3822549045b6dbfe1bc30eb",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/SlimeBody.java": "267ed31aa63d0cafe03362ef7fd0a0359f6ed844",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/SlimeBroods.java": "03c840602a68354c4edb8d157cb422ff68d66ffa",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/SlimeMovement.java": "fc3a67bd45999796048091ed43d13bc467e7e2a7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/SlimePowers.java": "33f4e3facdfcbe620c73635d47f5ca0065887519",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/aberration/SpawnPowers.java": "6e9385258ca89484e13ecc3db7ed07ec4a040563",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/ascension/AscensionPaths.java": "6f7ea9b29462f345105160acef706fb0a04f65d4",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/ascension/AscensionPaths.java": "1f43a6be79a62f314fd438cb180f056fb6735c03",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/ascension/BreathMemory.java": "8594e5dc2871cacf64c2d90e2494f4ad58b8337e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/ascension/DragonProvider.java": "64a399af24c854aa339f24f1f10cdf026644e68e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/ascension/DragonReactions.java": "7bcd2862bb10a389ce14ef9c3c8becdc3c7d528a",
@@ -35027,7 +35040,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/MartialPaths.java": "6808bc368a81c69e33676fb5d67601a6eea8123c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/MartialRules.java": "bed68ae48f61845d2132dfde0879a0d27277eb7a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/Ronin.java": "5936f94eaeabae5303a5704c519aaf8ee92700e0",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/RoninFactions.java": "b76aabe3e0619b6d751662072b71d995ff5939b4",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/RoninFactions.java": "fdc025303cd76ccb9249bf2642cf66d856192d6c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/martial/VowProviders.java": "778dd7fb3a9eaad2e8db614b602385258939c951",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/night/NightCombat.java": "7b2222e017e4e939c074bb66f3b21817649c789d",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/night/NightPaths.java": "d3d19aa31c3feb6b95ec51fe55bd1f3f033d368e",
@@ -35068,8 +35081,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "a3e68ba2fab0a16282c95a2ae49f7b09247658a2",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "dd83dcb61bb594517d89acd04f0ca70b88f9c3e4",
-        "tree": "2299e70b7ce9d0d36d1f6d26a89aa6ca93a260fb",
+        "sha": "2f9b12ec92da263ee7eec0745a14d47f58a93f0e",
+        "tree": "4bd997d0e6239261c8091cb4b7091cf0549aaf83",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -35666,10 +35679,10 @@
             "visibility": "public"
           },
           {
-            "blob": "3fdb008d768d534740fa9d1c6499a76205476405",
+            "blob": "f2b47195045d903d103d94097dd83500c87bb664",
             "contract": "Dragon Survival species entrypoint: enforce shared acquisition policy without blocking cures.",
             "kind": "class",
-            "line": 14,
+            "line": 18,
             "members": "tmm$denyNewbieDragon, tyr$observeDragonChange",
             "name": "NewbieDragonAcquisitionMixin",
             "package": "io.github.heatwaveqc.tmm.transformations.mixin",
@@ -36227,7 +36240,7 @@
             "visibility": "public"
           },
           {
-            "blob": "2b8424ba2b17e9dc2623ae7e41e7574ad666f21a",
+            "blob": "ba84bc552ba21c40e006c092c60d9ce29bc1e89e",
             "contract": "Client-only network entrypoint; all gameplay still authorized by the server.",
             "kind": "class",
             "line": 34,
@@ -36986,7 +36999,7 @@
             "visibility": "public"
           },
           {
-            "blob": "130a5e66be078a8421c03c6a6aa642f597716e4e",
+            "blob": "ea4d85e8ca47f6b6b0baa68c4c2e0776f5a0f706",
             "contract": "Whole-set admission at the pre-payment boundary.",
             "kind": "record",
             "line": 20,
@@ -37151,11 +37164,11 @@
             "visibility": "public"
           },
           {
-            "blob": "531237b4671af7a8921b7663356299481e930d74",
+            "blob": "04cfd016e018bb79225da1815cfdae6a252ccfe8",
             "contract": "Stable entry points for standalone Monk/Hunter initiation, KubeJS bridges and future mods.",
             "kind": "class",
             "line": 49,
-            "members": "<init>, adminResetSourceCooldown, adminSourceCooldown, adminSourceCooldownKeys, anyJoined, awardConfiguredXp",
+            "members": "<init>, adminResetSourceCooldown, adminSourceCooldown, adminSourceCooldownKeys, afterLeave, anyJoined",
             "name": "ProgressionApi",
             "package": "io.github.heatwaveqc.tyr.progression.core",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/core/ProgressionApi.java",
@@ -38636,7 +38649,7 @@
             "visibility": "package"
           },
           {
-            "blob": "ca29d7353fe575d97b6e92b9454ba627907a7f2e",
+            "blob": "d7e541c4c68955c59c2029b37512aa5d5bea2c56",
             "contract": "Schema contracts for existing native services; does not introduce new event handlers.",
             "kind": "class",
             "line": 12,
@@ -43971,11 +43984,11 @@
             "visibility": "public"
           },
           {
-            "blob": "34ef0d5518d848bcc0b085bd1840003603e5a800",
+            "blob": "fb47b251c6e0165b6386ac60ccc6f9200e413a7f",
             "contract": "Actual bounded native practice debit, never a requested or simulated price.",
             "kind": "class",
             "line": 4,
-            "members": "<init>, accepted, add, invalidate, observe",
+            "members": "<init>, accepted, add, basis, invalidate, observe",
             "name": "MahouPracticeReceipt",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.core",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/MahouPracticeReceipt.java",
@@ -44323,6 +44336,28 @@
             "visibility": "public"
           },
           {
+            "blob": "dfadc45944429c08169970aca856a844967aac11",
+            "contract": "Native personal effects only.",
+            "kind": "class",
+            "line": 11,
+            "members": "<init>, cost, delay, heal, personal, playerCarrier",
+            "name": "ChantMagic",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/ChantMagic.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "dfadc45944429c08169970aca856a844967aac11",
+            "contract": "",
+            "kind": "class",
+            "line": 14,
+            "members": "",
+            "name": "ChantMagic.Versions",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/ChantMagic.java",
+            "visibility": "private"
+          },
+          {
             "blob": "400489d09eb107cf11277c56b7396c18ff750a52",
             "contract": "No provider class linkage, native mutations, or dependency on MXP awards.",
             "kind": "class",
@@ -44400,7 +44435,7 @@
             "visibility": "public"
           },
           {
-            "blob": "3548f2f58d8fe9a633456641a96de8e132245c8e",
+            "blob": "050ec06b0716f9e8e75f237f2ecc2fd4b412be5b",
             "contract": "Count only native, actual loss of carried canonical blood in known personal item actions.",
             "kind": "class",
             "line": 19,
@@ -44411,7 +44446,7 @@
             "visibility": "public"
           },
           {
-            "blob": "3548f2f58d8fe9a633456641a96de8e132245c8e",
+            "blob": "050ec06b0716f9e8e75f237f2ecc2fd4b412be5b",
             "contract": "",
             "kind": "class",
             "line": 24,
@@ -44719,21 +44754,21 @@
             "visibility": "private"
           },
           {
-            "blob": "96cabbe3d6a1ab062aa360551628d9631215d70a",
+            "blob": "20a0ee1cd9d1cb078e6dafdc75bc18fd40b4893e",
             "contract": "Observe only exact completed native seams.",
             "kind": "class",
             "line": 17,
-            "members": "<init>, boundaryCompleted, boundaryStart, completed, eligible, emit",
+            "members": "<init>, boundaryCompleted, boundaryStart, codeItem, completed, eligible",
             "name": "MahouDirectActions",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouDirectActions.java",
             "visibility": "public"
           },
           {
-            "blob": "96cabbe3d6a1ab062aa360551628d9631215d70a",
+            "blob": "20a0ee1cd9d1cb078e6dafdc75bc18fd40b4893e",
             "contract": "",
             "kind": "record",
-            "line": 70,
+            "line": 79,
             "members": "",
             "name": "MahouDirectActions.BoundaryStart",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -44763,21 +44798,32 @@
             "visibility": "public"
           },
           {
-            "blob": "229ca1bcad36f8fb89e7aaf179101528d07f0d0f",
+            "blob": "3daab4b36bb83d2662647743c959373be8e22615",
             "contract": "Actual personal/gem/circuit expenditure inside the pinned player payment methods.",
             "kind": "class",
-            "line": 15,
-            "members": "<init>, amount, batteries, circuit, gems, practice",
+            "line": 16,
+            "members": "<init>, amount, batteries, cast, circuit, gems",
             "name": "MahouPracticePayments",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouPracticePayments.java",
             "visibility": "public"
           },
           {
-            "blob": "229ca1bcad36f8fb89e7aaf179101528d07f0d0f",
+            "blob": "3daab4b36bb83d2662647743c959373be8e22615",
             "contract": "",
             "kind": "record",
-            "line": 18,
+            "line": 21,
+            "members": "",
+            "name": "MahouPracticePayments.Quote",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/MahouPracticePayments.java",
+            "visibility": "private"
+          },
+          {
+            "blob": "3daab4b36bb83d2662647743c959373be8e22615",
+            "contract": "",
+            "kind": "record",
+            "line": 19,
             "members": "",
             "name": "MahouPracticePayments.Scope",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -44983,7 +45029,7 @@
             "visibility": "public"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "Independent receipt scopes; native operations remain authoritative.",
             "kind": "class",
             "line": 13,
@@ -44994,18 +45040,18 @@
             "visibility": "public"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "",
             "kind": "class",
             "line": 141,
-            "members": "before, personalCaller, price, removed, spend",
+            "members": "before, casting, personalCaller, price, removed, spend",
             "name": "NativePaidSources.Embers",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/NativePaidSources.java",
             "visibility": "public"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "",
             "kind": "class",
             "line": 143,
@@ -45016,10 +45062,10 @@
             "visibility": "private"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "",
             "kind": "class",
-            "line": 183,
+            "line": 196,
             "members": "before, cast, effect, nominalQuote, price, rebate",
             "name": "NativePaidSources.Goety",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -45027,10 +45073,10 @@
             "visibility": "public"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "",
             "kind": "class",
-            "line": 188,
+            "line": 201,
             "members": "<init>",
             "name": "NativePaidSources.Goety.Scope",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -45038,10 +45084,10 @@
             "visibility": "private"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "",
             "kind": "record",
-            "line": 192,
+            "line": 205,
             "members": "",
             "name": "NativePaidSources.Goety.Wallet",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -45049,7 +45095,7 @@
             "visibility": "private"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "",
             "kind": "class",
             "line": 24,
@@ -45060,7 +45106,7 @@
             "visibility": "public"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "",
             "kind": "class",
             "line": 26,
@@ -45071,7 +45117,7 @@
             "visibility": "private"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "",
             "kind": "class",
             "line": 100,
@@ -45082,7 +45128,7 @@
             "visibility": "public"
           },
           {
-            "blob": "cbbf40ea2db3c40c3a8f309df2f8dee78061e4ba",
+            "blob": "fd6169f5456a7ad77b21fa90af1671e628eab3d8",
             "contract": "",
             "kind": "class",
             "line": 102,
@@ -45159,21 +45205,21 @@
             "visibility": "private"
           },
           {
-            "blob": "b41bd306f5dbf8123957d579354e4d930ca4a5d2",
+            "blob": "c8e58a9b3a01b57e7efb42c587530eaa86893e93",
             "contract": "",
             "kind": "class",
-            "line": 15,
-            "members": "<init>, balance, drain, pay, reference",
+            "line": 16,
+            "members": "<init>, balance, casting, drain, pay, reference",
             "name": "PastelInkPayments",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PastelInkPayments.java",
             "visibility": "public"
           },
           {
-            "blob": "b41bd306f5dbf8123957d579354e4d930ca4a5d2",
+            "blob": "c8e58a9b3a01b57e7efb42c587530eaa86893e93",
             "contract": "",
             "kind": "record",
-            "line": 18,
+            "line": 19,
             "members": "",
             "name": "PastelInkPayments.Scope",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
@@ -45192,18 +45238,18 @@
             "visibility": "public"
           },
           {
-            "blob": "90605596ff7c38c07fa59bea6f672e85a6784b96",
+            "blob": "56308c0910480245910f7afdb77ad776287d8c8e",
             "contract": "",
             "kind": "class",
             "line": 11,
-            "members": "<init>, balance, castPackage, consume, debit, use",
+            "members": "<init>, balance, castPackage, consume, debit, quote",
             "name": "PrimalPaidCast",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.hooks",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/hooks/PrimalPaidCast.java",
             "visibility": "public"
           },
           {
-            "blob": "90605596ff7c38c07fa59bea6f672e85a6784b96",
+            "blob": "56308c0910480245910f7afdb77ad776287d8c8e",
             "contract": "",
             "kind": "class",
             "line": 15,
@@ -46479,6 +46525,39 @@
             "visibility": "public"
           },
           {
+            "blob": "98daba00615cbc0e8ea4e8f5e87a24e15292c318",
+            "contract": "",
+            "kind": "class",
+            "line": 11,
+            "members": "tyr$admission",
+            "name": "EidolonChantCheckMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonChantCheckMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "57ef8a149e342929c6df09701e292c9700848437",
+            "contract": "Only the final delay after the last sign.",
+            "kind": "class",
+            "line": 14,
+            "members": "tyr$delay",
+            "name": "EidolonChantDelayMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonChantDelayMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "e2bd1d3bcf22ef9a862de382738a14263fefa33b",
+            "contract": "",
+            "kind": "class",
+            "line": 11,
+            "members": "tyr$debit",
+            "name": "EidolonChantPaymentMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonChantPaymentMixin.java",
+            "visibility": "public"
+          },
+          {
             "blob": "c7edbd696ddb5f9dadee2d8380fb04a18a9de02a",
             "contract": "Only the third item check is CleavingAxeItem.",
             "kind": "class",
@@ -46521,6 +46600,17 @@
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonGravityMixin.java",
             "visibility": "package"
+          },
+          {
+            "blob": "7a68c526f75b1c411e1ea1b1f57d1ff552afdf0c",
+            "contract": "",
+            "kind": "class",
+            "line": 11,
+            "members": "tyr$amount",
+            "name": "EidolonHealMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EidolonHealMixin.java",
+            "visibility": "public"
           },
           {
             "blob": "a097949635291e872d2206a7be4c0c32c6e6de05",
@@ -46644,6 +46734,39 @@
             "visibility": "public"
           },
           {
+            "blob": "519cf84fe0d30e1daf07a6fb6ca1aae2bb59b9df",
+            "contract": "Embers 1.5.9.",
+            "kind": "class",
+            "line": 17,
+            "members": "tyr$admit, tyr$cap, tyr$cooldown, tyr$damage, tyr$divisor",
+            "name": "EmberCastMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EmberCastMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "06a0d639a0be2eec7b0523e9adf2bce029092e1e",
+            "contract": "Server-side Caster Orb use.",
+            "kind": "class",
+            "line": 13,
+            "members": "tyr$admit, tyr$cooldown, tyr$damage",
+            "name": "EmberCasterOrbMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EmberCasterOrbMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "e8a8a4751d064117760675fc8d56b647c15c8d1b",
+            "contract": "Cinder rechecks cooldown during use and renders its own charge fraction.",
+            "kind": "class",
+            "line": 13,
+            "members": "tyr$cap, tyr$cooldown, tyr$divisor",
+            "name": "EmberCinderUseMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EmberCinderUseMixin.java",
+            "visibility": "public"
+          },
+          {
             "blob": "d371758b293adbb0c6bb92df3a94ecfa1c28aae5",
             "contract": "",
             "kind": "class",
@@ -46655,7 +46778,7 @@
             "visibility": "public"
           },
           {
-            "blob": "3e5d85c38885dfad3c250df120abc56be274aa55",
+            "blob": "3c64082ea6b4a2eee0bae76bead5d534ce22fe4f",
             "contract": "",
             "kind": "class",
             "line": 12,
@@ -46864,11 +46987,11 @@
             "visibility": "package"
           },
           {
-            "blob": "0b3468a5f1f2a356092f4ada9ccefdccef933b95",
+            "blob": "031a9e402b7cd017232f9f43d05b3e615d943492",
             "contract": "",
             "kind": "class",
             "line": 14,
-            "members": "tmm$consume",
+            "members": "tmm$consume, tyr$canConsume",
             "name": "EvilCraftBloodConsumeMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/EvilCraftBloodConsumeMixin.java",
@@ -48492,22 +48615,22 @@
             "visibility": "public"
           },
           {
-            "blob": "5e30da167ceacf7a2eeae14c945c3fb1eb846d34",
+            "blob": "e335636a08248f00c2be5ccd9ea1169fe31168db",
             "contract": "Observe the actual spell return, not shouldConsume, initial payment, or the use animation.",
             "kind": "class",
-            "line": 14,
-            "members": "tyr$scrollQuote, tyr$spell",
+            "line": 15,
+            "members": "tyr$scrollPayment, tyr$spell",
             "name": "MahouScrollObservationMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouScrollObservationMixin.java",
             "visibility": "public"
           },
           {
-            "blob": "82259029b9aff64d58102ce79d98a67545a006ba",
+            "blob": "57368a352a9053709c02e04f433eb2d08100a52b",
             "contract": "Count actual displacement, not preparatory circle, mana draw, or ordinary attacks.",
             "kind": "class",
-            "line": 21,
-            "members": "tyr$area, tyr$areaEffect, tyr$changed, tyr$targetEffect",
+            "line": 22,
+            "members": "tyr$area, tyr$areaEffect, tyr$changed, tyr$reserve, tyr$targetEffect",
             "name": "MahouSpatialStaffObservationMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouSpatialStaffObservationMixin.java",
@@ -48525,11 +48648,11 @@
             "visibility": "public"
           },
           {
-            "blob": "f6a187c0608fb75e6e3f89178d211ab570b55bdc",
+            "blob": "03fd2d845d377069661164e7177b1d2b63251e4d",
             "contract": "Actual paid explosion invocation, not the circle construction or beam upkeep.",
             "kind": "class",
-            "line": 18,
-            "members": "tyr$explosion",
+            "line": 19,
+            "members": "tyr$explosion, tyr$explosionPayment",
             "name": "MahouStaffExplosionObservationMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouStaffExplosionObservationMixin.java",
@@ -48544,6 +48667,17 @@
             "name": "MahouStaffModesObservationMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouStaffModesObservationMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "80f411c64b5ba59e7e6c3c0b0aab1682c6422a99",
+            "contract": "Only active uses.",
+            "kind": "class",
+            "line": 12,
+            "members": "tyr$staffPayment",
+            "name": "MahouStaffPriceMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MahouStaffPriceMixin.java",
             "visibility": "public"
           },
           {
@@ -48621,6 +48755,28 @@
             "name": "MalumSoulHarvestMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MalumSoulHarvestMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "caacc0cad95965c8362896ad5e3078f722ffda80",
+            "contract": "",
+            "kind": "class",
+            "line": 11,
+            "members": "tyr$boltDamage",
+            "name": "MalumStaffBoltMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MalumStaffBoltMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "9e1f9c6053352737509c01bd13713b8d15088cc4",
+            "contract": "",
+            "kind": "class",
+            "line": 11,
+            "members": "tyr$staffSeconds",
+            "name": "MalumStaffChargeMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/MalumStaffChargeMixin.java",
             "visibility": "public"
           },
           {
@@ -48877,7 +49033,7 @@
             "visibility": "public"
           },
           {
-            "blob": "825052d43ef104e33e54dd99f913de710714c48c",
+            "blob": "cc918f6998855ea632a59d4a3fc37e5df4f3adfb",
             "contract": "Pastel 1.21.1 source-family player-only Ink API, not the Container/machine overload.",
             "kind": "interface",
             "line": 15,
@@ -48910,11 +49066,11 @@
             "visibility": "public"
           },
           {
-            "blob": "2ce0dbe448cac24f54ee5769a0ebe407b829d923",
+            "blob": "38932fdc0612f38fed2b943a1228a4278e6a2dd7",
             "contract": "",
             "kind": "class",
-            "line": 13,
-            "members": "tmm$debit",
+            "line": 14,
+            "members": "tmm$debit, tyr$sourceQuote",
             "name": "PrimalManaDebitMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalManaDebitMixin.java",
@@ -49251,6 +49407,17 @@
             "visibility": "public"
           },
           {
+            "blob": "0cd1340c8a94a03551a7b037457ff85d5a1a160f",
+            "contract": "Use the original caster argument, never the target or a damage-source fallback.",
+            "kind": "class",
+            "line": 15,
+            "members": "tyr$harm, tyr$heal",
+            "name": "ScriptorLivingEffectMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/ScriptorLivingEffectMixin.java",
+            "visibility": "public"
+          },
+          {
             "blob": "7172df90df000e11c3a7126e59839adb582db0d7",
             "contract": "Limit virtual armor to these native handlers.",
             "kind": "class",
@@ -49581,10 +49748,10 @@
             "visibility": "public"
           },
           {
-            "blob": "870d7c859bd619faaeebcec65660384e9fdd0845",
+            "blob": "b7b2b52c0cd7666a32adfe289f804b5678a255c1",
             "contract": "Client receives scoped powers and previews.",
             "kind": "class",
-            "line": 23,
+            "line": 24,
             "members": "<init>, register, send",
             "name": "PassivePowerNetwork",
             "package": "io.github.heatwaveqc.tyr.progression.network",
@@ -49592,10 +49759,10 @@
             "visibility": "public"
           },
           {
-            "blob": "870d7c859bd619faaeebcec65660384e9fdd0845",
+            "blob": "b7b2b52c0cd7666a32adfe289f804b5678a255c1",
             "contract": "Ordered server selection, center first.",
             "kind": "record",
-            "line": 52,
+            "line": 62,
             "members": "type",
             "name": "PassivePowerNetwork.Palm",
             "package": "io.github.heatwaveqc.tyr.progression.network",
@@ -49603,10 +49770,10 @@
             "visibility": "public"
           },
           {
-            "blob": "870d7c859bd619faaeebcec65660384e9fdd0845",
+            "blob": "b7b2b52c0cd7666a32adfe289f804b5678a255c1",
             "contract": "",
             "kind": "record",
-            "line": 35,
+            "line": 45,
             "members": "type",
             "name": "PassivePowerNetwork.Snapshot",
             "package": "io.github.heatwaveqc.tyr.progression.network",
@@ -49614,10 +49781,10 @@
             "visibility": "public"
           },
           {
-            "blob": "870d7c859bd619faaeebcec65660384e9fdd0845",
+            "blob": "b7b2b52c0cd7666a32adfe289f804b5678a255c1",
             "contract": "",
             "kind": "record",
-            "line": 26,
+            "line": 27,
             "members": "",
             "name": "PassivePowerNetwork.SpellPreview",
             "package": "io.github.heatwaveqc.tyr.progression.network",
@@ -50131,6 +50298,28 @@
             "visibility": "package"
           },
           {
+            "blob": "312d72067aa93c950d46bff6a95e0586fb7483dd",
+            "contract": "Owner-only predictions for paid personal tools.",
+            "kind": "record",
+            "line": 12,
+            "members": "bloodPrice, boltDamage, damage, duration, emberPrice, inkPrice",
+            "name": "CarriedMagic",
+            "package": "io.github.heatwaveqc.tyr.progression.runtime",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CarriedMagic.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "312d72067aa93c950d46bff6a95e0586fb7483dd",
+            "contract": "",
+            "kind": "class",
+            "line": 19,
+            "members": "",
+            "name": "CarriedMagic.Providers",
+            "package": "io.github.heatwaveqc.tyr.progression.runtime",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/CarriedMagic.java",
+            "visibility": "private"
+          },
+          {
             "blob": "78f260f1ab2135dc7d20e371090573ef902afd4c",
             "contract": "Personal read-only challenge projection, refreshed on changes and heartbeat.",
             "kind": "class",
@@ -50164,7 +50353,7 @@
             "visibility": "public"
           },
           {
-            "blob": "29a1f46d5e82646bad23b0f7c26f2bc9bf0f50e2",
+            "blob": "e5e63c9e1d37dfe629ddd8a568439df6fa467e72",
             "contract": "Client-side local-entity mirror with no reference to Minecraft.client classes.",
             "kind": "class",
             "line": 21,
@@ -51187,11 +51376,11 @@
             "visibility": "public"
           },
           {
-            "blob": "410e62888a9d0d2822b6a22c0b623a18f45f2445",
-            "contract": "Only scrolls with the standard release, initial quote and self-contained doSpell.",
+            "blob": "eac7cbe2241a32c5e773520e050203d5b8ecac0d",
+            "contract": "Individual learned scrolls use their standard release.",
             "kind": "record",
-            "line": 14,
-            "members": "accepts, available, id, initiate, item, register",
+            "line": 15,
+            "members": "accepts, available, castCode, id, initiate, item",
             "name": "MahouFocus",
             "package": "io.github.heatwaveqc.tyr.progression.runtime",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/MahouFocus.java",
@@ -51616,7 +51805,7 @@
             "visibility": "public"
           },
           {
-            "blob": "380eed962a073b4a5c6eb83242f25ddbae752170",
+            "blob": "9c089a37d9e48d95b8352099cb13372e31016bab",
             "contract": "Single server-authoritative registry for HUD-invisible Progression abilities.",
             "kind": "class",
             "line": 23,
@@ -54729,7 +54918,7 @@
             "visibility": "public"
           },
           {
-            "blob": "5a9f48716df825357936850a655283ec37a759d5",
+            "blob": "473ba3da4444ee9171d4271c86abc9ec0a7ec4c9",
             "contract": "Server-side rites, shared physiology helpers and verified fragment ownership.",
             "kind": "class",
             "line": 30,
@@ -54751,10 +54940,10 @@
             "visibility": "package"
           },
           {
-            "blob": "7c531a66e57bc291089699e2927315fe6952b369",
+            "blob": "33fa5a52cef0a34ff3822549045b6dbfe1bc30eb",
             "contract": "Authoritative event receipts for the Spawn rite, explorations and sixteen organ trials.",
             "kind": "class",
-            "line": 36,
+            "line": 35,
             "members": "<init>, death, drops, enter, fall, fish",
             "name": "OrganTrials",
             "package": "io.github.heatwaveqc.tyr.progression.runtime.paths.aberration",
@@ -54817,11 +55006,11 @@
             "visibility": "package"
           },
           {
-            "blob": "6f7ea9b29462f345105160acef706fb0a04f65d4",
+            "blob": "1f43a6be79a62f314fd438cb180f056fb6735c03",
             "contract": "One Dragon wallet, one native body.",
             "kind": "class",
             "line": 27,
-            "members": "<init>, addAffinities, commands, data, extend, includeLineage",
+            "members": "<init>, addAffinities, classicFirst, commands, data, extend",
             "name": "AscensionPaths",
             "package": "io.github.heatwaveqc.tyr.progression.runtime.paths.ascension",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/paths/ascension/AscensionPaths.java",
@@ -55345,7 +55534,7 @@
             "visibility": "public"
           },
           {
-            "blob": "b76aabe3e0619b6d751662072b71d995ff5939b4",
+            "blob": "fdc025303cd76ccb9249bf2642cf66d856192d6c",
             "contract": "Server entity tags supply faction evidence.",
             "kind": "class",
             "line": 15,
@@ -57204,11 +57393,14 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/EvilCraftReplicationPolicy.java": "e82dc4fa176ced83daf281169e1f941b057da352",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/FastLeafDecay.java": "256b958083b3f6b9e97512cef1d6d13187092e4f",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/FeysythiaPack.java": "abd28b2d0cb7241cf82e81be20fdcec78c7a7dc9",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/NaturalRegeneration.java": "c84f3552c3c978fcca49fc51f7d563e643422313",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/NeoFlaskDoseGuard.java": "028314eb811e5ba9226304ff5f443769da642404",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/PastelBrushing.java": "34b17598ea75c3db6908f357d31a6d0d52ec4c39",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java": "5370744ffd9bd5ae7e7f916f8ff0050da8834a88",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/client/ClientUtilities.java": "b2d88a34568e9bef59fc062d35dded7f8ba3c5fc",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/client/ClientUtilities.java": "718db25d50de87af301729915c2b53bc72d7a498",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/client/DurabilityTooltip.java": "f991d8d927d17cf948500cefb24f7c4d16eb9eb1",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/client/FoliageTarget.java": "fb493f65fbc78f8b23620a564570f40de52e6bfe",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/client/LightOverlay.java": "86986747506fe9487ce95412b3352e7456eac5ad",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/client/Zoom.java": "6e55a6ee9ae9154e68d324a6d351c97842034332",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/GoetySoulAbsorberCapability.java": "1e800cd78abac63c87d32ef0b25668ceecd896e9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/SingleItemInsertion.java": "f08455e89a1f1927a8ce397ae3e3dc2f1fc918b9",
@@ -57216,11 +57408,12 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/AkashicMixinPlugin.java": "3bfb8d28ca89e5b4f5296edfda5015bfa6e67913",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CaptureMixinPlugin.java": "56fe814b7fabc5d8cc77d27dc60ec26ac90a03aa",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CharmsMixinPlugin.java": "4874b81ad8610603401c1020f3162b39e6697c29",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/DropMergingMixinPlugin.java": "97ba0b4b64d3ff1a1b62ed49fa701a56431d4f95",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/DropMergingMixinPlugin.java": "afe530a84ab325dc481cacb5e3068cfc514c3f99",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/ExactProviderMixinPlugin.java": "6e7088fa9441bb3dad3da64c9c343ad299aa277a",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FastLeafDecayMixinPlugin.java": "0a04373e135172a67e41426af5dc9ef0ce4c5c4f",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FeysythiaMixinPlugin.java": "7f1214be44389de8095ced99be3f2e13c2491b41",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FoliageMixinPlugin.java": "ae38e4ce70ab6b381ce1cd7399bf1e2c4f042b80",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/InventoryBookMixinPlugin.java": "75e02cb0165a3601836855a23723da30728f96bc",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PastelMixinPlugin.java": "baf066654e4758216af0d53a52437f3984f69e00",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PearlMixinPlugin.java": "8a790edc021ff12a427132a84b0503f269a780dd",
@@ -57238,9 +57431,11 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftVengeanceSpiritMixin.java": "64449a4725ae950ad81a740d10f3ef71d9831b6e",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/FastLeafDecayMixin.java": "b6ae903a5ead6abccdb3a5301dc6cfe341421761",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/FeysythiaMixin.java": "b084987de38bc08dac66693e559b522ddc3f0ed1",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/FoliageAttackMixin.java": "6db6cd91a092ebef0c532bcdbd3b9d185520646b",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookAccess.java": "82ff736e22d42238bd14da48db24e4ca91b17f76",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/InventoryBookDrawMixin.java": "cfde3f4f92c1c4cdba37c2ae97cb8c2a2c1efdb0",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/IronsAlchemistFlaskSafetyMixin.java": "938b11a0d018a36980d2833964eb31639af570b4",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/NaturalRegenerationMixin.java": "2185887a1db58c482002644941a0d168fa881db0",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/OccultismPartnerFlaskSafetyMixin.java": "9214d91069ca914f2b90e356e67ea130be070ca0",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PastelBrushMixin.java": "762c0fd07b005e45f9db3999127ccd77316f97e8",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PastelLootrBrushMixin.java": "412fc89f7db2520af30a97067fdaf3a044facd96",
@@ -57263,8 +57458,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "1c733362562a5afcb14340063caa4a5510349000",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java": "92e81444e0d3eb02c4750d6b7aea632a66c1710f"
         },
-        "sha": "0e5e4e8096f96c5686aa69bc0dfe461fbaa359b6",
-        "tree": "dacaf4db73d7d9389ec773d8b21964afe99c1ab4",
+        "sha": "fe44e0ebc053ece37cfd52131ba6ecdf3278fc6b",
+        "tree": "5c454809118aef2a979026032cbd891d90694f22",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -57696,6 +57891,39 @@
             "visibility": "public"
           },
           {
+            "blob": "c84f3552c3c978fcca49fc51f7d563e643422313",
+            "contract": "Bounded natural planting when NeoForge has decided to discard an expired drop.",
+            "kind": "class",
+            "line": 33,
+            "members": "<init>, onExpiry, place, plant, protectedSpawn, sites",
+            "name": "NaturalRegeneration",
+            "package": "io.github.heatwaveqc.tyr.utilities",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/NaturalRegeneration.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "c84f3552c3c978fcca49fc51f7d563e643422313",
+            "contract": "",
+            "kind": "class",
+            "line": 150,
+            "members": "unclaimed",
+            "name": "NaturalRegeneration.Claims",
+            "package": "io.github.heatwaveqc.tyr.utilities",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/NaturalRegeneration.java",
+            "visibility": "private"
+          },
+          {
+            "blob": "c84f3552c3c978fcca49fc51f7d563e643422313",
+            "contract": "",
+            "kind": "record",
+            "line": 71,
+            "members": "",
+            "name": "NaturalRegeneration.Group",
+            "package": "io.github.heatwaveqc.tyr.utilities",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/NaturalRegeneration.java",
+            "visibility": "private"
+          },
+          {
             "blob": "028314eb811e5ba9226304ff5f443769da642404",
             "contract": "Prevents one-bottle consumers from destroying an eight-charge Neo Vitae flask by treating its mirrored POTION_CONTENTS as a disposable potion.",
             "kind": "class",
@@ -57729,11 +57957,11 @@
             "visibility": "public"
           },
           {
-            "blob": "b2d88a34568e9bef59fc062d35dded7f8ba3c5fc",
+            "blob": "718db25d50de87af301729915c2b53bc72d7a498",
             "contract": "",
             "kind": "class",
             "line": 22,
-            "members": "<init>, active, registerZoom",
+            "members": "<init>, active, foliageAttacks, registerZoom",
             "name": "ClientUtilities",
             "package": "io.github.heatwaveqc.tyr.utilities.client",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/client/ClientUtilities.java",
@@ -57749,6 +57977,39 @@
             "package": "io.github.heatwaveqc.tyr.utilities.client",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/client/DurabilityTooltip.java",
             "visibility": "package"
+          },
+          {
+            "blob": "fb493f65fbc78f8b23620a564570f40de52e6bfe",
+            "contract": "Substitute only the attack pick.",
+            "kind": "class",
+            "line": 14,
+            "members": "<init>, clear, pick",
+            "name": "FoliageTarget",
+            "package": "io.github.heatwaveqc.tyr.utilities.client",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/client/FoliageTarget.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "86986747506fe9487ce95412b3352e7456eac5ad",
+            "contract": "Marks unlit zombie ground sites.",
+            "kind": "class",
+            "line": 31,
+            "members": "diagonal, groundLight, register, render, scan",
+            "name": "LightOverlay",
+            "package": "io.github.heatwaveqc.tyr.utilities.client",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/client/LightOverlay.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "86986747506fe9487ce95412b3352e7456eac5ad",
+            "contract": "",
+            "kind": "record",
+            "line": 32,
+            "members": "",
+            "name": "LightOverlay.Mark",
+            "package": "io.github.heatwaveqc.tyr.utilities.client",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/client/LightOverlay.java",
+            "visibility": "private"
           },
           {
             "blob": "6e55a6ee9ae9154e68d324a6d351c97842034332",
@@ -57839,7 +58100,7 @@
             "visibility": "public"
           },
           {
-            "blob": "97ba0b4b64d3ff1a1b62ed49fa701a56431d4f95",
+            "blob": "afe530a84ab325dc481cacb5e3068cfc514c3f99",
             "contract": "",
             "kind": "class",
             "line": 5,
@@ -57891,6 +58152,17 @@
             "name": "FlasksMixinPlugin",
             "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "ae38e4ce70ab6b381ce1cd7399bf1e2c4f042b80",
+            "contract": "The only mixin targets native client code.",
+            "kind": "class",
+            "line": 6,
+            "members": "requirements",
+            "name": "FoliageMixinPlugin",
+            "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FoliageMixinPlugin.java",
             "visibility": "public"
           },
           {
@@ -58081,6 +58353,17 @@
             "visibility": "package"
           },
           {
+            "blob": "6db6cd91a092ebef0c532bcdbd3b9d185520646b",
+            "contract": "Keep the type check and cast on the same pick without changing use, pick-block or the HUD.",
+            "kind": "class",
+            "line": 15,
+            "members": "tyr$attackPick",
+            "name": "FoliageAttackMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/FoliageAttackMixin.java",
+            "visibility": "package"
+          },
+          {
             "blob": "82ff736e22d42238bd14da48db24e4ca91b17f76",
             "contract": "Read the current inventory shortcut by identity, including after screen changes.",
             "kind": "interface",
@@ -58112,6 +58395,17 @@
             "package": "io.github.heatwaveqc.tyr.utilities.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/IronsAlchemistFlaskSafetyMixin.java",
             "visibility": "public"
+          },
+          {
+            "blob": "2185887a1db58c482002644941a0d168fa881db0",
+            "contract": "Observe only the expiration discard after every ItemExpireEvent listener has run.",
+            "kind": "class",
+            "line": 12,
+            "members": "tyr$takeRoot",
+            "name": "NaturalRegenerationMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/NaturalRegenerationMixin.java",
+            "visibility": "package"
           },
           {
             "blob": "9214d91069ca914f2b90e356e67ea130be070ca0",
