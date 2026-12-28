@@ -1336,8 +1336,8 @@
       "repository": "Tyr-Development/Traders-Vengeance",
       "source": {
         "blobs": {
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/PardonScroll.java": "4040ca8253ec9a042ea377f32ac1585c0928bc1d",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/TradersVengeance.java": "56df8984f6de5885c15a8883f320afe3b090ad73",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/PardonScroll.java": "90c08edbb1fc7eddee6559be2901c522bf1a9869",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/TradersVengeance.java": "30bce11777c4127b55327cb81d130ecab3069e01",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/client/GolemClientHooks.java": "871718cce3138598462ce5f4c1592b58a7c9669d",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/client/GolemMinigunAudio.java": "9b429056a2fb47bfaa0ab026145e522bf011de37",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/client/GolemMinigunLayer.java": "ebdd7fa8c03cb059f611668bfe0a74ebd3fcd6c8",
@@ -1348,40 +1348,39 @@
           "src/main/java/io/github/heatwaveqc/traders/vengeance/client/NpcPistolClientHooks.java": "4cb61b99ef29cd0e3b75fe762b2e418818051dad",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/client/NpcPistolLayer.java": "52b48a88dc1f78fa8d257895255adb63b44ed0a2",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/command/VendettaCommands.java": "b43bcf274bad6a11d309cdad092792c285660981",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/MobGoalsAccessor.java": "a81b5d197ec36a03e3ddde95bf8b9d06ec01d613",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/VillagerReputationMixin.java": "747568897bf6640c8a8746d2517d7dde25e3bced",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/WanderingTraderSpawnerMixin.java": "342874511641a1b75084c7266c248e946f0bbbd2",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/network/GolemVisualPayload.java": "4b4a9ac80f211dcee087b363c30730855716eb37",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/network/GolemVisualState.java": "39fa27b298306f2d5fcd89b9b59bbe84170bf7d7",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/ArmedGolemPolicy.java": "14f1beb791319496f94b9426dc2dba9f8af68664",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/GolemMinigunEvents.java": "228abe4de10caef258b05168257eae2eed588da8",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/GolemMinigunGoal.java": "4d3f556ac81d004b408b1be491af2c26fcd588ed",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/GolemMinigunEvents.java": "8d834202eb2b20e82ec10c32785fcd1a9c357343",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/GolemMinigunGoal.java": "e0e39c7645a38447ed66c5e833c132d812693f8d",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/GolemRocket.java": "16d91e64c3c3b5ceb89b70e6b7ad655e30aadec5",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/GolemRocketGeometry.java": "ed12d5a1afe66561bca28c6e94a144dc13b9b14b",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/GolemRocketTargeting.java": "aa09dde07b0b766c2787160db75bb98f1127d80d",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/GolemRocketTypes.java": "e6797442d31e43997f1a363bd176378c35802084",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/HeroPardonEvents.java": "09eaca408d4ec7b8513cfca3314bcb3f5e83b460",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/HeroPardonEvents.java": "e82df5284dc76eb1fbb8b9c2a7ab8994948d33d9",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/MinigunBalance.java": "207b04613fc39a5ece0a187fb8266fe2fba105e5",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/MinigunSpin.java": "80ec61b627b656b746db36a0b1dc639fe4c0d36c",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/NpcPistolGoal.java": "0314b2a8181c8eb77ef4a4d8e8abbfc4ee57b422",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/NpcPistolSounds.java": "99183d8111ac6c43f6bc8444ad2e4f7d67db3415",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/PistolCycle.java": "8c387fdc6286e3e1a09fb179bc8cf575d83631c3",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/TraderSpawnRules.java": "8f60d07d2a3c81b3e92543ab3ac42fe609dc1a47",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VendettaEvents.java": "aa48b84235fe719e8576fe7409f77757ecbfc463",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VendettaEvents.java": "44e479685a3ecf83f5ef73e321e15ae59748d73f",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VengeanceRules.java": "e82551eb2165768cbdb3a957a48c5bc8360ed901",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VillagerSelfDefenseGoal.java": "9e5184968e3f599b52d4ace86f8d443e24fc59a7",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedPlayerTargetGoal.java": "a9a46e984db94add9d038c469bf3b8476e70361f",
-          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "4a02d713ee8746eee6803e0f1739b130c87865ee",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedPlayerTargetGoal.java": "cd757fcee6ed8b44bfe962569e6e78d55035d93b",
+          "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "187c32abf29d6426a85b8b556289b7e2072825ad",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/state/TraderBlacklist.java": "7e8b954975d3249762cc70abd7f89bf28de0b1c6"
         },
-        "sha": "ce84f7ba49ea2b8cb1063e334b9b0dc9bc7df2aa",
-        "tree": "ceea469199ffa4d54d72185936f7d2275ae5f0e1",
+        "sha": "aa1fd45ccb9046606a6a4b48afaaa1d9873d0f07",
+        "tree": "ea43909d120cf033be2180d15f501da9c00bc5e9",
         "types": [
           {
-            "blob": "4040ca8253ec9a042ea377f32ac1585c0928bc1d",
+            "blob": "90c08edbb1fc7eddee6559be2901c522bf1a9869",
             "contract": "",
             "kind": "class",
-            "line": 18,
+            "line": 19,
             "members": "<init>, register, use",
             "name": "PardonScroll",
             "package": "io.github.heatwaveqc.traders.vengeance",
@@ -1389,7 +1388,7 @@
             "visibility": "package"
           },
           {
-            "blob": "56df8984f6de5885c15a8883f320afe3b090ad73",
+            "blob": "30bce11777c4127b55327cb81d130ecab3069e01",
             "contract": "Isolated server-authoritative mod; no changes to packwiz or the active test build.",
             "kind": "class",
             "line": 18,
@@ -1532,17 +1531,6 @@
             "visibility": "public"
           },
           {
-            "blob": "a81b5d197ec36a03e3ddde95bf8b9d06ec01d613",
-            "contract": "",
-            "kind": "interface",
-            "line": 8,
-            "members": "tradersVengeance$goalSelector, tradersVengeance$targetSelector",
-            "name": "MobGoalsAccessor",
-            "package": "io.github.heatwaveqc.traders.vengeance.mixin",
-            "path": "src/main/java/io/github/heatwaveqc/traders/vengeance/mixin/MobGoalsAccessor.java",
-            "visibility": "public"
-          },
-          {
             "blob": "747568897bf6640c8a8746d2517d7dde25e3bced",
             "contract": "Listen to vanilla's existing village reputation updates instead of re-interpreting hits on villagers in a separate damage pipeline.",
             "kind": "class",
@@ -1609,10 +1597,10 @@
             "visibility": "public"
           },
           {
-            "blob": "228abe4de10caef258b05168257eae2eed588da8",
+            "blob": "8d834202eb2b20e82ec10c32785fcd1a9c357343",
             "contract": "Server-authoritative native eligibility and per-entity goal installation.",
             "kind": "class",
-            "line": 17,
+            "line": 15,
             "members": "<init>, armed, attach, describe, installedGoal, onStartTracking",
             "name": "GolemMinigunEvents",
             "package": "io.github.heatwaveqc.traders.vengeance.runtime",
@@ -1620,10 +1608,10 @@
             "visibility": "public"
           },
           {
-            "blob": "4d3f556ac81d004b408b1be491af2c26fcd588ed",
+            "blob": "e0e39c7645a38447ed66c5e833c132d812693f8d",
             "contract": "NPC-only combat adapter.",
             "kind": "class",
-            "line": 24,
+            "line": 22,
             "members": "<init>, allowed, angle, canContinueToUse, canUse, currentDeployment",
             "name": "GolemMinigunGoal",
             "package": "io.github.heatwaveqc.traders.vengeance.runtime",
@@ -1675,10 +1663,10 @@
             "visibility": "public"
           },
           {
-            "blob": "09eaca408d4ec7b8513cfca3314bcb3f5e83b460",
+            "blob": "e82df5284dc76eb1fbb8b9c2a7ab8994948d33d9",
             "contract": "A true village hero is forgiven.",
             "kind": "class",
-            "line": 15,
+            "line": 16,
             "members": "<init>, onHeroAwarded",
             "name": "HeroPardonEvents",
             "package": "io.github.heatwaveqc.traders.vengeance.runtime",
@@ -1763,11 +1751,11 @@
             "visibility": "public"
           },
           {
-            "blob": "aa48b84235fe719e8576fe7409f77757ecbfc463",
+            "blob": "44e479685a3ecf83f5ef73e321e15ae59748d73f",
             "contract": "Player-specific retaliation, including newly spawned or reloaded defenders.",
             "kind": "class",
-            "line": 35,
-            "members": "<init>, accuse, isCaveEncounter, onDeath, onDefenderHurt, onGuardianDamageCheck",
+            "line": 33,
+            "members": "<init>, accuse, isCaveEncounter, onDeathDrops, onDefenderHurt, onGuardianDamageCheck",
             "name": "VendettaEvents",
             "package": "io.github.heatwaveqc.traders.vengeance.runtime",
             "path": "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/VendettaEvents.java",
@@ -1796,21 +1784,21 @@
             "visibility": "public"
           },
           {
-            "blob": "a9a46e984db94add9d038c469bf3b8476e70361f",
+            "blob": "cd757fcee6ed8b44bfe962569e6e78d55035d93b",
             "contract": "Never retain vendetta targeting after the owner pardons a player.",
             "kind": "class",
-            "line": 11,
-            "members": "<init>, canContinueToUse",
+            "line": 13,
+            "members": "<init>, canContinueToUse, isWanted",
             "name": "WantedPlayerTargetGoal",
             "package": "io.github.heatwaveqc.traders.vengeance.runtime",
             "path": "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedPlayerTargetGoal.java",
             "visibility": "public"
           },
           {
-            "blob": "4a02d713ee8746eee6803e0f1739b130c87865ee",
+            "blob": "187c32abf29d6426a85b8b556289b7e2072825ad",
             "contract": "Reuses vanilla ranged combat, but allows only: (1) blacklisted survival-mode players; or (2) the specific mob that injured this villager.",
             "kind": "class",
-            "line": 20,
+            "line": 18,
             "members": "<init>, canContinueToUse, canUse, hasWantedTarget, mayRetaliate",
             "name": "WantedRangedAttackGoal",
             "package": "io.github.heatwaveqc.traders.vengeance.runtime",
@@ -10735,6 +10723,9 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrEmiPlugin.java": "6f4f727050bb248f86895e8b7437b67bd2966418",
           "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrJeiPlugin.java": "b7f54a21504f223b0bd62226b4ef76fbf6e02ebe",
           "src/main/java/io/github/heatwaveqc/tyr/library/client/ViewerContext.java": "dffbac580024b2ed5243dc4e03ba41a312e7ca4a",
+          "src/main/java/io/github/heatwaveqc/tyr/library/combat/DamageAttribution.java": "4f9afdbe0697fa306cbfa043ffbcaca7d047957f",
+          "src/main/java/io/github/heatwaveqc/tyr/library/combat/DrainLifeScope.java": "e5f24e9d00c0ad44709928d6f288d2881d720726",
+          "src/main/java/io/github/heatwaveqc/tyr/library/combat/MahouDrainLife.java": "a01010736dcc4735679b9b95797077d2d4e3f19a",
           "src/main/java/io/github/heatwaveqc/tyr/library/compat/NeoForgeProviderVersions.java": "b5499b89011b2f32f11919dcc2e7e0e0a888df19",
           "src/main/java/io/github/heatwaveqc/tyr/library/compat/OptionalReflection.java": "d0de637174c1b6207d2d7f805b0594fbe06623cb",
           "src/main/java/io/github/heatwaveqc/tyr/library/compat/ProviderVersions.java": "aaa7732d391418288ade46b41c790f9ac2bd0ca8",
@@ -10759,6 +10750,9 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/discovery/MachinePages.java": "3ae6f70b4f85652c394e495d8bec9e0250edc5de",
           "src/main/java/io/github/heatwaveqc/tyr/library/discovery/PublicItems.java": "17b13efc192e3ceb5c4e7b8552c96f54351037cf",
           "src/main/java/io/github/heatwaveqc/tyr/library/discovery/RecipeDiscovery.java": "81b18b596c3b208bbb5dfd58f8396943b8bf2128",
+          "src/main/java/io/github/heatwaveqc/tyr/library/mixin/MahouBoundaryDamageMixin.java": "392dbcf4290cdc76a5f5496da6c791711dcf5929",
+          "src/main/java/io/github/heatwaveqc/tyr/library/mixin/MahouMixinPlugin.java": "5a396539462e56f332f8eb62aa44f93efe4611b6",
+          "src/main/java/io/github/heatwaveqc/tyr/library/mixin/MahouTerminalDamageMixin.java": "cb27051cff833b088b595557f57a065a80f67813",
           "src/main/java/io/github/heatwaveqc/tyr/library/protection/ProtectionGuards.java": "1acd5532736cf727d9f55223dda8bc98052c8806",
           "src/main/java/io/github/heatwaveqc/tyr/library/registry/MembershipEvidence.java": "70baee303e03fa5355526f219028c65fedb4a939",
           "src/main/java/io/github/heatwaveqc/tyr/library/registry/RegistrationCatalog.java": "576b48a377870a86e041e87bc218867623527eca",
@@ -10773,8 +10767,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
         },
-        "sha": "32e3de99f25df86e47b3691405c12531de19a68d",
-        "tree": "0a22a2df61136fbed09bb526a84984a2d8183e60",
+        "sha": "e414ac802efe2bcb5df274e1887e905249088c9d",
+        "tree": "5dad4f97a6892dbf255972c5464d71501052239b",
         "types": [
           {
             "blob": "c659b655b254781bec536749c85573f714e78008",
@@ -10940,6 +10934,61 @@
             "package": "io.github.heatwaveqc.tyr.library.client",
             "path": "src/main/java/io/github/heatwaveqc/tyr/library/client/ViewerContext.java",
             "visibility": "package"
+          },
+          {
+            "blob": "4f9afdbe0697fa306cbfa043ffbcaca7d047957f",
+            "contract": "Evidence for this server damage call only.",
+            "kind": "record",
+            "line": 17,
+            "members": "identify, isArsSummon, resolve",
+            "name": "DamageAttribution",
+            "package": "io.github.heatwaveqc.tyr.library.combat",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/library/combat/DamageAttribution.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "4f9afdbe0697fa306cbfa043ffbcaca7d047957f",
+            "contract": "",
+            "kind": "enum",
+            "line": 18,
+            "members": "",
+            "name": "DamageAttribution.Kind",
+            "package": "io.github.heatwaveqc.tyr.library.combat",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/library/combat/DamageAttribution.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "e5f24e9d00c0ad44709928d6f288d2881d720726",
+            "contract": "Bind one boundary invocation to its terminal hurt.",
+            "kind": "class",
+            "line": 7,
+            "members": "attack, hurt, owner",
+            "name": "DrainLifeScope",
+            "package": "io.github.heatwaveqc.tyr.library.combat",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/library/combat/DrainLifeScope.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "e5f24e9d00c0ad44709928d6f288d2881d720726",
+            "contract": "",
+            "kind": "class",
+            "line": 8,
+            "members": "<init>",
+            "name": "DrainLifeScope.Frame",
+            "package": "io.github.heatwaveqc.tyr.library.combat",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/library/combat/DrainLifeScope.java",
+            "visibility": "private"
+          },
+          {
+            "blob": "a01010736dcc4735679b9b95797077d2d4e3f19a",
+            "contract": "Internal bridge from the two verified Mahou boundary operations to the actual hurt arguments.",
+            "kind": "class",
+            "line": 13,
+            "members": "<init>, attack, hurt, owner",
+            "name": "MahouDrainLife",
+            "package": "io.github.heatwaveqc.tyr.library.combat",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/library/combat/MahouDrainLife.java",
+            "visibility": "public"
           },
           {
             "blob": "b5499b89011b2f32f11919dcc2e7e0e0a888df19",
@@ -11302,6 +11351,39 @@
             "name": "RecipeDiscovery",
             "package": "io.github.heatwaveqc.tyr.library.discovery",
             "path": "src/main/java/io/github/heatwaveqc/tyr/library/discovery/RecipeDiscovery.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "392dbcf4290cdc76a5f5496da6c791711dcf5929",
+            "contract": "Exact Mahou 1.36.31 native call sites, including the scheduled resistant-target fallback.",
+            "kind": "class",
+            "line": 13,
+            "members": "tyrLibrary$fallback, tyrLibrary$primary",
+            "name": "MahouBoundaryDamageMixin",
+            "package": "io.github.heatwaveqc.tyr.library.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/library/mixin/MahouBoundaryDamageMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "5a396539462e56f332f8eb62aa44f93efe4611b6",
+            "contract": "Install the verified pair only when no legacy donor owns these same call sites.",
+            "kind": "class",
+            "line": 12,
+            "members": "acceptTargets, getMixins, getRefMapperConfig, onLoad, postApply, preApply",
+            "name": "MahouMixinPlugin",
+            "package": "io.github.heatwaveqc.tyr.library.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/library/mixin/MahouMixinPlugin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "cb27051cff833b088b595557f57a065a80f67813",
+            "contract": "Resolve the actual hurt argument only under a trusted boundary frame.",
+            "kind": "class",
+            "line": 13,
+            "members": "tyrLibrary$hurt",
+            "name": "MahouTerminalDamageMixin",
+            "package": "io.github.heatwaveqc.tyr.library.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/library/mixin/MahouTerminalDamageMixin.java",
             "visibility": "public"
           },
           {
@@ -57583,7 +57665,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/EvilCraftReplicationPolicy.java": "e82dc4fa176ced83daf281169e1f941b057da352",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/FastLeafDecay.java": "256b958083b3f6b9e97512cef1d6d13187092e4f",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/FeysythiaPack.java": "abd28b2d0cb7241cf82e81be20fdcec78c7a7dc9",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/NaturalRegeneration.java": "c84f3552c3c978fcca49fc51f7d563e643422313",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/NaturalRegeneration.java": "cc3be501c0b4805ff81a39e5d4fd23fc0972f786",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/NeoFlaskDoseGuard.java": "028314eb811e5ba9226304ff5f443769da642404",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/PastelBrushing.java": "34b17598ea75c3db6908f357d31a6d0d52ec4c39",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java": "5370744ffd9bd5ae7e7f916f8ff0050da8834a88",
@@ -57650,8 +57732,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "1c733362562a5afcb14340063caa4a5510349000",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java": "92e81444e0d3eb02c4750d6b7aea632a66c1710f"
         },
-        "sha": "1b8f63c2bcebf6ff1e5bdc34d2b561b8b017dd9d",
-        "tree": "a03895743d5e3291a290b2d763a9b0ce705a5b4c",
+        "sha": "526cd12a9509c62bfb53ef03cb7934b9646043a5",
+        "tree": "fd7f47b29efce4bce9f303a05059ef462ad32ed1",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -58083,7 +58165,7 @@
             "visibility": "public"
           },
           {
-            "blob": "c84f3552c3c978fcca49fc51f7d563e643422313",
+            "blob": "cc3be501c0b4805ff81a39e5d4fd23fc0972f786",
             "contract": "Bounded natural planting when NeoForge has decided to discard an expired drop.",
             "kind": "class",
             "line": 33,
@@ -58094,10 +58176,10 @@
             "visibility": "public"
           },
           {
-            "blob": "c84f3552c3c978fcca49fc51f7d563e643422313",
+            "blob": "cc3be501c0b4805ff81a39e5d4fd23fc0972f786",
             "contract": "",
             "kind": "class",
-            "line": 150,
+            "line": 153,
             "members": "unclaimed",
             "name": "NaturalRegeneration.Claims",
             "package": "io.github.heatwaveqc.tyr.utilities",
@@ -58105,7 +58187,7 @@
             "visibility": "private"
           },
           {
-            "blob": "c84f3552c3c978fcca49fc51f7d563e643422313",
+            "blob": "cc3be501c0b4805ff81a39e5d4fd23fc0972f786",
             "contract": "",
             "kind": "record",
             "line": 71,
