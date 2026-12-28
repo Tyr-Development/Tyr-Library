@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "io.github.heatwaveqc.tyr.library.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "io.github.heatwaveqc.tyr.library.mixin.MahouMixinPlugin",
+  "mixins": ["MahouBoundaryDamageMixin", "MahouTerminalDamageMixin"]
+}
