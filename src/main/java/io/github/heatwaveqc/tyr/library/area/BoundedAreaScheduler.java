@@ -20,19 +20,36 @@ public final class BoundedAreaScheduler {
     /** Intervals round upward to the caller's cadence; long arithmetic prevents overflow. */
     public static boolean due(int tick,int interval,int cadence) {
         if(interval<1||cadence<1)throw new IllegalArgumentException("Invalid cadence");
-        long rounded=((interval+(long)cadence-1)/cadence)*cadence;
-        return tick%rounded==0;
+        return tick % period(interval,cadence) == 0;
     }
-    /** Stable occurrence order, rotated by the cadence clock. All caps are caller policy. */
+    private static long period(int interval,int cadence) {
+        return ((interval+(long)cadence-1)/cadence)*cadence;
+    }
+    /** Stable occurrence order, rotated each time the due operations coincide. */
     public static Settlement periodic(int tick,int cadence,int operationLimit,int targetLimit,List<Operation> operations) {
         if(cadence<1)throw new IllegalArgumentException("Invalid cadence");
         validateLimits(operationLimit,targetLimit);
         if(tick%cadence!=0)return new Settlement(0,0);
         var due=new ArrayList<Operation>();
-        for(var op:operations)if(due(tick,op.interval(),cadence))due.add(op);
+        int round=0;
+        for(var op:operations) {
+            long interval=period(op.interval(),cadence);
+            if(tick%interval!=0)continue;
+            due.add(op);
+            // GCD of elapsed period counts is the shared round, without forming an LCM.
+            round=gcd((int)(tick/interval),round);
+        }
+        if(due.size()<2)return run(due,0,operationLimit,targetLimit);
         due.sort(Comparator.comparing(Operation::occurrence));
-        if(due.isEmpty())return new Settlement(0,0);
-        return run(due,Math.floorMod(tick/cadence,due.size()),operationLimit,targetLimit);
+        return run(due,Math.floorMod(round,due.size()),operationLimit,targetLimit);
+    }
+    private static int gcd(int a,int b) {
+        while(b!=0) {
+            int remainder=a%b;
+            a=b;
+            b=remainder;
+        }
+        return a;
     }
     /** Ordered execution, without a clock or rotation. */
     public static Settlement ordered(List<Operation> operations,int operationLimit,int targetLimit) {
