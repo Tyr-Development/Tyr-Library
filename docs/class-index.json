@@ -6105,7 +6105,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterPolicy.java": "55c1173f8ee18e7e821cac793a33697716904611",
           "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollCatalogue.java": "a417f41f590a5e1e1ff862cc2b505e3c5b1e9ed1",
           "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollInk.java": "6197fc7e44e8fd2926515d563f12c300b12e3d6e",
-          "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollPolicy.java": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollPolicy.java": "514afda2019327bd05bd134b5a6072ccc3fe9e59",
           "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollPurchase.java": "daeabbeaed3a7ce72638a908fc0ea1d3befe81f6",
           "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousSlotAliases.java": "2b9b10e4dc5e4175dcad7e5bcd21394a58266521",
           "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousSlotLayout.java": "e3b1b68db78919d808b6ec3518b1c2b5def22a4f",
@@ -6121,7 +6121,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosTerrifyingPresenceMixin.java": "22ca86ea1345411c9a3063ecb3c93cc163187e0d",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosWarningSoundMixin.java": "8e13bbe54b9f003228a9b6b3eda21aa46c41a866",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/CuriousScrollShopMixin.java": "fca9bacfa58d28b8f3dc9d476644b7d993e4a398",
-          "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/CuriousScrollTradeMixin.java": "b3d6efc63e66b30939142d2c360f0f35aea438f8",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/CuriousScrollTradeMixin.java": "dc990e2cf268bcef3d386e17ab98d858266bf783",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/DenominationAnchorMixin.java": "e3cb33aaba48e0c2d8d03da9d3a6b777b2e0d46a",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/DenominationBodyStoneMixin.java": "5ec8081c0c3bef8eda21f1e9e94f65e58eb8c5d9",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/DenominationBookPacketMixin.java": "2b3d0a513af8b5c53dfe9e96a996caaeb5266452",
@@ -6236,7 +6236,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfProvider.java": "eb4cb775dcd81f6faefac8b22cecf0e30c501846",
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfService.java": "9dd8ecb0e6144ec17d4d6b9e3e79dd53d28b69f7",
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfStats.java": "3e15a2289303f67165816710f0e22ca92d2e2c2c",
-          "src/main/java/io/github/heatwaveqc/tmm/economy/shop/CuriousScrollPricing.java": "84e38c45102607e162bdbb8bc0d713ef5b5a56c3",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/shop/CuriousScrollPricing.java": "470cc1c583c64ae0ba5496957d7fe98cd28c755c",
           "src/main/java/io/github/heatwaveqc/tmm/economy/shop/DiamondShopStock.java": "8c40a2774317abcbc5369537c3a3b27a8d63c343",
           "src/main/java/io/github/heatwaveqc/tmm/economy/shop/DiamondStockPricing.java": "85bf8a6442dbb1d680084e709d06ef461cf35d78",
           "src/main/java/io/github/heatwaveqc/tmm/economy/shop/RecipeStock.java": "122c8fd8a7b44f91a421ad5ead591b980fe0f7b6",
@@ -6265,8 +6265,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationAmount.java": "b0adcff25497b5d3480d0eec47c03739634bb26b",
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationProfiles.java": "d45f72d2bf15ab7638c9393365e5c4d12474f874"
         },
-        "sha": "f7db649fad9bdd5f1957ad084972988794f8d483",
-        "tree": "7597aaf1672c790f071ad215ac507510167e6807",
+        "sha": "cdb2111aff04ff94b5e9e1352b3144a37c5712b9",
+        "tree": "b55aed7634a258a8f0b02a61665b1ec249c2fe5f",
         "types": [
           {
             "blob": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -7490,18 +7490,18 @@
             "visibility": "public"
           },
           {
-            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
+            "blob": "514afda2019327bd05bd134b5a6072ccc3fe9e59",
             "contract": "Explicit, reviewed canonical-slot offer policy; absence is never permission.",
             "kind": "class",
             "line": 10,
-            "members": "<init>, classify, nextPrice, offer, validId",
+            "members": "<init>, classify, debitWouldRound, nextPrice, offer, validId",
             "name": "CuriousScrollPolicy",
             "package": "io.github.heatwaveqc.tmm.economy.foundation",
             "path": "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollPolicy.java",
             "visibility": "public"
           },
           {
-            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
+            "blob": "514afda2019327bd05bd134b5a6072ccc3fe9e59",
             "contract": "",
             "kind": "enum",
             "line": 13,
@@ -7512,7 +7512,7 @@
             "visibility": "public"
           },
           {
-            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
+            "blob": "514afda2019327bd05bd134b5a6072ccc3fe9e59",
             "contract": "",
             "kind": "record",
             "line": 36,
@@ -7523,7 +7523,7 @@
             "visibility": "public"
           },
           {
-            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
+            "blob": "514afda2019327bd05bd134b5a6072ccc3fe9e59",
             "contract": "",
             "kind": "enum",
             "line": 12,
@@ -7534,7 +7534,7 @@
             "visibility": "public"
           },
           {
-            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
+            "blob": "514afda2019327bd05bd134b5a6072ccc3fe9e59",
             "contract": "",
             "kind": "record",
             "line": 28,
@@ -7787,11 +7787,11 @@
             "visibility": "package"
           },
           {
-            "blob": "b3d6efc63e66b30939142d2c360f0f35aea438f8",
+            "blob": "dc990e2cf268bcef3d386e17ab98d858266bf783",
             "contract": "Substitute the player's offer before Q Shop checks limits and settles the trade.",
             "kind": "class",
-            "line": 13,
-            "members": "tyr$personalOffer",
+            "line": 16,
+            "members": "tyr$checkDebit, tyr$personalOffer",
             "name": "CuriousScrollTradeMixin",
             "package": "io.github.heatwaveqc.tmm.economy.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/CuriousScrollTradeMixin.java",
@@ -9272,11 +9272,11 @@
             "visibility": "public"
           },
           {
-            "blob": "84e38c45102607e162bdbb8bc0d713ef5b5a56c3",
+            "blob": "470cc1c583c64ae0ba5496957d7fe98cd28c755c",
             "contract": "Quote a private copy for display and settlement.",
             "kind": "class",
-            "line": 14,
-            "members": "<init>, quote",
+            "line": 15,
+            "members": "<init>, debitWouldRound, personalSlot, quote",
             "name": "CuriousScrollPricing",
             "package": "io.github.heatwaveqc.tmm.economy.shop",
             "path": "src/main/java/io/github/heatwaveqc/tmm/economy/shop/CuriousScrollPricing.java",
@@ -57694,7 +57694,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CapturingPolicy.java": "c6bc09d98ba69ef3a2e91afe0fd74b608a958493",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmPotionEligibility.java": "d458e4dd5b5d6139f514ab3f283e3c8c0cd92e3e",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmRepairEligibility.java": "adcdecf7121d5031f282aa75e23a17aeb040a6aa",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java": "cdc936da7b0ee19c7bb37cca12313b94f26b7b91",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/CompatibilityConfig.java": "e452ee277bd0cbb132d4b80f615a966b3b557b4a",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CropHarvest.java": "fb6d5d5aa5567dec3990c866519769cd049d4aa9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CultistLootPack.java": "da749a4eb7a7487f5d079d55aba78d895855d430",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/DropMerging.java": "059e9dc382f42390dcfa2ed58ce50d94f8e9bf40",
@@ -57725,6 +57725,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/InventoryBookMixinPlugin.java": "75e02cb0165a3601836855a23723da30728f96bc",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PastelMixinPlugin.java": "baf066654e4758216af0d53a52437f3984f69e00",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PearlMixinPlugin.java": "8a790edc021ff12a427132a84b0503f269a780dd",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PsiAssemblerMixinPlugin.java": "0f68869d0ede66ea759f358197029b84f658ae28",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/QshopMixinPlugin.java": "ec93f2da45f132c85b2b98fb43c2e495895e4c89",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/SmartKeepXpMixinPlugin.java": "c887cd13a9bf24d527af1005ec0b35d64a13b6a1",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/SpellbookRecoveryMixinPlugin.java": "236e0eb61972844eab6b5e5cf845b839f4266636",
@@ -57748,6 +57749,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/OccultismPartnerFlaskSafetyMixin.java": "9214d91069ca914f2b90e356e67ea130be070ca0",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PastelBrushMixin.java": "762c0fd07b005e45f9db3999127ccd77316f97e8",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PastelLootrBrushMixin.java": "412fc89f7db2520af30a97067fdaf3a044facd96",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortablePsiAssemblerMixin.java": "b7efeb680c14e602bcd0d3ed8d98b7b05a29497c",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageBotaniaBackedInventoryMixin.java": "32d1875d47acc34292367283435f1522c67bc8f3",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageBundleInsertionMixin.java": "2f30f9b913da28f2e3521f481e006454baaccfc4",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageMalumPouchMixin.java": "f64352617c41a52b90412b11c57665dda35b6b5e",
@@ -57755,6 +57757,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageOccultismSatchelMixin.java": "72d664a268b5e43a51254ed5dfb95de9e77d307e",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageShulkerHopperMixin.java": "d70a76b7113584870e26f02c7d5216ce5312c24b",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageShulkerSlotMixin.java": "9c0035bbd78cec54b3d6a1c66437d944cde4146a",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PsiAssemblerMixin.java": "7db1f7429002b86411943e8f3b17721092f3e177",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PsiAssemblerOutputMixin.java": "6e7c887aea8fb448610e0120b0e6ac70b1ac789d",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/QShopRegistryCodecMixin.java": "42dc2c8818530bf3056d4de56131bf304641e671",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ReliquaryCaptureMixin.java": "01d2d28499789209ca2e3fb16df8a44e74780919",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ReliquaryFragmentEggMixin.java": "db3504b79b643cb3ad4f4da4b78d6decf358c169",
@@ -57768,8 +57772,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "1c733362562a5afcb14340063caa4a5510349000",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.java": "92e81444e0d3eb02c4750d6b7aea632a66c1710f"
         },
-        "sha": "526cd12a9509c62bfb53ef03cb7934b9646043a5",
-        "tree": "fd7f47b29efce4bce9f303a05059ef462ad32ed1",
+        "sha": "037fd03b541ca781de72cbff3b370f57ce31c6eb",
+        "tree": "d9e688900571e9b0d3828e6d4f0ca3dab66f354d",
         "types": [
           {
             "blob": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
@@ -58102,7 +58106,7 @@
             "visibility": "package"
           },
           {
-            "blob": "cdc936da7b0ee19c7bb37cca12313b94f26b7b91",
+            "blob": "e452ee277bd0cbb132d4b80f615a966b3b557b4a",
             "contract": "Compatibility features; keep client and server common config aligned.",
             "kind": "class",
             "line": 4,
@@ -58509,6 +58513,17 @@
             "visibility": "public"
           },
           {
+            "blob": "0f68869d0ede66ea759f358197029b84f658ae28",
+            "contract": "",
+            "kind": "class",
+            "line": 5,
+            "members": "requirements",
+            "name": "PsiAssemblerMixinPlugin",
+            "package": "io.github.heatwaveqc.tyr.utilities.compatgate",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/PsiAssemblerMixinPlugin.java",
+            "visibility": "public"
+          },
+          {
             "blob": "ec93f2da45f132c85b2b98fb43c2e495895e4c89",
             "contract": "",
             "kind": "class",
@@ -58762,6 +58777,17 @@
             "visibility": "package"
           },
           {
+            "blob": "b7efeb680c14e602bcd0d3ed8d98b7b05a29497c",
+            "contract": "",
+            "kind": "class",
+            "line": 13,
+            "members": "tyr$componentSlot",
+            "name": "PortablePsiAssemblerMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortablePsiAssemblerMixin.java",
+            "visibility": "package"
+          },
+          {
             "blob": "32d1875d47acc34292367283435f1522c67bc8f3",
             "contract": "Scoped to Botania's item-backed inventory objects, NOT SimpleContainer.",
             "kind": "class",
@@ -58837,6 +58863,28 @@
             "package": "io.github.heatwaveqc.tyr.utilities.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PortableStorageShulkerSlotMixin.java",
             "visibility": "public"
+          },
+          {
+            "blob": "7db1f7429002b86411943e8f3b17721092f3e177",
+            "contract": "",
+            "kind": "class",
+            "line": 13,
+            "members": "tyr$componentSlot",
+            "name": "PsiAssemblerMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PsiAssemblerMixin.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "6e7c887aea8fb448610e0120b0e6ac70b1ac789d",
+            "contract": "",
+            "kind": "class",
+            "line": 10,
+            "members": "tyr$missingOrInvalidComponents",
+            "name": "PsiAssemblerOutputMixin",
+            "package": "io.github.heatwaveqc.tyr.utilities.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/PsiAssemblerOutputMixin.java",
+            "visibility": "package"
           },
           {
             "blob": "42dc2c8818530bf3056d4de56131bf304641e671",
