@@ -6090,7 +6090,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/client/PortableAnvilSetupScreen.java": "61ec946c987a436e34adbbaab7d76774aabf5974",
           "src/main/java/io/github/heatwaveqc/tmm/economy/client/PortableApothicScreen.java": "b7f9833f1d2400e26bc7785864ca0701fb5ff991",
           "src/main/java/io/github/heatwaveqc/tmm/economy/client/VirtualShelfScreen.java": "68c5ca318ea6a7de533162387d16a901c6af07bf",
-          "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyMixinRequirements.java": "b5f67c503eb661ace87ac3647fe1329173d6aaff",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyMixinRequirements.java": "72f7b126cc242b947016bab338af12b43939a21c",
           "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyProviderPolicy.java": "7979e8fa384cbda3536629d13c9a2c3abe6708a5",
           "src/main/java/io/github/heatwaveqc/tmm/economy/compat/GoetySoulAbsorberCapability.java": "63bd15e4fba17d600ea66c3a32fa2a817582570a",
           "src/main/java/io/github/heatwaveqc/tmm/economy/compat/SingleItemInsertion.java": "ee2ee253ffa04ef99fea44e8b2e4cdbd32bf2894",
@@ -6103,9 +6103,9 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/BornInChaosTierBridge.java": "073bc3f25dc49141e7b912c471e29ad1811add72",
           "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterEvents.java": "ee749209f61c8b0ba64f2de363c383ff1cddb23a",
           "src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterPolicy.java": "55c1173f8ee18e7e821cac793a33697716904611",
-          "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollCatalogue.java": "4b72fc2497acf76aaf5233bd5657773d7ca16d20",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollCatalogue.java": "a417f41f590a5e1e1ff862cc2b505e3c5b1e9ed1",
           "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollInk.java": "6197fc7e44e8fd2926515d563f12c300b12e3d6e",
-          "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollPolicy.java": "4568d20a7364730fef37ed6ca2eb5ed18fbcf536",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollPolicy.java": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
           "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollPurchase.java": "daeabbeaed3a7ce72638a908fc0ea1d3befe81f6",
           "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousSlotAliases.java": "2b9b10e4dc5e4175dcad7e5bcd21394a58266521",
           "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousSlotLayout.java": "e3b1b68db78919d808b6ec3518b1c2b5def22a4f",
@@ -6120,6 +6120,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerTickMixin.java": "5bbfc6759e996c8b70fd273bde0193097045919b",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosTerrifyingPresenceMixin.java": "22ca86ea1345411c9a3063ecb3c93cc163187e0d",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosWarningSoundMixin.java": "8e13bbe54b9f003228a9b6b3eda21aa46c41a866",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/CuriousScrollShopMixin.java": "fca9bacfa58d28b8f3dc9d476644b7d993e4a398",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/CuriousScrollTradeMixin.java": "b3d6efc63e66b30939142d2c360f0f35aea438f8",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/DenominationAnchorMixin.java": "e3cb33aaba48e0c2d8d03da9d3a6b777b2e0d46a",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/DenominationBodyStoneMixin.java": "5ec8081c0c3bef8eda21f1e9e94f65e58eb8c5d9",
           "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/DenominationBookPacketMixin.java": "2b3d0a513af8b5c53dfe9e96a996caaeb5266452",
@@ -6206,7 +6208,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/PersonalEnchantFilterAbilityGate.java": "c6bc5e16d3fd6cb5a149209f09102e0b25e88561",
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/PersonalEnchantFilterService.java": "f7f75c75676b4d823516a578ad92a43736c22bcb",
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/curios/CuriousPlayerLayout.java": "3aa785c40cdbad32abe69ecd2f5c251b2f7178d4",
-          "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/curios/CuriousScrollItem.java": "2c1ce11e1aaf63c769f8a685eb6fc51dec8e1046",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/curios/CuriousScrollItem.java": "bf83dd2fae42e4c6f04a5242739133b7e41d996b",
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/curios/CuriousScrollRegistration.java": "10844ab180df38f87e56b75d7d6d3b2cc13f34c9",
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/curios/PurchasedCurioCapacity.java": "fa80d4306f463d89a2c221574a08518fc461aaa6",
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/curios/mixin/CataclysmCuriousAliasMixin.java": "42023e9ab3778cabe83a8c2376c925474ba405df",
@@ -6234,6 +6236,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfProvider.java": "eb4cb775dcd81f6faefac8b22cecf0e30c501846",
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfService.java": "9dd8ecb0e6144ec17d4d6b9e3e79dd53d28b69f7",
           "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfStats.java": "3e15a2289303f67165816710f0e22ca92d2e2c2c",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/shop/CuriousScrollPricing.java": "84e38c45102607e162bdbb8bc0d713ef5b5a56c3",
           "src/main/java/io/github/heatwaveqc/tmm/economy/shop/DiamondShopStock.java": "8c40a2774317abcbc5369537c3a3b27a8d63c343",
           "src/main/java/io/github/heatwaveqc/tmm/economy/shop/DiamondStockPricing.java": "85bf8a6442dbb1d680084e709d06ef461cf35d78",
           "src/main/java/io/github/heatwaveqc/tmm/economy/shop/RecipeStock.java": "122c8fd8a7b44f91a421ad5ead591b980fe0f7b6",
@@ -6262,8 +6265,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationAmount.java": "b0adcff25497b5d3480d0eec47c03739634bb26b",
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationProfiles.java": "d45f72d2bf15ab7638c9393365e5c4d12474f874"
         },
-        "sha": "731247f5e48684e01db45c11fc61194be81df90e",
-        "tree": "899631cf0ec2bae320683fd17b54c3264dd4452e",
+        "sha": "f7db649fad9bdd5f1957ad084972988794f8d483",
+        "tree": "7597aaf1672c790f071ad215ac507510167e6807",
         "types": [
           {
             "blob": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -7223,7 +7226,7 @@
             "visibility": "public"
           },
           {
-            "blob": "b5f67c503eb661ace87ac3647fe1329173d6aaff",
+            "blob": "72f7b126cc242b947016bab338af12b43939a21c",
             "contract": "Early metadata-only activation.",
             "kind": "class",
             "line": 15,
@@ -7432,18 +7435,18 @@
             "visibility": "public"
           },
           {
-            "blob": "4b72fc2497acf76aaf5233bd5657773d7ca16d20",
+            "blob": "a417f41f590a5e1e1ff862cc2b505e3c5b1e9ed1",
             "contract": "Explicit reviewed offers.",
             "kind": "class",
             "line": 17,
-            "members": "<init>, entries, read, reader, rules, shopTab",
+            "members": "<init>, entries, offerId, read, reader, rules",
             "name": "CuriousScrollCatalogue",
             "package": "io.github.heatwaveqc.tmm.economy.foundation",
             "path": "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollCatalogue.java",
             "visibility": "public"
           },
           {
-            "blob": "4b72fc2497acf76aaf5233bd5657773d7ca16d20",
+            "blob": "a417f41f590a5e1e1ff862cc2b505e3c5b1e9ed1",
             "contract": "",
             "kind": "class",
             "line": 46,
@@ -7454,7 +7457,7 @@
             "visibility": "private"
           },
           {
-            "blob": "4b72fc2497acf76aaf5233bd5657773d7ca16d20",
+            "blob": "a417f41f590a5e1e1ff862cc2b505e3c5b1e9ed1",
             "contract": "",
             "kind": "record",
             "line": 23,
@@ -7465,7 +7468,7 @@
             "visibility": "public"
           },
           {
-            "blob": "4b72fc2497acf76aaf5233bd5657773d7ca16d20",
+            "blob": "a417f41f590a5e1e1ff862cc2b505e3c5b1e9ed1",
             "contract": "",
             "kind": "record",
             "line": 19,
@@ -7487,21 +7490,21 @@
             "visibility": "public"
           },
           {
-            "blob": "4568d20a7364730fef37ed6ca2eb5ed18fbcf536",
+            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
             "contract": "Explicit, reviewed canonical-slot offer policy; absence is never permission.",
             "kind": "class",
-            "line": 9,
-            "members": "<init>, classify, offer, validId",
+            "line": 10,
+            "members": "<init>, classify, nextPrice, offer, validId",
             "name": "CuriousScrollPolicy",
             "package": "io.github.heatwaveqc.tmm.economy.foundation",
             "path": "src/main/java/io/github/heatwaveqc/tmm/economy/foundation/CuriousScrollPolicy.java",
             "visibility": "public"
           },
           {
-            "blob": "4568d20a7364730fef37ed6ca2eb5ed18fbcf536",
+            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
             "contract": "",
             "kind": "enum",
-            "line": 12,
+            "line": 13,
             "members": "",
             "name": "CuriousScrollPolicy.Eligibility",
             "package": "io.github.heatwaveqc.tmm.economy.foundation",
@@ -7509,10 +7512,10 @@
             "visibility": "public"
           },
           {
-            "blob": "4568d20a7364730fef37ed6ca2eb5ed18fbcf536",
+            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
             "contract": "",
             "kind": "record",
-            "line": 35,
+            "line": 36,
             "members": "<init>",
             "name": "CuriousScrollPolicy.Offer",
             "package": "io.github.heatwaveqc.tmm.economy.foundation",
@@ -7520,10 +7523,10 @@
             "visibility": "public"
           },
           {
-            "blob": "4568d20a7364730fef37ed6ca2eb5ed18fbcf536",
+            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
             "contract": "",
             "kind": "enum",
-            "line": 11,
+            "line": 12,
             "members": "",
             "name": "CuriousScrollPolicy.Provider",
             "package": "io.github.heatwaveqc.tmm.economy.foundation",
@@ -7531,10 +7534,10 @@
             "visibility": "public"
           },
           {
-            "blob": "4568d20a7364730fef37ed6ca2eb5ed18fbcf536",
+            "blob": "50b2d6bc8bfa6c3669c7875a6fefe80196b3001d",
             "contract": "",
             "kind": "record",
-            "line": 27,
+            "line": 28,
             "members": "<init>",
             "name": "CuriousScrollPolicy.Rule",
             "package": "io.github.heatwaveqc.tmm.economy.foundation",
@@ -7771,6 +7774,28 @@
             "package": "io.github.heatwaveqc.tmm.economy.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosWarningSoundMixin.java",
             "visibility": "public"
+          },
+          {
+            "blob": "fca9bacfa58d28b8f3dc9d476644b7d993e4a398",
+            "contract": "Substitute the player's offer before Q Shop checks limits and builds the screen.",
+            "kind": "class",
+            "line": 13,
+            "members": "tyr$personalOffer",
+            "name": "CuriousScrollShopMixin",
+            "package": "io.github.heatwaveqc.tmm.economy.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/CuriousScrollShopMixin.java",
+            "visibility": "package"
+          },
+          {
+            "blob": "b3d6efc63e66b30939142d2c360f0f35aea438f8",
+            "contract": "Substitute the player's offer before Q Shop checks limits and settles the trade.",
+            "kind": "class",
+            "line": 13,
+            "members": "tyr$personalOffer",
+            "name": "CuriousScrollTradeMixin",
+            "package": "io.github.heatwaveqc.tmm.economy.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tmm/economy/mixin/CuriousScrollTradeMixin.java",
+            "visibility": "package"
           },
           {
             "blob": "e3cb33aaba48e0c2d8d03da9d3a6b777b2e0d46a",
@@ -8796,11 +8821,11 @@
             "visibility": "private"
           },
           {
-            "blob": "2c1ce11e1aaf63c769f8a685eb6fc51dec8e1046",
+            "blob": "bf83dd2fae42e4c6f04a5242739133b7e41d996b",
             "contract": "Registered variants bind a canonical slot and current server policy.",
             "kind": "class",
             "line": 19,
-            "members": "<init>, use",
+            "members": "<init>, canonicalSlot, use",
             "name": "CuriousScrollItem",
             "package": "io.github.heatwaveqc.tmm.economy.runtime.curios",
             "path": "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/curios/CuriousScrollItem.java",
@@ -9244,6 +9269,17 @@
             "name": "VirtualShelfStats.Position",
             "package": "io.github.heatwaveqc.tmm.economy.runtime.enchanting",
             "path": "src/main/java/io/github/heatwaveqc/tmm/economy/runtime/enchanting/VirtualShelfStats.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "84e38c45102607e162bdbb8bc0d713ef5b5a56c3",
+            "contract": "Quote a private copy for display and settlement.",
+            "kind": "class",
+            "line": 14,
+            "members": "<init>, quote",
+            "name": "CuriousScrollPricing",
+            "package": "io.github.heatwaveqc.tmm.economy.shop",
+            "path": "src/main/java/io/github/heatwaveqc/tmm/economy/shop/CuriousScrollPricing.java",
             "visibility": "public"
           },
           {
@@ -10717,7 +10753,7 @@
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tyr/library/TyrLibrary.java": "c659b655b254781bec536749c85573f714e78008",
-          "src/main/java/io/github/heatwaveqc/tyr/library/area/BoundedAreaScheduler.java": "1d8dd777a128a79a30996d800ceddf4f46687987",
+          "src/main/java/io/github/heatwaveqc/tyr/library/area/BoundedAreaScheduler.java": "fde8233e8dbadc497e0e19b12fd9177f0c9ddaf8",
           "src/main/java/io/github/heatwaveqc/tyr/library/attribute/OwnedAttributeModifiers.java": "dfa1ed9b47437ae9425c674531093c621704aaec",
           "src/main/java/io/github/heatwaveqc/tyr/library/client/MachineLayout.java": "9f7d100a80b827eec82807537ccc2f94510a9809",
           "src/main/java/io/github/heatwaveqc/tyr/library/client/TyrEmiPlugin.java": "6f4f727050bb248f86895e8b7437b67bd2966418",
@@ -10767,8 +10803,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
         },
-        "sha": "e414ac802efe2bcb5df274e1887e905249088c9d",
-        "tree": "5dad4f97a6892dbf255972c5464d71501052239b",
+        "sha": "e6f2dbc636debf743188d5ea73f777e046f3e484",
+        "tree": "bae97f3e67b5497c6b98c51fca79b5989113e2a4",
         "types": [
           {
             "blob": "c659b655b254781bec536749c85573f714e78008",
@@ -10782,18 +10818,18 @@
             "visibility": "public"
           },
           {
-            "blob": "1d8dd777a128a79a30996d800ceddf4f46687987",
+            "blob": "fde8233e8dbadc497e0e19b12fd9177f0c9ddaf8",
             "contract": "Synchronous bounded execution.",
             "kind": "class",
             "line": 10,
-            "members": "<init>, due, ordered, periodic, run, validateLimits",
+            "members": "<init>, due, gcd, ordered, period, periodic",
             "name": "BoundedAreaScheduler",
             "package": "io.github.heatwaveqc.tyr.library.area",
             "path": "src/main/java/io/github/heatwaveqc/tyr/library/area/BoundedAreaScheduler.java",
             "visibility": "public"
           },
           {
-            "blob": "1d8dd777a128a79a30996d800ceddf4f46687987",
+            "blob": "fde8233e8dbadc497e0e19b12fd9177f0c9ddaf8",
             "contract": "",
             "kind": "record",
             "line": 12,
@@ -10804,7 +10840,7 @@
             "visibility": "public"
           },
           {
-            "blob": "1d8dd777a128a79a30996d800ceddf4f46687987",
+            "blob": "fde8233e8dbadc497e0e19b12fd9177f0c9ddaf8",
             "contract": "",
             "kind": "record",
             "line": 19,
