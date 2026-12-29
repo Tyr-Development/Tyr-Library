@@ -19,6 +19,22 @@ class BoundedAreaSchedulerTest {
         assertTrue(BoundedAreaScheduler.due(0,Integer.MAX_VALUE,5));
         assertFalse(BoundedAreaScheduler.due(Integer.MAX_VALUE,Integer.MAX_VALUE,5));
     }
+    @Test void slowerEffectsShareTheTargetBudgetOnSuccessiveDueTicks(){
+        var seen=new ArrayList<String>();
+        var ops=List.of(op("a",16,32,seen),op("b",20,32,seen));
+        for(int tick=5;tick<=40;tick+=5)BoundedAreaScheduler.periodic(tick,5,4,32,ops);
+        assertEquals(2,seen.size());
+        assertTrue(seen.containsAll(List.of("a:32","b:32")));
+    }
+
+    @Test void mixedPeriodsShareTheFirstQueryWhenTheOperationBudgetBinds(){
+        var seen=new ArrayList<String>();
+        var ops=List.of(op("a",20,1,seen),op("b",30,1,seen),op("c",5,1,seen),op("d",20,1,seen));
+        for(int tick=60;tick<=240;tick+=60)BoundedAreaScheduler.periodic(tick,5,1,32,ops);
+        assertEquals(4,seen.size());
+        assertTrue(seen.containsAll(List.of("a:1","b:1","c:1","d:1")));
+    }
+
     private static BoundedAreaScheduler.Operation op(String id,int interval,int cap,List<String> seen){
         return new BoundedAreaScheduler.Operation(id,interval,cap,n->{seen.add(id+":"+n);return n;});
     }
