@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 — Player damage attribution
+
+- Add `DamageAttribution.resolve` for server-side combat events. It distinguishes native players, projectiles, supported Ars summons, verified Mahou Drain Life casters, fake players and unknown sources. Consumers decide whether a hit qualifies for credit.
+- Yield both optional Mahou hooks while either legacy Progression hook is present. See [the migration and gameplay checks](docs/damage-attribution.md) before removing the donor pair. This release alone does not migrate consumers.
+- Rotate the area scheduler's starting slot when periodic effects coincide, so slower effects get a turn under a shared budget (#55).
+- Retain the MIT notices for the Progression donor. No new provider binaries or assets are bundled.
+
 ## 0.3.0 — Machine recipe discovery
 
 - Add server-selected item and fluid displays for machine processes. JEI and EMI now show the workstation, retained catalysts, consumed inputs, output alternatives and per-slot notes.
