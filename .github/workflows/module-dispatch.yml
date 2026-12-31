@@ -15,6 +15,6 @@ jobs:
     with:
       console_issue: '10'
       dev_repository_id: '1479768009'
-      dev_rights_base: undefined
+      dev_rights_base: 52fdc3bce9d9203885d772cfc6ed9c967291cfec
       dev_version_scheme: library-plain-prerelease
       ci_pin: d2c0c3bf339dc53b7a30ef6e0a99a45ca74f795c

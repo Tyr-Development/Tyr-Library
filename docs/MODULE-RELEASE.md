@@ -16,7 +16,7 @@ Follow the exact downstream `Tyr release stage <SHA> <comment-ID>` run through c
 
 ## One authorization for a Library development prerelease
 
-The reviewed #63 paired callers explicitly opt into `library-plain-prerelease`, exact `Tyr-Development/Tyr-Library` repository ID 1479768009 and [reviewed v0.4.0 baseline](https://github.com/Tyr-Development/Tyr-Library/issues/53#issuecomment-8232439909) `undefined` under standing [rights clearance #11](https://github.com/Tyr-Development/Tyr-Library/issues/11). Actual version remains the committed plain SemVer in `build.gradle`, not a `-dev` suffix. After explicit owner approval of an exact development release, rights-delta review and successful exact latest main CI, use the same one-use 30-minute grant as #63:
+The reviewed #63 paired callers explicitly opt into `library-plain-prerelease`, exact `Tyr-Development/Tyr-Library` repository ID 1479768009 and [reviewed v0.4.0 baseline](https://github.com/Tyr-Development/Tyr-Library/issues/53#issuecomment-8232439909) `52fdc3bce9d9203885d772cfc6ed9c967291cfec` under standing [rights clearance #11](https://github.com/Tyr-Development/Tyr-Library/issues/11). Actual version remains the committed plain SemVer in `build.gradle`, not a `-dev` suffix. After explicit owner approval of an exact development release, rights-delta review and successful exact latest main CI, use the same one-use 30-minute grant as #63:
 
 ```text
 /tyr publish-dev <40-hex-main-SHA> <X.Y.Z> <main-CI-run-ID> <attempt> rights-unchanged
