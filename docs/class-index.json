@@ -2,7 +2,7 @@
   "repositories": {
     "heatwaveqc/Creatures-of-the-Night": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "repository": "Tyr-Development/Creatures-of-the-Night",
       "source": {
         "blobs": {
@@ -219,18 +219,18 @@
           }
         ]
       },
-      "source_status": "stale or unavailable"
+      "source_status": "current"
     },
     "heatwaveqc/Dreadlands": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "source": {
         "blobs": {},
         "sha": "098cfcb0c1bc60b15fa16c8cc2216c9c5a5d8480",
         "tree": "f2ac99afd1e822cf23796c533aa84c0066e56730",
         "types": []
       },
-      "source_status": "stale or unavailable"
+      "source_status": "no production declarations on main"
     },
     "heatwaveqc/Garden-of-Friendship": {
       "release": {
@@ -528,7 +528,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "repository": "Tyr-Development/Garden-of-Friendship",
       "source": {
         "blobs": {
@@ -544,8 +544,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipRuntime.java": "72ef72d48cddbc4c26ad85b23993b7a454f82da5",
           "src/main/java/io/github/heatwaveqc/tmm/friendship/SplashTransmission.java": "ae51a23638e98b2c5ecb661e426dad3a5d58bf58"
         },
-        "sha": "dd71a83a8963ab170355a50e8e19214c0ab47235",
-        "tree": "3f2fd5f5a9dbdad72286a780a3ce3f01e6689034",
+        "sha": "af65d556ff8e1852456f6044447345078b9e6abe",
+        "tree": "17b29ab69a511f0e14d31226fc61daa2c83a4c44",
         "types": [
           {
             "blob": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -769,7 +769,7 @@
           }
         ]
       },
-      "source_status": "stale or unavailable"
+      "source_status": "current"
     },
     "heatwaveqc/Traders-Vengeance": {
       "release": {
@@ -10457,14 +10457,14 @@
     },
     "heatwaveqc/Tyr-Horror": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "source": {
         "blobs": {},
         "sha": "22ea5afa5634c94e2c5e4bb02713c281f70245eb",
         "tree": "b15566afff61fd57dfa4ae4e13eb5ca845be1446",
         "types": []
       },
-      "source_status": "stale or unavailable"
+      "source_status": "no production declarations on main"
     },
     "heatwaveqc/Tyr-Library": {
       "release": {
